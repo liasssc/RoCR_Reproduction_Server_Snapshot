@@ -1,0 +1,8 @@
+{
+  "input_file": "data/profile_candidate/dblp_cdi_sampled_train.json",
+  "output_file": "data/triplets/cdi_triplets_train.json",
+  "input_records": 36051,
+  "output_triplets": 36051,
+  "invalid_records": 0,
+  "inconsistent_triplets": 0
+}

@@ -1,0 +1,385 @@
+This model was created with Sentence Transformers version 5.7.0, but you're using version 5.6.0. Consider updating to the latest version to avoid potential issues.
+Train profile bank: 35937 records from /home/lnx/RoCR_Reproduction_train/data/profile_candidate/dblp_cdi_abstract_only_train_eval_unique.json
+Held-out test queries: 8988 records from /home/lnx/RoCR_Reproduction_train/data/profile_candidate/dblp_cdi_abstract_only_test_eval_unique.json
+Normalized train/test overlap: 0
+Device noise seed: 42
+Candidate strategy: 35 deterministic candidates/query (pool seed 42)
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 9480.21it/s]
+/home/lnx/RoCR_Reproduction_train/src/models/rocr_model.py:47: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  input_dim = self.sentence_encoder.get_sentence_embedding_dimension()
+Original queries:   0%|          | 0/71 [00:00<?, ?batch/s]The `tokenize` method is deprecated, please use `preprocess` instead.
+Original queries:   1%|▏         | 1/71 [00:00<00:29,  2.37batch/s]Original queries:   4%|▍         | 3/71 [00:00<00:10,  6.21batch/s]Original queries:   7%|▋         | 5/71 [00:00<00:07,  8.82batch/s]Original queries:  10%|▉         | 7/71 [00:00<00:06, 10.16batch/s]Original queries:  13%|█▎        | 9/71 [00:00<00:05, 11.44batch/s]Original queries:  15%|█▌        | 11/71 [00:01<00:04, 12.33batch/s]Original queries:  18%|█▊        | 13/71 [00:01<00:04, 13.09batch/s]Original queries:  21%|██        | 15/71 [00:01<00:04, 13.22batch/s]Original queries:  24%|██▍       | 17/71 [00:01<00:03, 13.52batch/s]Original queries:  27%|██▋       | 19/71 [00:01<00:03, 14.13batch/s]Original queries:  30%|██▉       | 21/71 [00:01<00:03, 14.24batch/s]Original queries:  32%|███▏      | 23/71 [00:01<00:03, 14.44batch/s]Original queries:  35%|███▌      | 25/71 [00:02<00:03, 14.55batch/s]Original queries:  38%|███▊      | 27/71 [00:02<00:02, 14.85batch/s]Original queries:  41%|████      | 29/71 [00:02<00:02, 14.68batch/s]Original queries:  44%|████▎     | 31/71 [00:02<00:02, 14.78batch/s]Original queries:  46%|████▋     | 33/71 [00:02<00:02, 14.49batch/s]Original queries:  49%|████▉     | 35/71 [00:02<00:02, 14.74batch/s]Original queries:  52%|█████▏    | 37/71 [00:02<00:02, 14.52batch/s]Original queries:  55%|█████▍    | 39/71 [00:03<00:02, 14.74batch/s]Original queries:  58%|█████▊    | 41/71 [00:03<00:02, 14.67batch/s]Original queries:  61%|██████    | 43/71 [00:03<00:01, 14.90batch/s]Original queries:  63%|██████▎   | 45/71 [00:03<00:01, 15.02batch/s]Original queries:  66%|██████▌   | 47/71 [00:03<00:01, 14.34batch/s]Original queries:  69%|██████▉   | 49/71 [00:03<00:01, 14.45batch/s]Original queries:  72%|███████▏  | 51/71 [00:03<00:01, 14.45batch/s]Original queries:  75%|███████▍  | 53/71 [00:04<00:01, 14.47batch/s]Original queries:  77%|███████▋  | 55/71 [00:04<00:01, 14.36batch/s]Original queries:  80%|████████  | 57/71 [00:04<00:00, 14.62batch/s]Original queries:  83%|████████▎ | 59/71 [00:04<00:00, 13.54batch/s]Original queries:  86%|████████▌ | 61/71 [00:04<00:00, 14.16batch/s]Original queries:  89%|████████▊ | 63/71 [00:04<00:00, 14.50batch/s]Original queries:  92%|█████████▏| 65/71 [00:04<00:00, 14.41batch/s]Original queries:  94%|█████████▍| 67/71 [00:04<00:00, 14.88batch/s]Original queries:  97%|█████████▋| 69/71 [00:05<00:00, 14.99batch/s]Original queries: 100%|██████████| 71/71 [00:05<00:00, 13.69batch/s]
+Original profiles:   0%|          | 0/281 [00:00<?, ?batch/s]Original profiles:   1%|          | 2/281 [00:00<00:19, 14.68batch/s]Original profiles:   1%|▏         | 4/281 [00:00<00:18, 15.25batch/s]Original profiles:   2%|▏         | 6/281 [00:00<00:17, 15.37batch/s]Original profiles:   3%|▎         | 8/281 [00:00<00:17, 15.18batch/s]Original profiles:   4%|▎         | 10/281 [00:00<00:17, 15.25batch/s]Original profiles:   4%|▍         | 12/281 [00:00<00:18, 14.61batch/s]Original profiles:   5%|▍         | 14/281 [00:00<00:18, 14.42batch/s]Original profiles:   6%|▌         | 16/281 [00:01<00:18, 14.52batch/s]Original profiles:   6%|▋         | 18/281 [00:01<00:17, 14.65batch/s]Original profiles:   7%|▋         | 20/281 [00:01<00:17, 14.51batch/s]Original profiles:   8%|▊         | 22/281 [00:01<00:17, 14.65batch/s]Original profiles:   9%|▊         | 24/281 [00:01<00:17, 14.43batch/s]Original profiles:   9%|▉         | 26/281 [00:01<00:17, 14.57batch/s]Original profiles:  10%|▉         | 28/281 [00:01<00:17, 14.86batch/s]Original profiles:  11%|█         | 30/281 [00:02<00:17, 14.18batch/s]Original profiles:  11%|█▏        | 32/281 [00:02<00:17, 14.21batch/s]Original profiles:  12%|█▏        | 34/281 [00:02<00:17, 14.25batch/s]Original profiles:  13%|█▎        | 36/281 [00:02<00:17, 14.39batch/s]Original profiles:  14%|█▎        | 38/281 [00:02<00:16, 14.42batch/s]Original profiles:  14%|█▍        | 40/281 [00:02<00:16, 14.54batch/s]Original profiles:  15%|█▍        | 42/281 [00:02<00:16, 14.75batch/s]Original profiles:  16%|█▌        | 44/281 [00:03<00:16, 14.45batch/s]Original profiles:  16%|█▋        | 46/281 [00:03<00:17, 13.81batch/s]Original profiles:  17%|█▋        | 48/281 [00:03<00:16, 13.79batch/s]Original profiles:  18%|█▊        | 50/281 [00:03<00:16, 14.25batch/s]Original profiles:  19%|█▊        | 52/281 [00:03<00:15, 14.45batch/s]Original profiles:  19%|█▉        | 54/281 [00:03<00:17, 13.27batch/s]Original profiles:  20%|█▉        | 56/281 [00:03<00:18, 12.45batch/s]Original profiles:  21%|██        | 58/281 [00:04<00:17, 12.79batch/s]Original profiles:  21%|██▏       | 60/281 [00:04<00:17, 12.56batch/s]Original profiles:  22%|██▏       | 62/281 [00:04<00:17, 12.46batch/s]Original profiles:  23%|██▎       | 64/281 [00:04<00:17, 12.59batch/s]Original profiles:  23%|██▎       | 66/281 [00:04<00:16, 12.95batch/s]Original profiles:  24%|██▍       | 68/281 [00:04<00:15, 13.55batch/s]Original profiles:  25%|██▍       | 70/281 [00:04<00:15, 13.84batch/s]Original profiles:  26%|██▌       | 72/281 [00:05<00:15, 13.93batch/s]Original profiles:  26%|██▋       | 74/281 [00:05<00:14, 14.17batch/s]Original profiles:  27%|██▋       | 76/281 [00:05<00:14, 14.32batch/s]Original profiles:  28%|██▊       | 78/281 [00:05<00:13, 14.59batch/s]Original profiles:  28%|██▊       | 80/281 [00:05<00:13, 14.76batch/s]Original profiles:  29%|██▉       | 82/281 [00:05<00:13, 14.88batch/s]Original profiles:  30%|██▉       | 84/281 [00:05<00:13, 14.62batch/s]Original profiles:  31%|███       | 86/281 [00:06<00:14, 13.87batch/s]Original profiles:  31%|███▏      | 88/281 [00:06<00:13, 14.33batch/s]Original profiles:  32%|███▏      | 90/281 [00:06<00:12, 14.73batch/s]Original profiles:  33%|███▎      | 92/281 [00:06<00:12, 14.96batch/s]Original profiles:  33%|███▎      | 94/281 [00:06<00:12, 15.27batch/s]Original profiles:  34%|███▍      | 96/281 [00:06<00:12, 15.36batch/s]Original profiles:  35%|███▍      | 98/281 [00:06<00:12, 15.01batch/s]Original profiles:  36%|███▌      | 100/281 [00:07<00:12, 14.95batch/s]Original profiles:  36%|███▋      | 102/281 [00:07<00:12, 14.65batch/s]Original profiles:  37%|███▋      | 104/281 [00:07<00:11, 15.05batch/s]Original profiles:  38%|███▊      | 106/281 [00:07<00:11, 15.07batch/s]Original profiles:  38%|███▊      | 108/281 [00:07<00:11, 14.45batch/s]Original profiles:  39%|███▉      | 110/281 [00:07<00:11, 14.61batch/s]Original profiles:  40%|███▉      | 112/281 [00:07<00:11, 14.30batch/s]Original profiles:  41%|████      | 114/281 [00:07<00:11, 14.47batch/s]Original profiles:  41%|████▏     | 116/281 [00:08<00:11, 13.97batch/s]Original profiles:  42%|████▏     | 118/281 [00:08<00:11, 14.36batch/s]Original profiles:  43%|████▎     | 120/281 [00:08<00:10, 14.67batch/s]Original profiles:  43%|████▎     | 122/281 [00:08<00:10, 14.62batch/s]Original profiles:  44%|████▍     | 124/281 [00:08<00:10, 14.58batch/s]Original profiles:  45%|████▍     | 126/281 [00:08<00:10, 14.62batch/s]Original profiles:  46%|████▌     | 128/281 [00:08<00:10, 14.48batch/s]Original profiles:  46%|████▋     | 130/281 [00:09<00:10, 14.52batch/s]Original profiles:  47%|████▋     | 132/281 [00:09<00:10, 14.38batch/s]Original profiles:  48%|████▊     | 134/281 [00:09<00:09, 14.77batch/s]Original profiles:  48%|████▊     | 136/281 [00:09<00:09, 14.92batch/s]Original profiles:  49%|████▉     | 138/281 [00:09<00:09, 15.03batch/s]Original profiles:  50%|████▉     | 140/281 [00:09<00:09, 15.21batch/s]Original profiles:  51%|█████     | 142/281 [00:09<00:09, 15.44batch/s]Original profiles:  51%|█████     | 144/281 [00:10<00:08, 15.30batch/s]Original profiles:  52%|█████▏    | 146/281 [00:10<00:09, 14.53batch/s]Original profiles:  53%|█████▎    | 148/281 [00:10<00:08, 14.85batch/s]Original profiles:  53%|█████▎    | 150/281 [00:10<00:08, 15.08batch/s]Original profiles:  54%|█████▍    | 152/281 [00:10<00:08, 15.18batch/s]Original profiles:  55%|█████▍    | 154/281 [00:10<00:08, 15.02batch/s]Original profiles:  56%|█████▌    | 156/281 [00:10<00:08, 14.46batch/s]Original profiles:  56%|█████▌    | 158/281 [00:10<00:08, 14.71batch/s]Original profiles:  57%|█████▋    | 160/281 [00:11<00:08, 13.89batch/s]Original profiles:  58%|█████▊    | 162/281 [00:11<00:08, 14.11batch/s]Original profiles:  58%|█████▊    | 164/281 [00:11<00:08, 14.21batch/s]Original profiles:  59%|█████▉    | 166/281 [00:11<00:07, 14.60batch/s]Original profiles:  60%|█████▉    | 168/281 [00:11<00:07, 14.41batch/s]Original profiles:  60%|██████    | 170/281 [00:11<00:07, 14.57batch/s]Original profiles:  61%|██████    | 172/281 [00:11<00:07, 14.76batch/s]Original profiles:  62%|██████▏   | 174/281 [00:12<00:07, 14.73batch/s]Original profiles:  63%|██████▎   | 176/281 [00:12<00:07, 14.71batch/s]Original profiles:  63%|██████▎   | 178/281 [00:12<00:06, 14.81batch/s]Original profiles:  64%|██████▍   | 180/281 [00:12<00:06, 15.05batch/s]Original profiles:  65%|██████▍   | 182/281 [00:12<00:06, 15.16batch/s]Original profiles:  65%|██████▌   | 184/281 [00:12<00:06, 15.04batch/s]Original profiles:  66%|██████▌   | 186/281 [00:12<00:06, 15.29batch/s]Original profiles:  67%|██████▋   | 188/281 [00:12<00:06, 15.45batch/s]Original profiles:  68%|██████▊   | 190/281 [00:13<00:05, 15.22batch/s]Original profiles:  68%|██████▊   | 192/281 [00:13<00:05, 15.27batch/s]Original profiles:  69%|██████▉   | 194/281 [00:13<00:05, 15.03batch/s]Original profiles:  70%|██████▉   | 196/281 [00:13<00:05, 15.12batch/s]Original profiles:  70%|███████   | 198/281 [00:13<00:05, 15.03batch/s]Original profiles:  71%|███████   | 200/281 [00:13<00:05, 14.80batch/s]Original profiles:  72%|███████▏  | 202/281 [00:13<00:05, 15.06batch/s]Original profiles:  73%|███████▎  | 204/281 [00:14<00:05, 14.92batch/s]Original profiles:  73%|███████▎  | 206/281 [00:14<00:05, 15.00batch/s]Original profiles:  74%|███████▍  | 208/281 [00:14<00:05, 14.56batch/s]Original profiles:  75%|███████▍  | 210/281 [00:14<00:04, 14.88batch/s]Original profiles:  75%|███████▌  | 212/281 [00:14<00:04, 14.53batch/s]Original profiles:  76%|███████▌  | 214/281 [00:14<00:04, 14.63batch/s]Original profiles:  77%|███████▋  | 216/281 [00:14<00:04, 14.64batch/s]Original profiles:  78%|███████▊  | 218/281 [00:15<00:04, 14.78batch/s]Original profiles:  78%|███████▊  | 220/281 [00:15<00:04, 14.73batch/s]Original profiles:  79%|███████▉  | 222/281 [00:15<00:04, 14.71batch/s]Original profiles:  80%|███████▉  | 224/281 [00:15<00:03, 14.63batch/s]Original profiles:  80%|████████  | 226/281 [00:15<00:03, 14.75batch/s]Original profiles:  81%|████████  | 228/281 [00:15<00:03, 14.80batch/s]Original profiles:  82%|████████▏ | 230/281 [00:15<00:03, 14.56batch/s]Original profiles:  83%|████████▎ | 232/281 [00:15<00:03, 14.83batch/s]Original profiles:  83%|████████▎ | 234/281 [00:16<00:03, 15.07batch/s]Original profiles:  84%|████████▍ | 236/281 [00:16<00:02, 15.22batch/s]Original profiles:  85%|████████▍ | 238/281 [00:16<00:03, 13.49batch/s]Original profiles:  85%|████████▌ | 240/281 [00:16<00:03, 13.32batch/s]Original profiles:  86%|████████▌ | 242/281 [00:16<00:02, 13.83batch/s]Original profiles:  87%|████████▋ | 244/281 [00:16<00:02, 14.07batch/s]Original profiles:  88%|████████▊ | 246/281 [00:16<00:02, 13.96batch/s]Original profiles:  88%|████████▊ | 248/281 [00:17<00:02, 14.22batch/s]Original profiles:  89%|████████▉ | 250/281 [00:17<00:02, 13.73batch/s]Original profiles:  90%|████████▉ | 252/281 [00:17<00:02, 14.23batch/s]Original profiles:  90%|█████████ | 254/281 [00:17<00:01, 13.78batch/s]Original profiles:  91%|█████████ | 256/281 [00:17<00:01, 14.25batch/s]Original profiles:  92%|█████████▏| 258/281 [00:17<00:01, 14.25batch/s]Original profiles:  93%|█████████▎| 260/281 [00:17<00:01, 14.56batch/s]Original profiles:  93%|█████████▎| 262/281 [00:18<00:01, 14.86batch/s]Original profiles:  94%|█████████▍| 264/281 [00:18<00:01, 14.79batch/s]Original profiles:  95%|█████████▍| 266/281 [00:18<00:01, 14.83batch/s]Original profiles:  95%|█████████▌| 268/281 [00:18<00:00, 14.93batch/s]Original profiles:  96%|█████████▌| 270/281 [00:18<00:00, 14.97batch/s]Original profiles:  97%|█████████▋| 272/281 [00:18<00:00, 14.77batch/s]Original profiles:  98%|█████████▊| 274/281 [00:18<00:00, 14.95batch/s]Original profiles:  98%|█████████▊| 276/281 [00:19<00:00, 15.08batch/s]Original profiles:  99%|█████████▉| 278/281 [00:19<00:00, 15.02batch/s]Original profiles: 100%|█████████▉| 280/281 [00:19<00:00, 14.90batch/s]Original profiles: 100%|██████████| 281/281 [00:19<00:00, 14.53batch/s]
+Original raw MIPS:   0%|          | 0/71 [00:00<?, ?query-batch/s]Original raw MIPS:  10%|▉         | 7/71 [00:00<00:00, 68.86query-batch/s]Original raw MIPS:  30%|██▉       | 21/71 [00:00<00:00, 105.73query-batch/s]Original raw MIPS:  45%|████▌     | 32/71 [00:00<00:00, 106.80query-batch/s]Original raw MIPS:  62%|██████▏   | 44/71 [00:00<00:00, 108.00query-batch/s]Original raw MIPS:  77%|███████▋  | 55/71 [00:00<00:00, 106.28query-batch/s]Original raw MIPS:  94%|█████████▍| 67/71 [00:00<00:00, 108.60query-batch/s]Original raw MIPS: 100%|██████████| 71/71 [00:00<00:00, 106.75query-batch/s]
+This model was created with Sentence Transformers version 5.7.0, but you're using version 5.6.0. Consider updating to the latest version to avoid potential issues.
+Original MIPS progress: 50/8988 queries
+Original MIPS progress: 100/8988 queries
+Original MIPS progress: 150/8988 queries
+Original MIPS progress: 200/8988 queries
+Original MIPS progress: 250/8988 queries
+Original MIPS progress: 300/8988 queries
+Original MIPS progress: 350/8988 queries
+Original MIPS progress: 400/8988 queries
+Original MIPS progress: 450/8988 queries
+Original MIPS progress: 500/8988 queries
+Original MIPS progress: 550/8988 queries
+Original MIPS progress: 600/8988 queries
+Original MIPS progress: 650/8988 queries
+Original MIPS progress: 700/8988 queries
+Original MIPS progress: 750/8988 queries
+Original MIPS progress: 800/8988 queries
+Original MIPS progress: 850/8988 queries
+Original MIPS progress: 900/8988 queries
+Original MIPS progress: 950/8988 queries
+Original MIPS progress: 1000/8988 queries
+Original MIPS progress: 1050/8988 queries
+Original MIPS progress: 1100/8988 queries
+Original MIPS progress: 1150/8988 queries
+Original MIPS progress: 1200/8988 queries
+Original MIPS progress: 1250/8988 queries
+Original MIPS progress: 1300/8988 queries
+Original MIPS progress: 1350/8988 queries
+Original MIPS progress: 1400/8988 queries
+Original MIPS progress: 1450/8988 queries
+Original MIPS progress: 1500/8988 queries
+Original MIPS progress: 1550/8988 queries
+Original MIPS progress: 1600/8988 queries
+Original MIPS progress: 1650/8988 queries
+Original MIPS progress: 1700/8988 queries
+Original MIPS progress: 1750/8988 queries
+Original MIPS progress: 1800/8988 queries
+Original MIPS progress: 1850/8988 queries
+Original MIPS progress: 1900/8988 queries
+Original MIPS progress: 1950/8988 queries
+Original MIPS progress: 2000/8988 queries
+Original MIPS progress: 2050/8988 queries
+Original MIPS progress: 2100/8988 queries
+Original MIPS progress: 2150/8988 queries
+Original MIPS progress: 2200/8988 queries
+Original MIPS progress: 2250/8988 queries
+Original MIPS progress: 2300/8988 queries
+Original MIPS progress: 2350/8988 queries
+Original MIPS progress: 2400/8988 queries
+Original MIPS progress: 2450/8988 queries
+Original MIPS progress: 2500/8988 queries
+Original MIPS progress: 2550/8988 queries
+Original MIPS progress: 2600/8988 queries
+Original MIPS progress: 2650/8988 queries
+Original MIPS progress: 2700/8988 queries
+Original MIPS progress: 2750/8988 queries
+Original MIPS progress: 2800/8988 queries
+Original MIPS progress: 2850/8988 queries
+Original MIPS progress: 2900/8988 queries
+Original MIPS progress: 2950/8988 queries
+Original MIPS progress: 3000/8988 queries
+Original MIPS progress: 3050/8988 queries
+Original MIPS progress: 3100/8988 queries
+Original MIPS progress: 3150/8988 queries
+Original MIPS progress: 3200/8988 queries
+Original MIPS progress: 3250/8988 queries
+Original MIPS progress: 3300/8988 queries
+Original MIPS progress: 3350/8988 queries
+Original MIPS progress: 3400/8988 queries
+Original MIPS progress: 3450/8988 queries
+Original MIPS progress: 3500/8988 queries
+Original MIPS progress: 3550/8988 queries
+Original MIPS progress: 3600/8988 queries
+Original MIPS progress: 3650/8988 queries
+Original MIPS progress: 3700/8988 queries
+Original MIPS progress: 3750/8988 queries
+Original MIPS progress: 3800/8988 queries
+Original MIPS progress: 3850/8988 queries
+Original MIPS progress: 3900/8988 queries
+Original MIPS progress: 3950/8988 queries
+Original MIPS progress: 4000/8988 queries
+Original MIPS progress: 4050/8988 queries
+Original MIPS progress: 4100/8988 queries
+Original MIPS progress: 4150/8988 queries
+Original MIPS progress: 4200/8988 queries
+Original MIPS progress: 4250/8988 queries
+Original MIPS progress: 4300/8988 queries
+Original MIPS progress: 4350/8988 queries
+Original MIPS progress: 4400/8988 queries
+Original MIPS progress: 4450/8988 queries
+Original MIPS progress: 4500/8988 queries
+Original MIPS progress: 4550/8988 queries
+Original MIPS progress: 4600/8988 queries
+Original MIPS progress: 4650/8988 queries
+Original MIPS progress: 4700/8988 queries
+Original MIPS progress: 4750/8988 queries
+Original MIPS progress: 4800/8988 queries
+Original MIPS progress: 4850/8988 queries
+Original MIPS progress: 4900/8988 queries
+Original MIPS progress: 4950/8988 queries
+Original MIPS progress: 5000/8988 queries
+Original MIPS progress: 5050/8988 queries
+Original MIPS progress: 5100/8988 queries
+Original MIPS progress: 5150/8988 queries
+Original MIPS progress: 5200/8988 queries
+Original MIPS progress: 5250/8988 queries
+Original MIPS progress: 5300/8988 queries
+Original MIPS progress: 5350/8988 queries
+Original MIPS progress: 5400/8988 queries
+Original MIPS progress: 5450/8988 queries
+Original MIPS progress: 5500/8988 queries
+Original MIPS progress: 5550/8988 queries
+Original MIPS progress: 5600/8988 queries
+Original MIPS progress: 5650/8988 queries
+Original MIPS progress: 5700/8988 queries
+Original MIPS progress: 5750/8988 queries
+Original MIPS progress: 5800/8988 queries
+Original MIPS progress: 5850/8988 queries
+Original MIPS progress: 5900/8988 queries
+Original MIPS progress: 5950/8988 queries
+Original MIPS progress: 6000/8988 queries
+Original MIPS progress: 6050/8988 queries
+Original MIPS progress: 6100/8988 queries
+Original MIPS progress: 6150/8988 queries
+Original MIPS progress: 6200/8988 queries
+Original MIPS progress: 6250/8988 queries
+Original MIPS progress: 6300/8988 queries
+Original MIPS progress: 6350/8988 queries
+Original MIPS progress: 6400/8988 queries
+Original MIPS progress: 6450/8988 queries
+Original MIPS progress: 6500/8988 queries
+Original MIPS progress: 6550/8988 queries
+Original MIPS progress: 6600/8988 queries
+Original MIPS progress: 6650/8988 queries
+Original MIPS progress: 6700/8988 queries
+Original MIPS progress: 6750/8988 queries
+Original MIPS progress: 6800/8988 queries
+Original MIPS progress: 6850/8988 queries
+Original MIPS progress: 6900/8988 queries
+Original MIPS progress: 6950/8988 queries
+Original MIPS progress: 7000/8988 queries
+Original MIPS progress: 7050/8988 queries
+Original MIPS progress: 7100/8988 queries
+Original MIPS progress: 7150/8988 queries
+Original MIPS progress: 7200/8988 queries
+Original MIPS progress: 7250/8988 queries
+Original MIPS progress: 7300/8988 queries
+Original MIPS progress: 7350/8988 queries
+Original MIPS progress: 7400/8988 queries
+Original MIPS progress: 7450/8988 queries
+Original MIPS progress: 7500/8988 queries
+Original MIPS progress: 7550/8988 queries
+Original MIPS progress: 7600/8988 queries
+Original MIPS progress: 7650/8988 queries
+Original MIPS progress: 7700/8988 queries
+Original MIPS progress: 7750/8988 queries
+Original MIPS progress: 7800/8988 queries
+Original MIPS progress: 7850/8988 queries
+Original MIPS progress: 7900/8988 queries
+Original MIPS progress: 7950/8988 queries
+Original MIPS progress: 8000/8988 queries
+Original MIPS progress: 8050/8988 queries
+Original MIPS progress: 8100/8988 queries
+Original MIPS progress: 8150/8988 queries
+Original MIPS progress: 8200/8988 queries
+Original MIPS progress: 8250/8988 queries
+Original MIPS progress: 8300/8988 queries
+Original MIPS progress: 8350/8988 queries
+Original MIPS progress: 8400/8988 queries
+Original MIPS progress: 8450/8988 queries
+Original MIPS progress: 8500/8988 queries
+Original MIPS progress: 8550/8988 queries
+Original MIPS progress: 8600/8988 queries
+Original MIPS progress: 8650/8988 queries
+Original MIPS progress: 8700/8988 queries
+Original MIPS progress: 8750/8988 queries
+Original MIPS progress: 8800/8988 queries
+Original MIPS progress: 8850/8988 queries
+Original MIPS progress: 8900/8988 queries
+Original MIPS progress: 8950/8988 queries
+Original: MIPS accuracy=0.271362 (2439/8988), mean margin=0.00075703, mean reference |score change|=0.00501299
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 9277.24it/s]
+/home/lnx/RoCR_Reproduction_train/src/models/rocr_model.py:47: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  input_dim = self.sentence_encoder.get_sentence_embedding_dimension()
+RoCR-CDI queries:   0%|          | 0/71 [00:00<?, ?batch/s]RoCR-CDI queries:   3%|▎         | 2/71 [00:00<00:04, 14.41batch/s]RoCR-CDI queries:   6%|▌         | 4/71 [00:00<00:04, 14.66batch/s]RoCR-CDI queries:   8%|▊         | 6/71 [00:00<00:04, 14.75batch/s]RoCR-CDI queries:  11%|█▏        | 8/71 [00:00<00:04, 14.87batch/s]RoCR-CDI queries:  14%|█▍        | 10/71 [00:00<00:04, 14.51batch/s]RoCR-CDI queries:  17%|█▋        | 12/71 [00:00<00:04, 14.51batch/s]RoCR-CDI queries:  20%|█▉        | 14/71 [00:00<00:03, 14.48batch/s]RoCR-CDI queries:  23%|██▎       | 16/71 [00:01<00:03, 14.76batch/s]RoCR-CDI queries:  25%|██▌       | 18/71 [00:01<00:03, 14.66batch/s]RoCR-CDI queries:  28%|██▊       | 20/71 [00:01<00:03, 14.70batch/s]RoCR-CDI queries:  31%|███       | 22/71 [00:01<00:03, 14.40batch/s]RoCR-CDI queries:  34%|███▍      | 24/71 [00:01<00:03, 14.79batch/s]RoCR-CDI queries:  37%|███▋      | 26/71 [00:01<00:03, 14.73batch/s]RoCR-CDI queries:  39%|███▉      | 28/71 [00:01<00:03, 13.95batch/s]RoCR-CDI queries:  42%|████▏     | 30/71 [00:02<00:02, 14.29batch/s]RoCR-CDI queries:  45%|████▌     | 32/71 [00:02<00:02, 14.42batch/s]RoCR-CDI queries:  48%|████▊     | 34/71 [00:02<00:02, 14.69batch/s]RoCR-CDI queries:  51%|█████     | 36/71 [00:02<00:02, 14.48batch/s]RoCR-CDI queries:  54%|█████▎    | 38/71 [00:02<00:02, 14.67batch/s]RoCR-CDI queries:  56%|█████▋    | 40/71 [00:02<00:02, 14.93batch/s]RoCR-CDI queries:  59%|█████▉    | 42/71 [00:02<00:01, 14.56batch/s]RoCR-CDI queries:  62%|██████▏   | 44/71 [00:03<00:01, 14.80batch/s]RoCR-CDI queries:  65%|██████▍   | 46/71 [00:03<00:01, 14.84batch/s]RoCR-CDI queries:  68%|██████▊   | 48/71 [00:03<00:01, 14.97batch/s]RoCR-CDI queries:  70%|███████   | 50/71 [00:03<00:01, 14.84batch/s]RoCR-CDI queries:  73%|███████▎  | 52/71 [00:03<00:01, 14.88batch/s]RoCR-CDI queries:  76%|███████▌  | 54/71 [00:03<00:01, 14.37batch/s]RoCR-CDI queries:  79%|███████▉  | 56/71 [00:03<00:01, 14.53batch/s]RoCR-CDI queries:  82%|████████▏ | 58/71 [00:03<00:00, 14.73batch/s]RoCR-CDI queries:  85%|████████▍ | 60/71 [00:04<00:00, 13.32batch/s]RoCR-CDI queries:  87%|████████▋ | 62/71 [00:04<00:00, 13.95batch/s]RoCR-CDI queries:  90%|█████████ | 64/71 [00:04<00:00, 13.87batch/s]RoCR-CDI queries:  93%|█████████▎| 66/71 [00:04<00:00, 14.43batch/s]RoCR-CDI queries:  96%|█████████▌| 68/71 [00:04<00:00, 13.95batch/s]RoCR-CDI queries:  99%|█████████▊| 70/71 [00:04<00:00, 14.35batch/s]RoCR-CDI queries: 100%|██████████| 71/71 [00:04<00:00, 14.64batch/s]
+RoCR-CDI profiles:   0%|          | 0/281 [00:00<?, ?batch/s]RoCR-CDI profiles:   1%|          | 2/281 [00:00<00:18, 14.75batch/s]RoCR-CDI profiles:   1%|▏         | 4/281 [00:00<00:19, 13.89batch/s]RoCR-CDI profiles:   2%|▏         | 6/281 [00:00<00:19, 14.33batch/s]RoCR-CDI profiles:   3%|▎         | 8/281 [00:00<00:18, 14.46batch/s]RoCR-CDI profiles:   4%|▎         | 10/281 [00:00<00:18, 14.46batch/s]RoCR-CDI profiles:   4%|▍         | 12/281 [00:00<00:18, 14.59batch/s]RoCR-CDI profiles:   5%|▍         | 14/281 [00:00<00:18, 14.62batch/s]RoCR-CDI profiles:   6%|▌         | 16/281 [00:01<00:17, 14.88batch/s]RoCR-CDI profiles:   6%|▋         | 18/281 [00:01<00:17, 14.73batch/s]RoCR-CDI profiles:   7%|▋         | 20/281 [00:01<00:18, 14.20batch/s]RoCR-CDI profiles:   8%|▊         | 22/281 [00:01<00:26,  9.62batch/s]RoCR-CDI profiles:   9%|▊         | 24/281 [00:01<00:24, 10.68batch/s]RoCR-CDI profiles:   9%|▉         | 26/281 [00:02<00:22, 11.54batch/s]RoCR-CDI profiles:  10%|▉         | 28/281 [00:02<00:20, 12.10batch/s]RoCR-CDI profiles:  11%|█         | 30/281 [00:02<00:20, 12.18batch/s]RoCR-CDI profiles:  11%|█▏        | 32/281 [00:02<00:19, 12.78batch/s]RoCR-CDI profiles:  12%|█▏        | 34/281 [00:02<00:18, 13.39batch/s]RoCR-CDI profiles:  13%|█▎        | 36/281 [00:02<00:17, 13.86batch/s]RoCR-CDI profiles:  14%|█▎        | 38/281 [00:02<00:17, 13.75batch/s]RoCR-CDI profiles:  14%|█▍        | 40/281 [00:03<00:16, 14.25batch/s]RoCR-CDI profiles:  15%|█▍        | 42/281 [00:03<00:16, 14.46batch/s]RoCR-CDI profiles:  16%|█▌        | 44/281 [00:03<00:16, 13.95batch/s]RoCR-CDI profiles:  16%|█▋        | 46/281 [00:03<00:16, 14.11batch/s]RoCR-CDI profiles:  17%|█▋        | 48/281 [00:03<00:16, 14.39batch/s]RoCR-CDI profiles:  18%|█▊        | 50/281 [00:03<00:15, 14.48batch/s]RoCR-CDI profiles:  19%|█▊        | 52/281 [00:03<00:16, 14.14batch/s]RoCR-CDI profiles:  19%|█▉        | 54/281 [00:03<00:15, 14.54batch/s]RoCR-CDI profiles:  20%|█▉        | 56/281 [00:04<00:15, 14.64batch/s]RoCR-CDI profiles:  21%|██        | 58/281 [00:04<00:15, 14.70batch/s]RoCR-CDI profiles:  21%|██▏       | 60/281 [00:04<00:15, 14.60batch/s]RoCR-CDI profiles:  22%|██▏       | 62/281 [00:04<00:14, 14.80batch/s]RoCR-CDI profiles:  23%|██▎       | 64/281 [00:04<00:15, 14.45batch/s]RoCR-CDI profiles:  23%|██▎       | 66/281 [00:04<00:14, 14.43batch/s]RoCR-CDI profiles:  24%|██▍       | 68/281 [00:04<00:14, 14.71batch/s]RoCR-CDI profiles:  25%|██▍       | 70/281 [00:05<00:14, 14.48batch/s]RoCR-CDI profiles:  26%|██▌       | 72/281 [00:05<00:14, 14.62batch/s]RoCR-CDI profiles:  26%|██▋       | 74/281 [00:05<00:14, 14.69batch/s]RoCR-CDI profiles:  27%|██▋       | 76/281 [00:05<00:13, 14.76batch/s]RoCR-CDI profiles:  28%|██▊       | 78/281 [00:05<00:14, 14.28batch/s]RoCR-CDI profiles:  28%|██▊       | 80/281 [00:05<00:13, 14.53batch/s]RoCR-CDI profiles:  29%|██▉       | 82/281 [00:05<00:13, 14.66batch/s]RoCR-CDI profiles:  30%|██▉       | 84/281 [00:06<00:13, 14.62batch/s]RoCR-CDI profiles:  31%|███       | 86/281 [00:06<00:13, 14.73batch/s]RoCR-CDI profiles:  31%|███▏      | 88/281 [00:06<00:13, 14.66batch/s]RoCR-CDI profiles:  32%|███▏      | 90/281 [00:06<00:13, 14.42batch/s]RoCR-CDI profiles:  33%|███▎      | 92/281 [00:06<00:12, 14.62batch/s]RoCR-CDI profiles:  33%|███▎      | 94/281 [00:06<00:12, 14.85batch/s]RoCR-CDI profiles:  34%|███▍      | 96/281 [00:06<00:12, 14.85batch/s]RoCR-CDI profiles:  35%|███▍      | 98/281 [00:07<00:12, 14.42batch/s]RoCR-CDI profiles:  36%|███▌      | 100/281 [00:07<00:12, 14.78batch/s]RoCR-CDI profiles:  36%|███▋      | 102/281 [00:07<00:12, 14.87batch/s]RoCR-CDI profiles:  37%|███▋      | 104/281 [00:07<00:11, 14.92batch/s]RoCR-CDI profiles:  38%|███▊      | 106/281 [00:07<00:12, 14.46batch/s]RoCR-CDI profiles:  38%|███▊      | 108/281 [00:07<00:11, 14.79batch/s]RoCR-CDI profiles:  39%|███▉      | 110/281 [00:07<00:11, 14.61batch/s]RoCR-CDI profiles:  40%|███▉      | 112/281 [00:07<00:12, 13.50batch/s]RoCR-CDI profiles:  41%|████      | 114/281 [00:08<00:12, 13.85batch/s]RoCR-CDI profiles:  41%|████▏     | 116/281 [00:08<00:11, 14.25batch/s]RoCR-CDI profiles:  42%|████▏     | 118/281 [00:08<00:11, 14.36batch/s]RoCR-CDI profiles:  43%|████▎     | 120/281 [00:08<00:11, 14.24batch/s]RoCR-CDI profiles:  43%|████▎     | 122/281 [00:08<00:10, 14.47batch/s]RoCR-CDI profiles:  44%|████▍     | 124/281 [00:08<00:10, 14.63batch/s]RoCR-CDI profiles:  45%|████▍     | 126/281 [00:08<00:10, 14.61batch/s]RoCR-CDI profiles:  46%|████▌     | 128/281 [00:09<00:10, 14.49batch/s]RoCR-CDI profiles:  46%|████▋     | 130/281 [00:09<00:10, 14.45batch/s]RoCR-CDI profiles:  47%|████▋     | 132/281 [00:09<00:10, 14.59batch/s]RoCR-CDI profiles:  48%|████▊     | 134/281 [00:09<00:10, 14.42batch/s]RoCR-CDI profiles:  48%|████▊     | 136/281 [00:09<00:10, 14.02batch/s]RoCR-CDI profiles:  49%|████▉     | 138/281 [00:09<00:09, 14.35batch/s]RoCR-CDI profiles:  50%|████▉     | 140/281 [00:09<00:09, 14.30batch/s]RoCR-CDI profiles:  51%|█████     | 142/281 [00:10<00:09, 14.44batch/s]RoCR-CDI profiles:  51%|█████     | 144/281 [00:10<00:09, 14.33batch/s]RoCR-CDI profiles:  52%|█████▏    | 146/281 [00:10<00:09, 14.77batch/s]RoCR-CDI profiles:  53%|█████▎    | 148/281 [00:10<00:09, 14.69batch/s]RoCR-CDI profiles:  53%|█████▎    | 150/281 [00:10<00:08, 14.95batch/s]RoCR-CDI profiles:  54%|█████▍    | 152/281 [00:10<00:08, 14.80batch/s]RoCR-CDI profiles:  55%|█████▍    | 154/281 [00:10<00:08, 15.01batch/s]RoCR-CDI profiles:  56%|█████▌    | 156/281 [00:10<00:08, 15.10batch/s]RoCR-CDI profiles:  56%|█████▌    | 158/281 [00:11<00:08, 15.07batch/s]RoCR-CDI profiles:  57%|█████▋    | 160/281 [00:11<00:07, 15.22batch/s]RoCR-CDI profiles:  58%|█████▊    | 162/281 [00:11<00:08, 14.42batch/s]RoCR-CDI profiles:  58%|█████▊    | 164/281 [00:11<00:07, 14.66batch/s]RoCR-CDI profiles:  59%|█████▉    | 166/281 [00:11<00:07, 14.79batch/s]RoCR-CDI profiles:  60%|█████▉    | 168/281 [00:11<00:08, 13.94batch/s]RoCR-CDI profiles:  60%|██████    | 170/281 [00:11<00:07, 14.27batch/s]RoCR-CDI profiles:  61%|██████    | 172/281 [00:12<00:07, 14.41batch/s]RoCR-CDI profiles:  62%|██████▏   | 174/281 [00:12<00:07, 14.47batch/s]RoCR-CDI profiles:  63%|██████▎   | 176/281 [00:12<00:07, 14.44batch/s]RoCR-CDI profiles:  63%|██████▎   | 178/281 [00:12<00:07, 14.51batch/s]RoCR-CDI profiles:  64%|██████▍   | 180/281 [00:12<00:07, 14.29batch/s]RoCR-CDI profiles:  65%|██████▍   | 182/281 [00:12<00:07, 14.10batch/s]RoCR-CDI profiles:  65%|██████▌   | 184/281 [00:12<00:07, 13.48batch/s]RoCR-CDI profiles:  66%|██████▌   | 186/281 [00:13<00:07, 13.56batch/s]RoCR-CDI profiles:  67%|██████▋   | 188/281 [00:13<00:06, 13.42batch/s]RoCR-CDI profiles:  68%|██████▊   | 190/281 [00:13<00:06, 13.60batch/s]RoCR-CDI profiles:  68%|██████▊   | 192/281 [00:13<00:06, 14.00batch/s]RoCR-CDI profiles:  69%|██████▉   | 194/281 [00:13<00:06, 14.39batch/s]RoCR-CDI profiles:  70%|██████▉   | 196/281 [00:13<00:05, 14.61batch/s]RoCR-CDI profiles:  70%|███████   | 198/281 [00:13<00:05, 14.95batch/s]RoCR-CDI profiles:  71%|███████   | 200/281 [00:14<00:05, 14.52batch/s]RoCR-CDI profiles:  72%|███████▏  | 202/281 [00:14<00:05, 14.36batch/s]RoCR-CDI profiles:  73%|███████▎  | 204/281 [00:14<00:05, 14.63batch/s]RoCR-CDI profiles:  73%|███████▎  | 206/281 [00:14<00:05, 13.86batch/s]RoCR-CDI profiles:  74%|███████▍  | 208/281 [00:14<00:05, 14.06batch/s]RoCR-CDI profiles:  75%|███████▍  | 210/281 [00:14<00:04, 14.25batch/s]RoCR-CDI profiles:  75%|███████▌  | 212/281 [00:14<00:04, 14.48batch/s]RoCR-CDI profiles:  76%|███████▌  | 214/281 [00:15<00:04, 14.24batch/s]RoCR-CDI profiles:  77%|███████▋  | 216/281 [00:15<00:04, 13.72batch/s]RoCR-CDI profiles:  78%|███████▊  | 218/281 [00:15<00:04, 14.12batch/s]RoCR-CDI profiles:  78%|███████▊  | 220/281 [00:15<00:04, 14.37batch/s]RoCR-CDI profiles:  79%|███████▉  | 222/281 [00:15<00:04, 14.69batch/s]RoCR-CDI profiles:  80%|███████▉  | 224/281 [00:15<00:04, 13.98batch/s]RoCR-CDI profiles:  80%|████████  | 226/281 [00:15<00:03, 13.81batch/s]RoCR-CDI profiles:  81%|████████  | 228/281 [00:16<00:03, 14.25batch/s]RoCR-CDI profiles:  82%|████████▏ | 230/281 [00:16<00:03, 14.31batch/s]RoCR-CDI profiles:  83%|████████▎ | 232/281 [00:16<00:03, 14.32batch/s]RoCR-CDI profiles:  83%|████████▎ | 234/281 [00:16<00:03, 14.43batch/s]RoCR-CDI profiles:  84%|████████▍ | 236/281 [00:16<00:03, 14.65batch/s]RoCR-CDI profiles:  85%|████████▍ | 238/281 [00:16<00:03, 13.17batch/s]RoCR-CDI profiles:  85%|████████▌ | 240/281 [00:16<00:03, 13.31batch/s]RoCR-CDI profiles:  86%|████████▌ | 242/281 [00:17<00:02, 13.91batch/s]RoCR-CDI profiles:  87%|████████▋ | 244/281 [00:17<00:02, 14.42batch/s]RoCR-CDI profiles:  88%|████████▊ | 246/281 [00:17<00:02, 14.65batch/s]RoCR-CDI profiles:  88%|████████▊ | 248/281 [00:17<00:02, 14.90batch/s]RoCR-CDI profiles:  89%|████████▉ | 250/281 [00:17<00:02, 14.97batch/s]RoCR-CDI profiles:  90%|████████▉ | 252/281 [00:17<00:02, 14.26batch/s]RoCR-CDI profiles:  90%|█████████ | 254/281 [00:17<00:01, 13.74batch/s]RoCR-CDI profiles:  91%|█████████ | 256/281 [00:18<00:01, 14.10batch/s]RoCR-CDI profiles:  92%|█████████▏| 258/281 [00:18<00:01, 14.37batch/s]RoCR-CDI profiles:  93%|█████████▎| 260/281 [00:18<00:01, 14.38batch/s]RoCR-CDI profiles:  93%|█████████▎| 262/281 [00:18<00:01, 14.19batch/s]RoCR-CDI profiles:  94%|█████████▍| 264/281 [00:18<00:01, 14.37batch/s]RoCR-CDI profiles:  95%|█████████▍| 266/281 [00:18<00:01, 13.96batch/s]RoCR-CDI profiles:  95%|█████████▌| 268/281 [00:18<00:00, 14.13batch/s]RoCR-CDI profiles:  96%|█████████▌| 270/281 [00:19<00:00, 14.35batch/s]RoCR-CDI profiles:  97%|█████████▋| 272/281 [00:19<00:00, 14.76batch/s]RoCR-CDI profiles:  98%|█████████▊| 274/281 [00:19<00:00, 14.43batch/s]RoCR-CDI profiles:  98%|█████████▊| 276/281 [00:19<00:00, 14.48batch/s]RoCR-CDI profiles:  99%|█████████▉| 278/281 [00:19<00:00, 14.69batch/s]RoCR-CDI profiles: 100%|█████████▉| 280/281 [00:19<00:00, 14.67batch/s]RoCR-CDI profiles: 100%|██████████| 281/281 [00:19<00:00, 14.24batch/s]
+RoCR-CDI raw MIPS:   0%|          | 0/71 [00:00<?, ?query-batch/s]RoCR-CDI raw MIPS:  15%|█▌        | 11/71 [00:00<00:00, 100.73query-batch/s]RoCR-CDI raw MIPS:  31%|███       | 22/71 [00:00<00:00, 100.19query-batch/s]RoCR-CDI raw MIPS:  49%|████▉     | 35/71 [00:00<00:00, 111.33query-batch/s]RoCR-CDI raw MIPS:  66%|██████▌   | 47/71 [00:00<00:00, 113.25query-batch/s]RoCR-CDI raw MIPS:  83%|████████▎ | 59/71 [00:00<00:00, 113.80query-batch/s]RoCR-CDI raw MIPS: 100%|██████████| 71/71 [00:00<00:00, 113.37query-batch/s]
+RoCR-CDI MIPS progress: 50/8988 queries
+RoCR-CDI MIPS progress: 100/8988 queries
+RoCR-CDI MIPS progress: 150/8988 queries
+RoCR-CDI MIPS progress: 200/8988 queries
+RoCR-CDI MIPS progress: 250/8988 queries
+RoCR-CDI MIPS progress: 300/8988 queries
+RoCR-CDI MIPS progress: 350/8988 queries
+RoCR-CDI MIPS progress: 400/8988 queries
+RoCR-CDI MIPS progress: 450/8988 queries
+RoCR-CDI MIPS progress: 500/8988 queries
+RoCR-CDI MIPS progress: 550/8988 queries
+RoCR-CDI MIPS progress: 600/8988 queries
+RoCR-CDI MIPS progress: 650/8988 queries
+RoCR-CDI MIPS progress: 700/8988 queries
+RoCR-CDI MIPS progress: 750/8988 queries
+RoCR-CDI MIPS progress: 800/8988 queries
+RoCR-CDI MIPS progress: 850/8988 queries
+RoCR-CDI MIPS progress: 900/8988 queries
+RoCR-CDI MIPS progress: 950/8988 queries
+RoCR-CDI MIPS progress: 1000/8988 queries
+RoCR-CDI MIPS progress: 1050/8988 queries
+RoCR-CDI MIPS progress: 1100/8988 queries
+RoCR-CDI MIPS progress: 1150/8988 queries
+RoCR-CDI MIPS progress: 1200/8988 queries
+RoCR-CDI MIPS progress: 1250/8988 queries
+RoCR-CDI MIPS progress: 1300/8988 queries
+RoCR-CDI MIPS progress: 1350/8988 queries
+RoCR-CDI MIPS progress: 1400/8988 queries
+RoCR-CDI MIPS progress: 1450/8988 queries
+RoCR-CDI MIPS progress: 1500/8988 queries
+RoCR-CDI MIPS progress: 1550/8988 queries
+RoCR-CDI MIPS progress: 1600/8988 queries
+RoCR-CDI MIPS progress: 1650/8988 queries
+RoCR-CDI MIPS progress: 1700/8988 queries
+RoCR-CDI MIPS progress: 1750/8988 queries
+RoCR-CDI MIPS progress: 1800/8988 queries
+RoCR-CDI MIPS progress: 1850/8988 queries
+RoCR-CDI MIPS progress: 1900/8988 queries
+RoCR-CDI MIPS progress: 1950/8988 queries
+RoCR-CDI MIPS progress: 2000/8988 queries
+RoCR-CDI MIPS progress: 2050/8988 queries
+RoCR-CDI MIPS progress: 2100/8988 queries
+RoCR-CDI MIPS progress: 2150/8988 queries
+RoCR-CDI MIPS progress: 2200/8988 queries
+RoCR-CDI MIPS progress: 2250/8988 queries
+RoCR-CDI MIPS progress: 2300/8988 queries
+RoCR-CDI MIPS progress: 2350/8988 queries
+RoCR-CDI MIPS progress: 2400/8988 queries
+RoCR-CDI MIPS progress: 2450/8988 queries
+RoCR-CDI MIPS progress: 2500/8988 queries
+RoCR-CDI MIPS progress: 2550/8988 queries
+RoCR-CDI MIPS progress: 2600/8988 queries
+RoCR-CDI MIPS progress: 2650/8988 queries
+RoCR-CDI MIPS progress: 2700/8988 queries
+RoCR-CDI MIPS progress: 2750/8988 queries
+RoCR-CDI MIPS progress: 2800/8988 queries
+RoCR-CDI MIPS progress: 2850/8988 queries
+RoCR-CDI MIPS progress: 2900/8988 queries
+RoCR-CDI MIPS progress: 2950/8988 queries
+RoCR-CDI MIPS progress: 3000/8988 queries
+RoCR-CDI MIPS progress: 3050/8988 queries
+RoCR-CDI MIPS progress: 3100/8988 queries
+RoCR-CDI MIPS progress: 3150/8988 queries
+RoCR-CDI MIPS progress: 3200/8988 queries
+RoCR-CDI MIPS progress: 3250/8988 queries
+RoCR-CDI MIPS progress: 3300/8988 queries
+RoCR-CDI MIPS progress: 3350/8988 queries
+RoCR-CDI MIPS progress: 3400/8988 queries
+RoCR-CDI MIPS progress: 3450/8988 queries
+RoCR-CDI MIPS progress: 3500/8988 queries
+RoCR-CDI MIPS progress: 3550/8988 queries
+RoCR-CDI MIPS progress: 3600/8988 queries
+RoCR-CDI MIPS progress: 3650/8988 queries
+RoCR-CDI MIPS progress: 3700/8988 queries
+RoCR-CDI MIPS progress: 3750/8988 queries
+RoCR-CDI MIPS progress: 3800/8988 queries
+RoCR-CDI MIPS progress: 3850/8988 queries
+RoCR-CDI MIPS progress: 3900/8988 queries
+RoCR-CDI MIPS progress: 3950/8988 queries
+RoCR-CDI MIPS progress: 4000/8988 queries
+RoCR-CDI MIPS progress: 4050/8988 queries
+RoCR-CDI MIPS progress: 4100/8988 queries
+RoCR-CDI MIPS progress: 4150/8988 queries
+RoCR-CDI MIPS progress: 4200/8988 queries
+RoCR-CDI MIPS progress: 4250/8988 queries
+RoCR-CDI MIPS progress: 4300/8988 queries
+RoCR-CDI MIPS progress: 4350/8988 queries
+RoCR-CDI MIPS progress: 4400/8988 queries
+RoCR-CDI MIPS progress: 4450/8988 queries
+RoCR-CDI MIPS progress: 4500/8988 queries
+RoCR-CDI MIPS progress: 4550/8988 queries
+RoCR-CDI MIPS progress: 4600/8988 queries
+RoCR-CDI MIPS progress: 4650/8988 queries
+RoCR-CDI MIPS progress: 4700/8988 queries
+RoCR-CDI MIPS progress: 4750/8988 queries
+RoCR-CDI MIPS progress: 4800/8988 queries
+RoCR-CDI MIPS progress: 4850/8988 queries
+RoCR-CDI MIPS progress: 4900/8988 queries
+RoCR-CDI MIPS progress: 4950/8988 queries
+RoCR-CDI MIPS progress: 5000/8988 queries
+RoCR-CDI MIPS progress: 5050/8988 queries
+RoCR-CDI MIPS progress: 5100/8988 queries
+RoCR-CDI MIPS progress: 5150/8988 queries
+RoCR-CDI MIPS progress: 5200/8988 queries
+RoCR-CDI MIPS progress: 5250/8988 queries
+RoCR-CDI MIPS progress: 5300/8988 queries
+RoCR-CDI MIPS progress: 5350/8988 queries
+RoCR-CDI MIPS progress: 5400/8988 queries
+RoCR-CDI MIPS progress: 5450/8988 queries
+RoCR-CDI MIPS progress: 5500/8988 queries
+RoCR-CDI MIPS progress: 5550/8988 queries
+RoCR-CDI MIPS progress: 5600/8988 queries
+RoCR-CDI MIPS progress: 5650/8988 queries
+RoCR-CDI MIPS progress: 5700/8988 queries
+RoCR-CDI MIPS progress: 5750/8988 queries
+RoCR-CDI MIPS progress: 5800/8988 queries
+RoCR-CDI MIPS progress: 5850/8988 queries
+RoCR-CDI MIPS progress: 5900/8988 queries
+RoCR-CDI MIPS progress: 5950/8988 queries
+RoCR-CDI MIPS progress: 6000/8988 queries
+RoCR-CDI MIPS progress: 6050/8988 queries
+RoCR-CDI MIPS progress: 6100/8988 queries
+RoCR-CDI MIPS progress: 6150/8988 queries
+RoCR-CDI MIPS progress: 6200/8988 queries
+RoCR-CDI MIPS progress: 6250/8988 queries
+RoCR-CDI MIPS progress: 6300/8988 queries
+RoCR-CDI MIPS progress: 6350/8988 queries
+RoCR-CDI MIPS progress: 6400/8988 queries
+RoCR-CDI MIPS progress: 6450/8988 queries
+RoCR-CDI MIPS progress: 6500/8988 queries
+RoCR-CDI MIPS progress: 6550/8988 queries
+RoCR-CDI MIPS progress: 6600/8988 queries
+RoCR-CDI MIPS progress: 6650/8988 queries
+RoCR-CDI MIPS progress: 6700/8988 queries
+RoCR-CDI MIPS progress: 6750/8988 queries
+RoCR-CDI MIPS progress: 6800/8988 queries
+RoCR-CDI MIPS progress: 6850/8988 queries
+RoCR-CDI MIPS progress: 6900/8988 queries
+RoCR-CDI MIPS progress: 6950/8988 queries
+RoCR-CDI MIPS progress: 7000/8988 queries
+RoCR-CDI MIPS progress: 7050/8988 queries
+RoCR-CDI MIPS progress: 7100/8988 queries
+RoCR-CDI MIPS progress: 7150/8988 queries
+RoCR-CDI MIPS progress: 7200/8988 queries
+RoCR-CDI MIPS progress: 7250/8988 queries
+RoCR-CDI MIPS progress: 7300/8988 queries
+RoCR-CDI MIPS progress: 7350/8988 queries
+RoCR-CDI MIPS progress: 7400/8988 queries
+RoCR-CDI MIPS progress: 7450/8988 queries
+RoCR-CDI MIPS progress: 7500/8988 queries
+RoCR-CDI MIPS progress: 7550/8988 queries
+RoCR-CDI MIPS progress: 7600/8988 queries
+RoCR-CDI MIPS progress: 7650/8988 queries
+RoCR-CDI MIPS progress: 7700/8988 queries
+RoCR-CDI MIPS progress: 7750/8988 queries
+RoCR-CDI MIPS progress: 7800/8988 queries
+RoCR-CDI MIPS progress: 7850/8988 queries
+RoCR-CDI MIPS progress: 7900/8988 queries
+RoCR-CDI MIPS progress: 7950/8988 queries
+RoCR-CDI MIPS progress: 8000/8988 queries
+RoCR-CDI MIPS progress: 8050/8988 queries
+RoCR-CDI MIPS progress: 8100/8988 queries
+RoCR-CDI MIPS progress: 8150/8988 queries
+RoCR-CDI MIPS progress: 8200/8988 queries
+RoCR-CDI MIPS progress: 8250/8988 queries
+RoCR-CDI MIPS progress: 8300/8988 queries
+RoCR-CDI MIPS progress: 8350/8988 queries
+RoCR-CDI MIPS progress: 8400/8988 queries
+RoCR-CDI MIPS progress: 8450/8988 queries
+RoCR-CDI MIPS progress: 8500/8988 queries
+RoCR-CDI MIPS progress: 8550/8988 queries
+RoCR-CDI MIPS progress: 8600/8988 queries
+RoCR-CDI MIPS progress: 8650/8988 queries
+RoCR-CDI MIPS progress: 8700/8988 queries
+RoCR-CDI MIPS progress: 8750/8988 queries
+RoCR-CDI MIPS progress: 8800/8988 queries
+RoCR-CDI MIPS progress: 8850/8988 queries
+RoCR-CDI MIPS progress: 8900/8988 queries
+RoCR-CDI MIPS progress: 8950/8988 queries
+RoCR-CDI: MIPS accuracy=0.063752 (573/8988), mean margin=0.00019047, mean reference |score change|=0.00532117
+========================================================================
+FINAL DBLP CDI MIPS COMPARISON
+Original: MIPS accuracy=0.271362 (2439/8988), mean margin=0.00075703, mean reference |score change|=0.00501299
+RoCR-CDI: MIPS accuracy=0.063752 (573/8988), mean margin=0.00019047, mean reference |score change|=0.00532117
+Results saved to: /home/lnx/RoCR_Reproduction_train/outputs/mips/dblp_cdi_mips_seed42_global_sigma0p1_pool35_poolseed42_epoch1_abstract_only_euclidean_full.json

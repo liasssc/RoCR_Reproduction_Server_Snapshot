@@ -1,0 +1,13 @@
+{
+  "mode": "cdi",
+  "batch_size": 128,
+  "lr": 2e-05,
+  "epochs": 10,
+  "margin": 0.2,
+  "embedding_dim": 64,
+  "precision": "int8",
+  "device_name": "FeFET2",
+  "device_variation_sigma": null,
+  "device": null,
+  "seed": 42
+}

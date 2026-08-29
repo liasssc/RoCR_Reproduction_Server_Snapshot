@@ -1,0 +1,22 @@
+{
+  "input_count": 5259858,
+  "output_count": 40000,
+  "random_seed": 20260804,
+  "json_validity_check": true,
+  "profile_id_duplicate_check": {
+    "duplicate_count": 0,
+    "passed": true
+  },
+  "validation": {
+    "json_valid": true,
+    "output_count": 40000,
+    "profile_id_duplicate_count": 0,
+    "schema_valid": true
+  },
+  "input_modified": false,
+  "raw_data_modified": false,
+  "profile_id_renumbered": false,
+  "cdi_label_generated": false,
+  "triplet_generated": false,
+  "sampling_method": "uniform reservoir sampling without replacement"
+}

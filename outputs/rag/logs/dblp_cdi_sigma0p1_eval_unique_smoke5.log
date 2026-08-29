@@ -1,0 +1,17 @@
+This model was created with Sentence Transformers version 5.7.0, but you're using version 5.6.0. Consider updating to the latest version to avoid potential issues.
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 9088.32it/s]
+/home/lnx/RoCR_Reproduction_train/src/models/rocr_model.py:47: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  input_dim = self.sentence_encoder.get_sentence_embedding_dimension()
+Encode query abstracts:   0%|          | 0/1 [00:00<?, ?it/s]The `tokenize` method is deprecated, please use `preprocess` instead.
+Encode query abstracts: 100%|██████████| 1/1 [00:00<00:00,  3.03it/s]Encode query abstracts: 100%|██████████| 1/1 [00:00<00:00,  3.03it/s]
+Encode profile abstracts:   0%|          | 0/1 [00:00<?, ?it/s]Encode profile abstracts: 100%|██████████| 1/1 [00:00<00:00, 18.59it/s]
+Raw MIPS retrieval:   0%|          | 0/1 [00:00<?, ?it/s]Raw MIPS retrieval: 100%|██████████| 1/1 [00:00<00:00, 31.44it/s]
+Loading weights:   0%|          | 0/164 [00:00<?, ?it/s]Loading weights: 100%|██████████| 164/164 [00:00<00:00, 7781.29it/s]
+Gemma generation:   0%|          | 0/1 [00:00<?, ?it/s]Gemma generation: 100%|██████████| 1/1 [00:00<00:00,  1.65it/s]Gemma generation: 100%|██████████| 1/1 [00:00<00:00,  1.64it/s]
+{
+  "mode": "cdi",
+  "queries": 5,
+  "rouge1_fmeasure": 0.4016577207394363,
+  "rougeL_fmeasure": 0.4016577207394363,
+  "output": "/home/lnx/RoCR_Reproduction_train/outputs/rag/dblp_cdi_rag_cdi_seed42_global_sigma0p1_pool35_poolseed42_topk1_epoch10_eval_unique_smoke5.json"
+}

@@ -1,0 +1,61 @@
+{
+  "results_directory": "data/labels/llm_refinement_results",
+  "file_count": 5,
+  "json_valid_file_count": 5,
+  "total_label_count": 2500,
+  "keep_count": 1739,
+  "remove_count": 761,
+  "duplicate_label_id_count": 0,
+  "duplicate_unique_label_id_count": 0,
+  "duplicate_label_ids": {},
+  "missing_field_count": 0,
+  "records_with_missing_fields": 0,
+  "invalid_file_count": 0,
+  "invalid_record_count": 0,
+  "invalid_files": [],
+  "invalid_records": [],
+  "file_statistics": [
+    {
+      "file": "batch_0001_refined.json",
+      "json_valid": true,
+      "label_count": 500
+    },
+    {
+      "file": "batch_0002_refined.json",
+      "json_valid": true,
+      "label_count": 500
+    },
+    {
+      "file": "batch_0003_refined.json",
+      "json_valid": true,
+      "label_count": 500
+    },
+    {
+      "file": "batch_0004_refined.json",
+      "json_valid": true,
+      "label_count": 500
+    },
+    {
+      "file": "batch_0005_refined.json",
+      "json_valid": true,
+      "label_count": 500
+    }
+  ],
+  "required_fields": [
+    "category",
+    "confidence",
+    "decision",
+    "frequency",
+    "label_id",
+    "normalized_label",
+    "raw_label",
+    "reason"
+  ],
+  "valid_decisions": [
+    "keep",
+    "remove"
+  ],
+  "input_batches_modified": false,
+  "label_pool_generated": false,
+  "decision_modified": false
+}

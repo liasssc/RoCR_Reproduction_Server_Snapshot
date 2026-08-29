@@ -1,0 +1,203 @@
+{
+  "seed": 42,
+  "device_name": "FeFET2",
+  "device_variation_sigma_override": 0.1,
+  "effective_device_variation_sigma": {
+    "original": 0.1,
+    "cde": 0.1,
+    "cdi": 0.1
+  },
+  "noise_model": {
+    "original": "global_uniform_sigma",
+    "cde": "global_uniform_sigma",
+    "cdi": "global_uniform_sigma"
+  },
+  "noise_configuration_by_model": {
+    "original": {
+      "device_name": "FeFET2",
+      "device_variation_sigma_override": 0.1,
+      "effective_device_variation_sigma": 0.1,
+      "noise_model": "global_uniform_sigma"
+    },
+    "cde": {
+      "device_name": "FeFET2",
+      "device_variation_sigma_override": 0.1,
+      "effective_device_variation_sigma": 0.1,
+      "noise_model": "global_uniform_sigma"
+    },
+    "cdi": {
+      "device_name": "FeFET2",
+      "device_variation_sigma_override": 0.1,
+      "effective_device_variation_sigma": 0.1,
+      "noise_model": "global_uniform_sigma"
+    }
+  },
+  "test_path": "/home/lnx/RoCR_Reproduction_train/data/lamp2/user_based/test_inputs.json",
+  "results": [
+    {
+      "model": "Original",
+      "queries": 5,
+      "matched": 2,
+      "mips_accuracy": 0.4,
+      "mean_clean_top1_top2_margin": 0.0007833361625671387,
+      "mean_reference_score_abs_change": 0.0046690315008163456,
+      "query_results": [
+        {
+          "query_id": "120",
+          "profile_count": 5,
+          "reference_profile_id": "1203",
+          "noisy_profile_id": "1203",
+          "matched": true,
+          "reference_score_clean": 0.2162821888923645,
+          "reference_score_noisy": 0.21404822170734406
+        },
+        {
+          "query_id": "121",
+          "profile_count": 5,
+          "reference_profile_id": "1214",
+          "noisy_profile_id": "1211",
+          "matched": false,
+          "reference_score_clean": 0.21374961733818054,
+          "reference_score_noisy": 0.20770248770713806
+        },
+        {
+          "query_id": "122",
+          "profile_count": 20,
+          "reference_profile_id": "1226",
+          "noisy_profile_id": "1225",
+          "matched": false,
+          "reference_score_clean": 0.21656160056591034,
+          "reference_score_noisy": 0.2121855914592743
+        },
+        {
+          "query_id": "123",
+          "profile_count": 20,
+          "reference_profile_id": "1236",
+          "noisy_profile_id": "12312",
+          "matched": false,
+          "reference_score_clean": 0.21705204248428345,
+          "reference_score_noisy": 0.20894961059093475
+        },
+        {
+          "query_id": "124",
+          "profile_count": 20,
+          "reference_profile_id": "1246",
+          "noisy_profile_id": "1246",
+          "matched": true,
+          "reference_score_clean": 0.21724149584770203,
+          "reference_score_noisy": 0.21465587615966797
+        }
+      ]
+    },
+    {
+      "model": "RoCR-CDE",
+      "queries": 5,
+      "matched": 3,
+      "mips_accuracy": 0.6,
+      "mean_clean_top1_top2_margin": 0.0018222779035568237,
+      "mean_reference_score_abs_change": 0.004318898916244507,
+      "query_results": [
+        {
+          "query_id": "120",
+          "profile_count": 5,
+          "reference_profile_id": "1201",
+          "noisy_profile_id": "1201",
+          "matched": true,
+          "reference_score_clean": 0.23460668325424194,
+          "reference_score_noisy": 0.23235857486724854
+        },
+        {
+          "query_id": "121",
+          "profile_count": 5,
+          "reference_profile_id": "1210",
+          "noisy_profile_id": "1211",
+          "matched": false,
+          "reference_score_clean": 0.23580913245677948,
+          "reference_score_noisy": 0.2305086851119995
+        },
+        {
+          "query_id": "122",
+          "profile_count": 20,
+          "reference_profile_id": "12212",
+          "noisy_profile_id": "12212",
+          "matched": true,
+          "reference_score_clean": 0.23050189018249512,
+          "reference_score_noisy": 0.22657358646392822
+        },
+        {
+          "query_id": "123",
+          "profile_count": 20,
+          "reference_profile_id": "12312",
+          "noisy_profile_id": "12312",
+          "matched": true,
+          "reference_score_clean": 0.23382671177387238,
+          "reference_score_noisy": 0.2295595407485962
+        },
+        {
+          "query_id": "124",
+          "profile_count": 20,
+          "reference_profile_id": "12416",
+          "noisy_profile_id": "1245",
+          "matched": false,
+          "reference_score_clean": 0.23090794682502747,
+          "reference_score_noisy": 0.2250574827194214
+        }
+      ]
+    },
+    {
+      "model": "RoCR-CDI",
+      "queries": 5,
+      "matched": 4,
+      "mips_accuracy": 0.8,
+      "mean_clean_top1_top2_margin": 0.0020785629749298096,
+      "mean_reference_score_abs_change": 0.004621163010597229,
+      "query_results": [
+        {
+          "query_id": "120",
+          "profile_count": 5,
+          "reference_profile_id": "1204",
+          "noisy_profile_id": "1203",
+          "matched": false,
+          "reference_score_clean": 0.21511107683181763,
+          "reference_score_noisy": 0.2087801694869995
+        },
+        {
+          "query_id": "121",
+          "profile_count": 5,
+          "reference_profile_id": "1214",
+          "noisy_profile_id": "1214",
+          "matched": true,
+          "reference_score_clean": 0.20886623859405518,
+          "reference_score_noisy": 0.20419202744960785
+        },
+        {
+          "query_id": "122",
+          "profile_count": 20,
+          "reference_profile_id": "12214",
+          "noisy_profile_id": "12214",
+          "matched": true,
+          "reference_score_clean": 0.2136189341545105,
+          "reference_score_noisy": 0.21091553568840027
+        },
+        {
+          "query_id": "123",
+          "profile_count": 20,
+          "reference_profile_id": "12314",
+          "noisy_profile_id": "12314",
+          "matched": true,
+          "reference_score_clean": 0.21990443766117096,
+          "reference_score_noisy": 0.21428494155406952
+        },
+        {
+          "query_id": "124",
+          "profile_count": 20,
+          "reference_profile_id": "12413",
+          "noisy_profile_id": "12413",
+          "matched": true,
+          "reference_score_clean": 0.21440476179122925,
+          "reference_score_noisy": 0.21062695980072021
+        }
+      ]
+    }
+  ]
+}

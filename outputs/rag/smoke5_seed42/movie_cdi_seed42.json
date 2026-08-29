@@ -1,0 +1,74 @@
+{
+  "mode": "cdi",
+  "seed": 42,
+  "device_noise_seed": 42,
+  "retrieval_query_format": "movie_description_only",
+  "profile_embedding_type": "noisy",
+  "test_inputs": "data/lamp2/user_based/test_inputs.json",
+  "test_outputs": "data/lamp2/user_based/test_outputs.json",
+  "checkpoint": "outputs/checkpoints/cdi/epoch_10.pt",
+  "metrics": {
+    "queries": 5,
+    "valid_predictions": 5,
+    "invalid_predictions": 0,
+    "accuracy": 0.4,
+    "macro_f1": 0.1111111111111111
+  },
+  "results": [
+    {
+      "query_id": "120",
+      "gold_label": "twist ending",
+      "retrieved_profile_id": "1204",
+      "retrieved_tag": "action",
+      "retrieved_description": "As a CIA officer, Evelyn Salt swore an oath to duty, honor and country. Her loyalty will be tested when a defector accuses her of being a Russian spy. Salt goes on the run, using all her skills and years of experience as a covert operative to elude capture. Salt's efforts to prove her innocence only serve to cast doubt on her motives, as the hunt to uncover the truth behind her identity continues and the question remains: \"Who is Salt?\"",
+      "raw_output": "action",
+      "prediction": "action",
+      "valid_prediction": true,
+      "correct": false
+    },
+    {
+      "query_id": "121",
+      "gold_label": "twist ending",
+      "retrieved_profile_id": "1214",
+      "retrieved_tag": "twist ending",
+      "retrieved_description": "Jack Harper is one of the last few drone repairmen stationed on Earth. Part of a massive operation to extract vital resources after decades of war with a terrifying threat known as the Scavs, Jack’s mission is nearly complete. His existence is brought crashing down when he rescues a beautiful  stranger from a downed spacecraft. Her arrival triggers a chain of events that  forces him to question everything he knows and puts the fate of humanity in his hands.",
+      "raw_output": "Twist ending\n\nThe movie is about a drone repairman who is forced to question",
+      "prediction": "twist ending",
+      "valid_prediction": true,
+      "correct": true
+    },
+    {
+      "query_id": "122",
+      "gold_label": "romance",
+      "retrieved_profile_id": "12214",
+      "retrieved_tag": "action",
+      "retrieved_description": "Six months after the events depicted in The Matrix, Neo has proved to be a good omen for the free humans, as more and more humans are being freed from the matrix and brought to Zion, the one and only stronghold of the Resistance.  Neo himself has discovered his superpowers including super speed, ability to see the codes of the things inside the matrix and a certain degree of pre-cognition. But a nasty piece of news hits the human resistance: 250,000 machine sentinels are digging to Zion and would reach them in 72 hours. As Zion prepares for the ultimate war, Neo, Morpheus and Trinity are advised by the Oracle to find the Keymaker who would help them reach the Source.  Meanwhile Neo's recurrent dreams depicting Trinity's death have got him worried and as if it was not enough, Agent Smith has somehow escaped deletion, has become more powerful than before and has fixed Neo as his next target.",
+      "raw_output": "The tag is \"romance\".\n\nThe movie is about a man who is heartbroken",
+      "prediction": "romance",
+      "valid_prediction": true,
+      "correct": true
+    },
+    {
+      "query_id": "123",
+      "gold_label": "action",
+      "retrieved_profile_id": "12314",
+      "retrieved_tag": "action",
+      "retrieved_description": "Six months after the events depicted in The Matrix, Neo has proved to be a good omen for the free humans, as more and more humans are being freed from the matrix and brought to Zion, the one and only stronghold of the Resistance.  Neo himself has discovered his superpowers including super speed, ability to see the codes of the things inside the matrix and a certain degree of pre-cognition. But a nasty piece of news hits the human resistance: 250,000 machine sentinels are digging to Zion and would reach them in 72 hours. As Zion prepares for the ultimate war, Neo, Morpheus and Trinity are advised by the Oracle to find the Keymaker who would help them reach the Source.  Meanwhile Neo's recurrent dreams depicting Trinity's death have got him worried and as if it was not enough, Agent Smith has somehow escaped deletion, has become more powerful than before and has fixed Neo as his next target.",
+      "raw_output": "sci-fi\n\nThis movie is about a dystopian world where black magic is",
+      "prediction": "sci-fi",
+      "valid_prediction": true,
+      "correct": false
+    },
+    {
+      "query_id": "124",
+      "gold_label": "comedy",
+      "retrieved_profile_id": "12413",
+      "retrieved_tag": "action",
+      "retrieved_description": "Six months after the events depicted in The Matrix, Neo has proved to be a good omen for the free humans, as more and more humans are being freed from the matrix and brought to Zion, the one and only stronghold of the Resistance.  Neo himself has discovered his superpowers including super speed, ability to see the codes of the things inside the matrix and a certain degree of pre-cognition. But a nasty piece of news hits the human resistance: 250,000 machine sentinels are digging to Zion and would reach them in 72 hours. As Zion prepares for the ultimate war, Neo, Morpheus and Trinity are advised by the Oracle to find the Keymaker who would help them reach the Source.  Meanwhile Neo's recurrent dreams depicting Trinity's death have got him worried and as if it was not enough, Agent Smith has somehow escaped deletion, has become more powerful than before and has fixed Neo as his next target.",
+      "raw_output": "The tag is \"true story\".\n\nThe movie is a true story about Frank",
+      "prediction": "true story",
+      "valid_prediction": true,
+      "correct": false
+    }
+  ]
+}

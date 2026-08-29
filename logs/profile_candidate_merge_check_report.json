@@ -1,0 +1,168 @@
+{
+  "candidate_files": {
+    "amazon": {
+      "path": "data/profile_candidate/amazon_profile_candidate.json",
+      "record_count": 79982,
+      "json_valid": true,
+      "schema_fields_expected": [
+        "content",
+        "metadata",
+        "profile_id",
+        "source"
+      ],
+      "schema_distribution": {
+        "content|metadata|profile_id|source": 79982
+      },
+      "invalid_schema_count": 0,
+      "empty_content_count": 0,
+      "invalid_content_type_count": 0,
+      "source_distribution": {
+        "\"amazon\"": 79982
+      },
+      "expected_source": "amazon",
+      "expected_source_count": 79982,
+      "unexpected_source_count": 0,
+      "metadata_type_distribution": {
+        "object": 79982
+      },
+      "metadata_schema_distribution": {
+        "rating|verified_purchase": 79982
+      },
+      "metadata_field_types": {
+        "rating": {
+          "number": 79982
+        },
+        "verified_purchase": {
+          "boolean": 79982
+        }
+      },
+      "invalid_metadata_type_count": 0,
+      "profile_id_check": {
+        "total_profile_ids": 79982,
+        "duplicate_count": 0,
+        "invalid_count": 0,
+        "expected_prefix": "amazon_",
+        "expected_prefix_count": 79982,
+        "unexpected_prefix_count": 0
+      }
+    },
+    "movielens": {
+      "path": "data/profile_candidate/movielens_profile_candidate.json",
+      "record_count": 62423,
+      "json_valid": true,
+      "schema_fields_expected": [
+        "content",
+        "metadata",
+        "profile_id",
+        "source"
+      ],
+      "schema_distribution": {
+        "content|metadata|profile_id|source": 62423
+      },
+      "invalid_schema_count": 0,
+      "empty_content_count": 0,
+      "invalid_content_type_count": 0,
+      "source_distribution": {
+        "\"movielens\"": 62423
+      },
+      "expected_source": "movielens",
+      "expected_source_count": 62423,
+      "unexpected_source_count": 0,
+      "metadata_type_distribution": {
+        "object": 62423
+      },
+      "metadata_schema_distribution": {
+        "tags": 62423
+      },
+      "metadata_field_types": {
+        "tags": {
+          "array": 62423
+        }
+      },
+      "invalid_metadata_type_count": 0,
+      "profile_id_check": {
+        "total_profile_ids": 62423,
+        "duplicate_count": 0,
+        "invalid_count": 0,
+        "expected_prefix": "movielens_",
+        "expected_prefix_count": 62423,
+        "unexpected_prefix_count": 0
+      }
+    },
+    "dblp": {
+      "path": "data/profile_candidate/dblp_profile_sampled.json",
+      "record_count": 40000,
+      "json_valid": true,
+      "schema_fields_expected": [
+        "content",
+        "metadata",
+        "profile_id",
+        "source"
+      ],
+      "schema_distribution": {
+        "content|metadata|profile_id|source": 40000
+      },
+      "invalid_schema_count": 0,
+      "empty_content_count": 0,
+      "invalid_content_type_count": 0,
+      "source_distribution": {
+        "\"dblp\"": 40000
+      },
+      "expected_source": "dblp",
+      "expected_source_count": 40000,
+      "unexpected_source_count": 0,
+      "metadata_type_distribution": {
+        "object": 40000
+      },
+      "metadata_schema_distribution": {
+        "doc_type|venue|year": 40000
+      },
+      "metadata_field_types": {
+        "doc_type": {
+          "string": 40000
+        },
+        "venue": {
+          "string": 40000
+        },
+        "year": {
+          "integer": 40000
+        }
+      },
+      "invalid_metadata_type_count": 0,
+      "profile_id_check": {
+        "total_profile_ids": 40000,
+        "duplicate_count": 0,
+        "invalid_count": 0,
+        "expected_prefix": "dblp_",
+        "expected_prefix_count": 40000,
+        "unexpected_prefix_count": 0
+      }
+    }
+  },
+  "profile_id_cross_file_check": {
+    "pairwise": {
+      "amazon_vs_movielens": {
+        "conflict_count": 0,
+        "examples": []
+      },
+      "amazon_vs_dblp": {
+        "conflict_count": 0,
+        "examples": []
+      },
+      "movielens_vs_dblp": {
+        "conflict_count": 0,
+        "examples": []
+      }
+    },
+    "total_unique_conflicting_ids": 0,
+    "passed": true
+  },
+  "merge_recommendation": {
+    "safe_to_merge": true,
+    "reason": "All candidate files passed schema, content, source, metadata, and profile_id checks.",
+    "failed_conditions": []
+  },
+  "input_files_modified": false,
+  "profile_all_generated": false,
+  "profile_ids_renumbered": false
+}

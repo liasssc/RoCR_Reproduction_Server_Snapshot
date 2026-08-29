@@ -1,0 +1,32 @@
+{
+  "input_file": "data/profile_candidate/dblp_sampled.json",
+  "output_file": "data/profile_candidate/dblp_profile_candidate.json",
+  "input_count": 40000,
+  "output_count": 40000,
+  "empty_content_count": 0,
+  "title_missing_count": 0,
+  "abstract_missing_count": 6451,
+  "keywords_missing_count": 9272,
+  "json_valid": true,
+  "metadata_validation": {
+    "required_fields": [
+      "object_type",
+      "source_id",
+      "attributes.venue",
+      "attributes.year",
+      "attributes.keywords"
+    ],
+    "incomplete_metadata_count": 0,
+    "all_metadata_complete": true
+  },
+  "input_sha256_before": "0f83fe4bbf5e95197e428c09ed2c3e9bf4082f750c6fba950ae45a47f66a759b",
+  "input_sha256_after": "0f83fe4bbf5e95197e428c09ed2c3e9bf4082f750c6fba950ae45a47f66a759b",
+  "input_hash_unchanged": true,
+  "raw_dblp_archive_read": false,
+  "old_dblp_profile_read": false,
+  "profile_id_generated": false,
+  "label_generated": false,
+  "label_pool_generated": false,
+  "cde_cdi_generated": false,
+  "triplet_generated": false
+}

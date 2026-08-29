@@ -1,0 +1,9 @@
+{
+  "total_valid_records_scanned": 4417015,
+  "invalid_records_skipped": 0,
+  "target_sample_count": 45064,
+  "actual_sampled_count": 45064,
+  "seed": 42,
+  "input_file": "data/profile_candidate/dblp_cdi_content_records.json",
+  "output_file": "data/profile_candidate/dblp_cdi_sampled.json"
+}

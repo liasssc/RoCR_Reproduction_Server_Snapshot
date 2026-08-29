@@ -1,0 +1,9 @@
+{
+  "input_file": "data/profile_candidate/dblp_cdi_sampled.json",
+  "total_records": 45064,
+  "train_records": 36051,
+  "test_records": 9013,
+  "train_ratio": 0.8,
+  "test_ratio": 0.2,
+  "seed": 42
+}

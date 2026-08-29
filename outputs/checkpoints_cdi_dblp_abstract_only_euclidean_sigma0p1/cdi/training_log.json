@@ -1,0 +1,41 @@
+[
+  {
+    "epoch": 1,
+    "loss": 0.014126520251836602,
+    "positive_distance_mean": 0.06446324132562878,
+    "negative_distance_mean": 0.3111630791298563,
+    "distance_gap_mean": 0.2466998381282826,
+    "active_triplet_ratio": 0.13342209647443898,
+    "margin_satisfied_ratio": 0.866577903525561,
+    "anchor_norm_mean": 0.4886716519019524,
+    "positive_norm_mean": 0.48867905718262244,
+    "negative_norm_mean": 0.4891317223170631,
+    "learning_rate": 2e-05
+  },
+  {
+    "epoch": 2,
+    "loss": 9.311187526382212e-05,
+    "positive_distance_mean": 0.06816655913423306,
+    "negative_distance_mean": 0.3584113511353775,
+    "distance_gap_mean": 0.290244791617569,
+    "active_triplet_ratio": 0.0032176638650800254,
+    "margin_satisfied_ratio": 0.99678233613492,
+    "anchor_norm_mean": 0.501505028486933,
+    "positive_norm_mean": 0.5017030837681287,
+    "negative_norm_mean": 0.49666326808048544,
+    "learning_rate": 2e-05
+  },
+  {
+    "epoch": 3,
+    "loss": 1.4506597863940378e-05,
+    "positive_distance_mean": 0.07282004860719825,
+    "negative_distance_mean": 0.38209120847855405,
+    "distance_gap_mean": 0.30927116160405854,
+    "active_triplet_ratio": 0.0008598929294610413,
+    "margin_satisfied_ratio": 0.9991401070705389,
+    "anchor_norm_mean": 0.5128259059113143,
+    "positive_norm_mean": 0.5131974807675346,
+    "negative_norm_mean": 0.49809854372057394,
+    "learning_rate": 2e-05
+  }
+]

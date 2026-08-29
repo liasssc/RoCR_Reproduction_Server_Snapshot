@@ -1,0 +1,704 @@
+{
+  "data_scale": {
+    "batch_count": 20,
+    "expected_batch_count": 20,
+    "total_input_movie_count": 10000,
+    "total_output_cde_profile_count": 3793,
+    "average_output_per_batch": 189.65,
+    "deleted_count": 6207,
+    "deletion_ratio": 0.6207,
+    "data_size_status": "sufficient",
+    "batch_output_counts": {
+      "batch_0001_cde_labeled.json": 396,
+      "batch_0002_cde_labeled.json": 260,
+      "batch_0003_cde_labeled.json": 291,
+      "batch_0004_cde_labeled.json": 223,
+      "batch_0005_cde_labeled.json": 217,
+      "batch_0006_cde_labeled.json": 186,
+      "batch_0007_cde_labeled.json": 190,
+      "batch_0008_cde_labeled.json": 205,
+      "batch_0009_cde_labeled.json": 148,
+      "batch_0010_cde_labeled.json": 169,
+      "batch_0011_cde_labeled.json": 153,
+      "batch_0012_cde_labeled.json": 144,
+      "batch_0013_cde_labeled.json": 141,
+      "batch_0014_cde_labeled.json": 177,
+      "batch_0015_cde_labeled.json": 171,
+      "batch_0016_cde_labeled.json": 145,
+      "batch_0017_cde_labeled.json": 149,
+      "batch_0018_cde_labeled.json": 128,
+      "batch_0019_cde_labeled.json": 163,
+      "batch_0020_cde_labeled.json": 137
+    }
+  },
+  "schema_validation": {
+    "json_valid": true,
+    "schema_all_passed": true,
+    "missing_batches": [],
+    "json_errors": [],
+    "schema_error_count": 0,
+    "schema_error_examples": []
+  },
+  "label_quality": {
+    "unique_label_count": 197,
+    "unique_semantic_label_count": 171,
+    "empty_label_count": 0,
+    "case_duplicate_group_count": 24,
+    "case_duplicate_groups": {
+      "children": [
+        "Children",
+        "children"
+      ],
+      "fantasy": [
+        "Fantasy",
+        "fantasy"
+      ],
+      "comedy": [
+        "Comedy",
+        "comedy"
+      ],
+      "crime": [
+        "Crime",
+        "crime"
+      ],
+      "romance": [
+        "Romance",
+        "romance"
+      ],
+      "action": [
+        "Action",
+        "action"
+      ],
+      "animation": [
+        "Animation",
+        "animation"
+      ],
+      "drama": [
+        "Drama",
+        "drama"
+      ],
+      "suspense": [
+        "Suspense",
+        "suspense"
+      ],
+      "thriller": [
+        "Thriller",
+        "thriller"
+      ],
+      "coming of age": [
+        "Coming of age",
+        "coming of age"
+      ],
+      "sci-fi": [
+        "Sci-Fi",
+        "sci-fi"
+      ],
+      "horror": [
+        "Horror",
+        "horror"
+      ],
+      "biography": [
+        "Biography",
+        "biography"
+      ],
+      "musical": [
+        "Musical",
+        "musical"
+      ],
+      "war": [
+        "War",
+        "war"
+      ],
+      "screwball comedy": [
+        "Screwball Comedy",
+        "screwball comedy"
+      ],
+      "family": [
+        "Family",
+        "family"
+      ],
+      "humorous": [
+        "Humorous",
+        "humorous"
+      ],
+      "history": [
+        "History",
+        "history"
+      ],
+      "film noir": [
+        "Film Noir",
+        "film noir"
+      ],
+      "adventure": [
+        "Adventure",
+        "adventure"
+      ],
+      "touching": [
+        "Touching",
+        "touching"
+      ],
+      "emotional": [
+        "Emotional",
+        "emotional"
+      ]
+    },
+    "semantic_duplicate_group_count": 24,
+    "semantic_duplicate_groups": {
+      "children": [
+        "Children",
+        "children"
+      ],
+      "fantasy": [
+        "Fantasy",
+        "fantasy"
+      ],
+      "comedy": [
+        "Comedy",
+        "comedy"
+      ],
+      "crime": [
+        "Crime",
+        "crime"
+      ],
+      "romance": [
+        "Romance",
+        "Romance ",
+        "romance"
+      ],
+      "action": [
+        "Action",
+        "action"
+      ],
+      "animation": [
+        "Animation",
+        "animation"
+      ],
+      "drama": [
+        "Drama",
+        "drama"
+      ],
+      "suspense": [
+        "Suspense",
+        "suspense"
+      ],
+      "thriller": [
+        "Thriller",
+        "thriller"
+      ],
+      "coming of age": [
+        "Coming of age",
+        "coming of age"
+      ],
+      "sci-fi": [
+        "Sci-Fi",
+        "sci-fi",
+        "science fiction"
+      ],
+      "horror": [
+        "Horror",
+        "horror"
+      ],
+      "biography": [
+        "Biography",
+        "biography"
+      ],
+      "musical": [
+        "Musical",
+        "musical"
+      ],
+      "war": [
+        "War",
+        "war"
+      ],
+      "screwball comedy": [
+        "Screwball Comedy",
+        "screwball comedy"
+      ],
+      "family": [
+        "Family",
+        "family"
+      ],
+      "humorous": [
+        "Humorous",
+        "humorous"
+      ],
+      "history": [
+        "History",
+        "history"
+      ],
+      "film noir": [
+        "Film Noir",
+        "film noir"
+      ],
+      "adventure": [
+        "Adventure",
+        "adventure"
+      ],
+      "touching": [
+        "Touching",
+        "touching"
+      ],
+      "emotional": [
+        "Emotional",
+        "emotional"
+      ]
+    },
+    "label_frequency_distribution": {
+      "comedy": 428,
+      "musical": 273,
+      "romance": 230,
+      "drama": 220,
+      "action": 199,
+      "horror": 167,
+      "crime": 154,
+      "sci-fi": 138,
+      "war": 135,
+      "animation": 117,
+      "family": 115,
+      "coming of age": 99,
+      "thriller": 99,
+      "documentary": 96,
+      "film noir": 95,
+      "surreal": 86,
+      "adventure": 85,
+      "history": 82,
+      "fantasy": 80,
+      "mystery": 80,
+      "politics": 76,
+      "dark comedy": 71,
+      "western": 63,
+      "satire": 59,
+      "neo-noir": 48,
+      "road movie": 45,
+      "friendship": 37,
+      "funny": 24,
+      "atmospheric": 20,
+      "biography": 20,
+      "suspense": 19,
+      "Romance": 14,
+      "children": 14,
+      "science fiction": 12,
+      "touching": 12,
+      "based on a book": 11,
+      "Comedy": 10,
+      "disturbing": 9,
+      "Drama": 8,
+      "based on novel or book": 7,
+      "humorous": 7,
+      "Crime": 6,
+      "social issues": 6,
+      "Action": 5,
+      "Horror": 5,
+      "murder": 5,
+      "nostalgic": 5,
+      "Biography": 4,
+      "world war ii": 4,
+      "Adventure": 3,
+      "Thriller": 3,
+      "emotional": 3,
+      "post-apocalyptic": 3,
+      "psychological": 3,
+      "scary": 3,
+      "spoof": 3,
+      "survival": 3,
+      "tense": 3,
+      "witty": 3,
+      "Fantasy": 2,
+      "History": 2,
+      "Nostalgia Critic": 2,
+      "Sci-Fi": 2,
+      "Sundance Grand Jury Prize: Dramatic": 2,
+      "War": 2,
+      "based on play or musical": 2,
+      "cinematography": 2,
+      "courtroom": 2,
+      "cult classic": 2,
+      "falling in love": 2,
+      "family relationships": 2,
+      "gangster": 2,
+      "heartwarming": 2,
+      "love": 2,
+      "music": 2,
+      "noir": 2,
+      "off-beat comedy": 2,
+      "quirky humor": 2,
+      "sibling relationship": 2,
+      "sports": 2,
+      "AGE DISPARITY ROMANCE": 1,
+      "Animation": 1,
+      "Children": 1,
+      "Coming of age": 1,
+      "Emotional": 1,
+      "FAMILY GATHERINGS": 1,
+      "Family": 1,
+      "Film Noir": 1,
+      "Funny as hell": 1,
+      "Funny when your 10. Less funny when your not.": 1,
+      "Gabrielle Anwar": 1,
+      "Good Comedy": 1,
+      "Howard Deutch": 1,
+      "Humorous": 1,
+      "Megan Ward": 1,
+      "Musical": 1,
+      "Nostalgia Critic's Top 20": 1,
+      "Peter Gabriel music": 1,
+      "Romance ": 1,
+      "STAR-CROSSED LOVERS": 1,
+      "Screwball Comedy": 1,
+      "Slow paced": 1,
+      "Suspense": 1,
+      "Touching": 1,
+      "Viggo Mortensen": 1,
+      "alien": 1,
+      "alien life-form": 1,
+      "andy warhol": 1,
+      "animation filmmaking": 1,
+      "anthology": 1,
+      "arranged marriage": 1,
+      "attraction": 1,
+      "bank robbery": 1,
+      "best comedy of '90": 1,
+      "black humor": 1,
+      "civil war": 1,
+      "country music": 1,
+      "courtroom drama": 1,
+      "dance lesson": 1,
+      "dark fantasy": 1,
+      "disturbing images": 1,
+      "doctor patient relationship": 1,
+      "drug crime": 1,
+      "dwarf": 1,
+      "dysfunctional family": 1,
+      "dystopia": 1,
+      "fake documentary": 1,
+      "fatal attraction": 1,
+      "female friendship": 1,
+      "friendship bracelet": 1,
+      "gang war": 1,
+      "global warming": 1,
+      "gloves": 1,
+      "grandparent grandchild relationship": 1,
+      "great soundtrack": 1,
+      "grieving parents": 1,
+      "harvard law school": 1,
+      "heist": 1,
+      "historical figure": 1,
+      "horror of war": 1,
+      "hostage": 1,
+      "hostage-taking": 1,
+      "imax": 1,
+      "intense": 1,
+      "interracial friendship": 1,
+      "italian bittersweet romance": 1,
+      "kids and family": 1,
+      "korean war": 1,
+      "lesbian relationship": 1,
+      "looking for  birth parents": 1,
+      "love story": 1,
+      "love triangle": 1,
+      "lover (female)": 1,
+      "magic": 1,
+      "marriage": 1,
+      "melodrama": 1,
+      "melodramatic": 1,
+      "military": 1,
+      "multiple storylines": 1,
+      "musicians": 1,
+      "nostalgia": 1,
+      "organized crime": 1,
+      "parents": 1,
+      "period drama": 1,
+      "political prisoner": 1,
+      "politician": 1,
+      "psychodrama": 1,
+      "psychological drama": 1,
+      "psychology": 1,
+      "related:Star Wars": 1,
+      "religion": 1,
+      "revenge": 1,
+      "robbery": 1,
+      "school shooting": 1,
+      "sci fi": 1,
+      "screwball comedy": 1,
+      "serial murder": 1,
+      "slapstick comedy": 1,
+      "slapstick humor": 1,
+      "small western town": 1,
+      "some funny parts": 1,
+      "soundtrack": 1,
+      "spanish civil war": 1,
+      "stand-up comedy": 1,
+      "stupid but funny": 1,
+      "summer school": 1,
+      "supernatural": 1,
+      "suspicion of murder": 1,
+      "time travel": 1,
+      "to see: horror/comedy": 1,
+      "unfunny": 1,
+      "vampire": 1,
+      "war criminal": 1,
+      "warner": 1,
+      "wife husband relationship": 1,
+      "wired 50 greatest soundtracks": 1,
+      "world war i": 1
+    },
+    "top_50_labels": [
+      {
+        "label": "comedy",
+        "count": 428
+      },
+      {
+        "label": "musical",
+        "count": 273
+      },
+      {
+        "label": "romance",
+        "count": 230
+      },
+      {
+        "label": "drama",
+        "count": 220
+      },
+      {
+        "label": "action",
+        "count": 199
+      },
+      {
+        "label": "horror",
+        "count": 167
+      },
+      {
+        "label": "crime",
+        "count": 154
+      },
+      {
+        "label": "sci-fi",
+        "count": 138
+      },
+      {
+        "label": "war",
+        "count": 135
+      },
+      {
+        "label": "animation",
+        "count": 117
+      },
+      {
+        "label": "family",
+        "count": 115
+      },
+      {
+        "label": "thriller",
+        "count": 99
+      },
+      {
+        "label": "coming of age",
+        "count": 99
+      },
+      {
+        "label": "documentary",
+        "count": 96
+      },
+      {
+        "label": "film noir",
+        "count": 95
+      },
+      {
+        "label": "surreal",
+        "count": 86
+      },
+      {
+        "label": "adventure",
+        "count": 85
+      },
+      {
+        "label": "history",
+        "count": 82
+      },
+      {
+        "label": "fantasy",
+        "count": 80
+      },
+      {
+        "label": "mystery",
+        "count": 80
+      },
+      {
+        "label": "politics",
+        "count": 76
+      },
+      {
+        "label": "dark comedy",
+        "count": 71
+      },
+      {
+        "label": "western",
+        "count": 63
+      },
+      {
+        "label": "satire",
+        "count": 59
+      },
+      {
+        "label": "neo-noir",
+        "count": 48
+      },
+      {
+        "label": "road movie",
+        "count": 45
+      },
+      {
+        "label": "friendship",
+        "count": 37
+      },
+      {
+        "label": "funny",
+        "count": 24
+      },
+      {
+        "label": "biography",
+        "count": 20
+      },
+      {
+        "label": "atmospheric",
+        "count": 20
+      },
+      {
+        "label": "suspense",
+        "count": 19
+      },
+      {
+        "label": "children",
+        "count": 14
+      },
+      {
+        "label": "Romance",
+        "count": 14
+      },
+      {
+        "label": "touching",
+        "count": 12
+      },
+      {
+        "label": "science fiction",
+        "count": 12
+      },
+      {
+        "label": "based on a book",
+        "count": 11
+      },
+      {
+        "label": "Comedy",
+        "count": 10
+      },
+      {
+        "label": "disturbing",
+        "count": 9
+      },
+      {
+        "label": "Drama",
+        "count": 8
+      },
+      {
+        "label": "based on novel or book",
+        "count": 7
+      },
+      {
+        "label": "humorous",
+        "count": 7
+      },
+      {
+        "label": "Crime",
+        "count": 6
+      },
+      {
+        "label": "social issues",
+        "count": 6
+      },
+      {
+        "label": "murder",
+        "count": 5
+      },
+      {
+        "label": "Action",
+        "count": 5
+      },
+      {
+        "label": "nostalgic",
+        "count": 5
+      },
+      {
+        "label": "Horror",
+        "count": 5
+      },
+      {
+        "label": "Biography",
+        "count": 4
+      },
+      {
+        "label": "world war ii",
+        "count": 4
+      },
+      {
+        "label": "spoof",
+        "count": 3
+      }
+    ]
+  },
+  "label_category_statistics": {
+    "category_counts": {
+      "genre": 2052,
+      "theme": 376,
+      "style": 334
+    },
+    "label_counts": {
+      "genre": {
+        "action": 204,
+        "animation": 118,
+        "comedy": 438,
+        "crime": 160,
+        "documentary": 96,
+        "drama": 228,
+        "horror": 172,
+        "romance": 245,
+        "sci-fi": 152,
+        "thriller": 102,
+        "war": 137
+      },
+      "theme": {
+        "coming of age": 100,
+        "family": 116,
+        "history": 84,
+        "politics": 76
+      },
+      "style": {
+        "film noir": 96,
+        "neo-noir": 48,
+        "road movie": 45,
+        "satire": 59,
+        "surreal": 86
+      }
+    }
+  },
+  "movie_id_validation": {
+    "movie_id_count": 3793,
+    "duplicate_movie_id_count": 0,
+    "duplicate_movie_ids": [],
+    "cross_batch_overlap_count": 0,
+    "cross_batch_overlap_movie_ids": [],
+    "order_anomaly_count": 0,
+    "order_anomaly_examples": []
+  },
+  "cde_training_scale_estimate": {
+    "negative_sampling_k": 5,
+    "positive_count": 3793,
+    "estimated_triplets": 18965
+  },
+  "final_assessment": {
+    "data_size_status": "sufficient",
+    "label_count_reasonable": true,
+    "ready_for_labeled_profile_merge": true,
+    "recommended_next_step": "label_pool_merge",
+    "reason": "CDE profile count, schema, labels, and movie IDs pass merge prerequisites."
+  }
+}

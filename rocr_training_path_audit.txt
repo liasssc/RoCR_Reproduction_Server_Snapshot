@@ -1,0 +1,627 @@
+===== CURRENT ROCR MODEL =====
+     1	"""End-to-end differentiable RoCR model."""
+     2	
+     3	from __future__ import annotations
+     4	
+     5	from contextlib import contextmanager
+     6	from pathlib import Path
+     7	from typing import Iterator, Sequence
+     8	
+     9	import torch
+    10	from sentence_transformers import SentenceTransformer
+    11	from torch import Tensor, nn
+    12	
+    13	from .device_variation import DeviceVariation
+    14	from .reshape_mlp import MLPReshape
+    15	
+    16	
+    17	ROOT = Path(__file__).resolve().parents[2]
+    18	DEFAULT_MODEL_PATH = ROOT / "models/all-MiniLM-L6-v2"
+    19	
+    20	
+    21	class RoCRModel(nn.Module):
+    22	    """Sentence encoder, MLP reshape, and FeFET2 variation pipeline."""
+    23	
+    24	    def __init__(
+    25	        self,
+    26	        model_path: str | Path = DEFAULT_MODEL_PATH,
+    27	        embedding_dim: int = 64,
+    28	        precision: str = "int8",
+    29	        device_name: str = "FeFET2",
+    30	        device_variation_sigma: float | None = None,
+    31	        device: str | torch.device | None = None,
+    32	    ) -> None:
+    33	        super().__init__()
+    34	        path = Path(model_path)
+    35	        if not path.is_dir():
+    36	            raise FileNotFoundError(f"Local sentence model not found: {path}")
+    37	        selected_device = torch.device(
+    38	            device
+    39	            if device is not None
+    40	            else ("cuda" if torch.cuda.is_available() else "cpu")
+    41	        )
+    42	        self.sentence_encoder = SentenceTransformer(
+    43	            str(path),
+    44	            device=str(selected_device),
+    45	            local_files_only=True,
+    46	        )
+    47	        input_dim = self.sentence_encoder.get_sentence_embedding_dimension()
+    48	        if input_dim is None:
+    49	            raise ValueError("Sentence encoder did not report its dimension.")
+    50	        self.reshape_module = MLPReshape(int(input_dim), embedding_dim)
+    51	        self.device_variation = DeviceVariation(
+    52	            embedding_dim=embedding_dim,
+    53	            precision=precision,
+    54	            device_name=device_name,
+    55	            global_sigma=device_variation_sigma,
+    56	        )
+    57	        self.to(selected_device)
+    58	
+    59	    @property
+    60	    def current_device(self) -> torch.device:
+    61	        return next(self.sentence_encoder.parameters()).device
+    62	
+    63	    @property
+    64	    def transformer_module(self) -> nn.Module:
+    65	        module = self.sentence_encoder._first_module()
+    66	        if not isinstance(module, nn.Module):
+    67	            raise TypeError("SentenceTransformer first module is invalid.")
+    68	        return module
+    69	
+    70	    @contextmanager
+    71	    def _transformer_dropout(self, rate: float) -> Iterator[None]:
+    72	        if not 0.0 <= rate < 1.0:
+    73	            raise ValueError("dropout rate must be in [0, 1).")
+    74	        dropouts = [
+    75	            module
+    76	            for module in self.transformer_module.modules()
+    77	            if isinstance(module, nn.Dropout)
+    78	        ]
+    79	        if not dropouts:
+    80	            raise RuntimeError("No Transformer nn.Dropout modules were found.")
+    81	        states = {
+    82	            module: module.training
+    83	            for module in self.sentence_encoder.modules()
+    84	        }
+    85	        probabilities = {module: module.p for module in dropouts}
+    86	        try:
+    87	            self.sentence_encoder.eval()
+    88	            self.transformer_module.train(rate > 0.0)
+    89	            for module in dropouts:
+    90	                module.p = rate
+    91	            yield
+    92	        finally:
+    93	            for module, probability in probabilities.items():
+    94	                module.p = probability
+    95	            for module, training in states.items():
+    96	                module.training = training
+    97	
+    98	    def encode_texts(
+    99	        self,
+   100	        texts: Sequence[str],
+   101	        dropout_rate: float = 0.0,
+   102	    ) -> Tensor:
+   103	        text_batch = list(texts)
+   104	        if not text_batch or any(
+   105	            not isinstance(text, str) or not text.strip()
+   106	            for text in text_batch
+   107	        ):
+   108	            raise ValueError("texts must contain non-empty strings.")
+   109	        features = self.sentence_encoder.tokenize(text_batch)
+   110	        features = {
+   111	            key: value.to(self.current_device)
+   112	            if isinstance(value, Tensor)
+   113	            else value
+   114	            for key, value in features.items()
+   115	        }
+   116	        with self._transformer_dropout(dropout_rate):
+   117	            output = self.sentence_encoder(features)
+   118	        embedding = output.get("sentence_embedding")
+   119	        if not isinstance(embedding, Tensor):
+   120	            raise RuntimeError("Sentence encoder returned no sentence embedding.")
+   121	        return embedding
+   122	
+   123	    def forward(
+   124	        self,
+   125	        texts: Sequence[str],
+   126	        dropout_rate: float = 0.0,
+   127	    ) -> dict[str, Tensor]:
+   128	        sentence_embedding = self.encode_texts(texts, dropout_rate)
+   129	        embedding_clean = self.reshape_module(sentence_embedding)
+   130	        embedding_noisy = self.device_variation(embedding_clean)
+   131	        return {
+   132	            "embedding_clean": embedding_clean,
+   133	            "embedding_noisy": embedding_noisy,
+   134	        }
+   135	
+   136	
+   137	__all__ = ["RoCRModel"]
+===== LEGACY AUTOENCODER CLASS =====
+            device=x.device,
+            dtype=x.dtype
+        )
+
+        selected_variance = variance_tensor[level]
+
+        std = torch.sqrt(
+            selected_variance
+        )
+
+    noise = torch.randn_like(x) * std
+
+    return x + noise
+
+
+# =====================================
+# Reshape Module
+# =====================================
+
+class ReshapeAutoEncoder(nn.Module):
+
+    def __init__(self, input_dim=384, cim_dim=64):
+        super().__init__()
+
+        self.encoder = nn.Linear(
+            input_dim,
+            cim_dim
+        )
+
+        self.decoder = nn.Linear(
+            cim_dim,
+            input_dim
+        )
+
+    def forward(self, embedding):
+        z = self.encoder(embedding)
+
+        z = F.normalize(
+            z,
+            p=2,
+            dim=1
+        )
+
+        z_quant = quantize_int8_ste(z)
+
+        z_noisy = inject_device_variation(
+            z_quant,
+            DEVICE_VARIATION["variance"]
+        )
+
+        z_noisy = F.normalize(
+            z_noisy,
+            p=2,
+            dim=1
+        )
+
+        reconstructed = self.decoder(z_noisy)
+
+        reconstructed = F.normalize(
+            reconstructed,
+            p=2,
+            dim=1
+        )
+
+        return z_noisy, reconstructed
+
+
+# =====================================
+# Encode Texts
+# =====================================
+
+def encode_with_dropout(
+    model,
+    tokenizer,
+    texts,
+    dropout_rate,
+    device
+):
+    set_dropout_rate(
+        model,
+        dropout_rate
+===== LEGACY MODEL AND OPTIMIZER =====
+    shuffle=True,
+    collate_fn=collate_fn
+)
+
+
+# =====================================
+# Load Model
+# =====================================
+
+print("Loading RoCR embedding model...")
+
+tokenizer = AutoTokenizer.from_pretrained(
+    BASE_MODEL_DIR
+)
+
+model = AutoModel.from_pretrained(
+    BASE_MODEL_DIR
+)
+
+model.to(DEVICE)
+
+reshape_module = ReshapeAutoEncoder(
+    input_dim=ORIGINAL_DIM,
+    cim_dim=CIM_DIM
+)
+
+reshape_module.to(DEVICE)
+
+print(f"Model loaded on device: {DEVICE}")
+print(f"Using device variation: {DEVICE_VARIATION['name']}")
+
+
+# =====================================
+# Loss and Optimizer
+# =====================================
+
+triplet_loss_fn = TripletMarginLoss(
+    margin=1.0,
+    p=2
+)
+
+optimizer = torch.optim.AdamW(
+    list(model.parameters()) +
+    list(reshape_module.parameters()),
+    lr=LEARNING_RATE
+)
+
+
+# =====================================
+# Training Loop
+# =====================================
+
+print("Start noise-aware training...")
+
+for epoch in range(EPOCHS):
+
+    total_loss = 0.0
+
+    for step, batch in enumerate(dataloader):
+
+        optimizer.zero_grad(
+            set_to_none=True
+        )
+
+        anchor_texts = batch["anchor"]
+        positive_texts = batch["positive"]
+        negative_texts = batch["negative"]
+        sources = batch["source"]
+
+        # -----------------------------
+        # 1. Generate embeddings
+===== LEGACY FORWARD AND LOSS =====
+        #     model=model,
+        #     tokenizer=tokenizer,
+        #     negative_texts=negative_texts,
+        #     sources=sources,
+        #     device=DEVICE
+        # )
+
+        # 基于MIPS的负例构造，不用丢弃率进行区分
+        negative_embeddings = encode_with_dropout(
+            model=model,
+            tokenizer=tokenizer,
+            texts=negative_texts,
+            dropout_rate=0.0,
+            device=DEVICE
+        )
+
+
+        # -----------------------------
+        # 2. Reshape + quantize + noise
+        # -----------------------------
+
+        anchor_cim, anchor_recon = reshape_module(
+            anchor_embeddings
+        )
+
+        positive_cim, positive_recon = reshape_module(
+            positive_embeddings
+        )
+
+        negative_cim, negative_recon = reshape_module(
+            negative_embeddings
+        )
+
+        # -----------------------------
+        # 3. Loss
+        # -----------------------------
+
+        triplet_loss = triplet_loss_fn(
+            anchor_cim,
+            positive_cim,
+            negative_cim
+        )
+
+        recon_loss = (
+            F.mse_loss(anchor_recon, anchor_embeddings.detach()) +
+            F.mse_loss(positive_recon, positive_embeddings.detach()) +
+            F.mse_loss(negative_recon, negative_embeddings.detach())
+        ) / 3.0
+
+        loss = triplet_loss + RECON_LOSS_WEIGHT * recon_loss
+
+        # -----------------------------
+        # 4. Backprop
+        # -----------------------------
+
+        loss.backward()
+
+        optimizer.step()
+
+        total_loss += loss.item()
+
+        if step % PRINT_EVERY == 0:
+            print(
+                f"Epoch {epoch + 1} | "
+                f"Step {step} | "
+                f"Loss {loss.item():.4f} | "
+                f"Triplet {triplet_loss.item():.4f} | "
+                f"Recon {recon_loss.item():.4f}"
+            )
+
+        del anchor_embeddings
+        del positive_embeddings
+        del negative_embeddings
+        del anchor_cim
+        del positive_cim
+        del negative_cim
+        del anchor_recon
+        del positive_recon
+        del negative_recon
+        del loss
+
+===== STRICT ROCR MODEL =====
+     1	import torch
+     2	import torch.nn as nn
+     3	import torch.nn.functional as F
+     4	
+     5	from transformers import AutoModel
+     6	
+     7	from src.strict.device_variation import apply_cim_constraint
+     8	
+     9	
+    10	class FlexibleReshapeModule(nn.Module):
+    11	
+    12	    def __init__(
+    13	        self,
+    14	        input_dim: int,
+    15	        target_dim: int,
+    16	        precision: str
+    17	    ):
+    18	        super().__init__()
+    19	
+    20	        self.input_dim = input_dim
+    21	        self.target_dim = target_dim
+    22	        self.precision = precision
+    23	
+    24	        self.encoder = nn.Sequential(
+    25	            nn.Linear(input_dim, input_dim),
+    26	            nn.ReLU(),
+    27	            nn.Linear(input_dim, target_dim)
+    28	        )
+    29	
+    30	        self.decoder = nn.Sequential(
+    31	            nn.Linear(target_dim, input_dim),
+    32	            nn.ReLU(),
+    33	            nn.Linear(input_dim, input_dim)
+    34	        )
+    35	
+    36	    def forward(
+    37	        self,
+    38	        embedding: torch.Tensor,
+    39	        sigma: float,
+    40	        add_noise: bool
+    41	    ):
+    42	        clean_z = self.encoder(embedding)
+    43	
+    44	        clean_z = F.normalize(
+    45	            clean_z,
+    46	            p=2,
+    47	            dim=1
+    48	        )
+    49	
+    50	        noisy_z = apply_cim_constraint(
+    51	            clean_z,
+    52	            precision=self.precision,
+    53	            sigma=sigma,
+    54	            add_noise=add_noise
+    55	        )
+    56	
+    57	        noisy_z = F.normalize(
+    58	            noisy_z,
+    59	            p=2,
+    60	            dim=1
+    61	        )
+    62	
+    63	        reconstructed = self.decoder(noisy_z)
+    64	
+    65	        reconstructed = F.normalize(
+    66	            reconstructed,
+    67	            p=2,
+    68	            dim=1
+    69	        )
+    70	
+    71	        return clean_z, noisy_z, reconstructed
+    72	
+    73	
+    74	class RoCREndToEndModel(nn.Module):
+    75	
+    76	    def __init__(
+    77	        self,
+    78	        base_model_name: str,
+    79	        input_dim: int,
+    80	        target_dim: int,
+    81	        precision: str
+    82	    ):
+    83	        super().__init__()
+    84	
+    85	        self.encoder = AutoModel.from_pretrained(
+    86	            base_model_name
+    87	        )
+    88	
+    89	        self.reshape = FlexibleReshapeModule(
+    90	            input_dim=input_dim,
+    91	            target_dim=target_dim,
+    92	            precision=precision
+    93	        )
+    94	
+    95	    def set_dropout_rate(
+    96	        self,
+    97	        dropout_rate: float
+    98	    ):
+    99	        for module in self.encoder.modules():
+   100	            if isinstance(module, nn.Dropout):
+   101	                module.p = dropout_rate
+   102	
+   103	    def mean_pooling(
+   104	        self,
+   105	        model_output,
+   106	        attention_mask
+   107	    ):
+   108	        token_embeddings = model_output.last_hidden_state
+   109	
+   110	        mask = (
+   111	            attention_mask
+   112	            .unsqueeze(-1)
+   113	            .expand(token_embeddings.size())
+   114	            .float()
+   115	        )
+   116	
+   117	        summed = torch.sum(
+   118	            token_embeddings * mask,
+   119	            dim=1
+   120	        )
+   121	
+   122	        counts = torch.clamp(
+   123	            mask.sum(dim=1),
+   124	            min=1e-9
+   125	        )
+   126	
+   127	        return summed / counts
+   128	
+   129	    def encode_texts(
+   130	        self,
+   131	        input_ids,
+   132	        attention_mask,
+   133	        dropout_rate: float
+   134	    ):
+   135	        self.set_dropout_rate(dropout_rate)
+   136	
+   137	        outputs = self.encoder(
+   138	            input_ids=input_ids,
+   139	            attention_mask=attention_mask
+   140	        )
+   141	
+   142	        embedding = self.mean_pooling(
+   143	            outputs,
+   144	            attention_mask
+   145	        )
+   146	
+   147	        embedding = F.normalize(
+   148	            embedding,
+   149	            p=2,
+   150	            dim=1
+   151	        )
+   152	
+   153	        return embedding
+   154	
+   155	    def forward_branch(
+   156	        self,
+   157	        input_ids,
+   158	        attention_mask,
+   159	        dropout_rate: float,
+   160	        sigma: float,
+   161	        add_noise: bool
+   162	    ):
+   163	        embedding_384 = self.encode_texts(
+   164	            input_ids=input_ids,
+   165	            attention_mask=attention_mask,
+   166	            dropout_rate=dropout_rate
+   167	        )
+   168	
+   169	        clean_z, noisy_z, reconstructed = self.reshape(
+   170	            embedding=embedding_384,
+   171	            sigma=sigma,
+   172	            add_noise=add_noise
+   173	        )
+   174	
+   175	        return {
+   176	            "embedding_384": embedding_384,
+   177	            "clean_z": clean_z,
+   178	            "noisy_z": noisy_z,
+   179	            "reconstructed": reconstructed
+   180	        }
+===== STRICT TRAINING FORWARD AND LOSS =====
+                positive_out["noisy_z"],
+                negative_out["noisy_z"]
+            )
+
+            clean_triplet_loss = triplet_loss_fn(
+                anchor_out["clean_z"],
+                positive_out["clean_z"],
+                negative_out["clean_z"]
+            )
+
+            # ========== 新增：距离统计 ==========
+            with torch.no_grad():
+                # 干净分支距离
+                clean_ap = torch.norm(anchor_out["clean_z"] - positive_out["clean_z"], dim=1)
+                clean_an = torch.norm(anchor_out["clean_z"] - negative_out["clean_z"], dim=1)
+                # 噪声分支距离
+                noisy_ap = torch.norm(anchor_out["noisy_z"] - positive_out["noisy_z"], dim=1)
+                noisy_an = torch.norm(anchor_out["noisy_z"] - negative_out["noisy_z"], dim=1)
+
+                clean_margin_value = clean_ap - clean_an + MARGIN
+                noisy_margin_value = noisy_ap - noisy_an + MARGIN
+
+                clean_active_ratio = (clean_margin_value > 0).float().mean().item()
+                noisy_active_ratio = (noisy_margin_value > 0).float().mean().item()
+            # ========== 新增结束 ==========
+
+            recon_loss = (
+                F.mse_loss(
+                    anchor_out["reconstructed"],
+                    anchor_out["embedding_384"].detach()
+                )
+                +
+                F.mse_loss(
+                    positive_out["reconstructed"],
+                    positive_out["embedding_384"].detach()
+                )
+                +
+                F.mse_loss(
+                    negative_out["reconstructed"],
+                    negative_out["embedding_384"].detach()
+                )
+            ) / 3.0
+
+            loss = (
+                noisy_triplet_loss
+                +
+                ALPHA_CLEAN * clean_triplet_loss
+                +
+                LAMBDA_RECON * recon_loss
+            )
+
+            loss.backward()
+
+            optimizer.step()
+
+            total_loss += loss.item()
+            total_noisy_triplet += noisy_triplet_loss.item()
+            total_clean_triplet += clean_triplet_loss.item()
+            total_recon += recon_loss.item()
+
+            if step % PRINT_EVERY == 0:
+                print(
+                    f"Epoch {epoch + 1} | "
+                    f"Step {step} | "
+                    f"Loss {loss.item():.4f} | "
+                    f"NoisyTriplet {noisy_triplet_loss.item():.4f} | "
+                    f"CleanTriplet {clean_triplet_loss.item():.4f} | "
+                    f"Recon {recon_loss.item():.4f}"
+                    f"clean_ap {clean_ap.mean().item():.4f} | "
+                    f"clean_an {clean_an.mean().item():.4f} | "
+                    f"clean_active {clean_active_ratio:.4f} | "

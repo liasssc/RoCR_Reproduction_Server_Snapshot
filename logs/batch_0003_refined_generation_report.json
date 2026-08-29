@@ -1,0 +1,17 @@
+{
+  "input_file": "/Users/baicaitou/PycharmProjects/RoCR_Reproduction/data/labels/llm_refinement_batches/batch_0003.json",
+  "output_file": "/Users/baicaitou/PycharmProjects/RoCR_Reproduction/data/labels/llm_refinement_results/batch_0003_refined.json",
+  "record_count": 500,
+  "keep_count": 342,
+  "remove_count": 158,
+  "duplicate_check": {
+    "duplicate_label_id_count": 0,
+    "passed": true
+  },
+  "json_validation": {
+    "valid": true,
+    "record_count_is_500": true
+  },
+  "input_hash_before": "55cb84b81c5e1ebea18f9175e0f6f1089125c62f23cbe41199196bb413db1419",
+  "input_hash_after": "55cb84b81c5e1ebea18f9175e0f6f1089125c62f23cbe41199196bb413db1419"
+}

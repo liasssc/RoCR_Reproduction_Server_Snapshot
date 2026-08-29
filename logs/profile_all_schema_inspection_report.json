@@ -1,0 +1,426 @@
+{
+  "input_file": "data/profile/profile_all.json",
+  "random_seed": 20260806,
+  "total_record_count": 102423,
+  "movielens_count": 62423,
+  "dblp_count": 40000,
+  "sample_records": {
+    "movielens": [
+      {
+        "top_level_fields": [
+          "profile_id",
+          "source",
+          "content",
+          "metadata"
+        ],
+        "metadata_type": "dict",
+        "metadata_keys": [
+          "movie_id",
+          "title",
+          "genres",
+          "raw_tags",
+          "source_id"
+        ],
+        "attributes_type": null,
+        "attributes_keys": [],
+        "record": {
+          "profile_id": "profile_032315",
+          "source": "movielens",
+          "content": "Movie Title:\nDealer/Healer (2017)\n\nGenre:\nAction|Drama",
+          "metadata": {
+            "movie_id": "197045",
+            "title": "Dealer/Healer (2017)",
+            "genres": "Action|Drama",
+            "raw_tags": [],
+            "source_id": "197045"
+          }
+        }
+      },
+      {
+        "top_level_fields": [
+          "profile_id",
+          "source",
+          "content",
+          "metadata"
+        ],
+        "metadata_type": "dict",
+        "metadata_keys": [
+          "movie_id",
+          "title",
+          "genres",
+          "raw_tags",
+          "source_id"
+        ],
+        "attributes_type": null,
+        "attributes_keys": [],
+        "record": {
+          "profile_id": "profile_001756",
+          "source": "movielens",
+          "content": "Movie Title:\nReuben, Reuben (1983)\n\nGenre:\nComedy|Drama|Romance",
+          "metadata": {
+            "movie_id": "32689",
+            "title": "Reuben, Reuben (1983)",
+            "genres": "Comedy|Drama|Romance",
+            "raw_tags": [
+              "alcoholism",
+              "based on novel or book",
+              "campus",
+              "new england",
+              "obsession",
+              "poet",
+              "sex",
+              "university",
+              "might like"
+            ],
+            "source_id": "32689"
+          }
+        }
+      },
+      {
+        "top_level_fields": [
+          "profile_id",
+          "source",
+          "content",
+          "metadata"
+        ],
+        "metadata_type": "dict",
+        "metadata_keys": [
+          "movie_id",
+          "title",
+          "genres",
+          "raw_tags",
+          "source_id"
+        ],
+        "attributes_type": null,
+        "attributes_keys": [],
+        "record": {
+          "profile_id": "profile_052294",
+          "source": "movielens",
+          "content": "Movie Title:\nIn Praise of Nothing (2019)\n\nGenre:\nDocumentary",
+          "metadata": {
+            "movie_id": "203819",
+            "title": "In Praise of Nothing (2019)",
+            "genres": "Documentary",
+            "raw_tags": [],
+            "source_id": "203819"
+          }
+        }
+      },
+      {
+        "top_level_fields": [
+          "profile_id",
+          "source",
+          "content",
+          "metadata"
+        ],
+        "metadata_type": "dict",
+        "metadata_keys": [
+          "movie_id",
+          "title",
+          "genres",
+          "raw_tags",
+          "source_id"
+        ],
+        "attributes_type": null,
+        "attributes_keys": [],
+        "record": {
+          "profile_id": "profile_081862",
+          "source": "movielens",
+          "content": "Movie Title:\nIn the Basement (2014)\n\nGenre:\nDocumentary",
+          "metadata": {
+            "movie_id": "127266",
+            "title": "In the Basement (2014)",
+            "genres": "Documentary",
+            "raw_tags": [
+              "basement",
+              "weird",
+              "Ulrich Seidl"
+            ],
+            "source_id": "127266"
+          }
+        }
+      },
+      {
+        "top_level_fields": [
+          "profile_id",
+          "source",
+          "content",
+          "metadata"
+        ],
+        "metadata_type": "dict",
+        "metadata_keys": [
+          "movie_id",
+          "title",
+          "genres",
+          "raw_tags",
+          "source_id"
+        ],
+        "attributes_type": null,
+        "attributes_keys": [],
+        "record": {
+          "profile_id": "profile_033518",
+          "source": "movielens",
+          "content": "Movie Title:\nOne Night of Love (1934)\n\nGenre:\nRomance",
+          "metadata": {
+            "movie_id": "124607",
+            "title": "One Night of Love (1934)",
+            "genres": "Romance",
+            "raw_tags": [
+              "musical",
+              "might like"
+            ],
+            "source_id": "124607"
+          }
+        }
+      }
+    ],
+    "dblp": [
+      {
+        "top_level_fields": [
+          "profile_id",
+          "source",
+          "content",
+          "metadata"
+        ],
+        "metadata_type": "dict",
+        "metadata_keys": [
+          "object_type",
+          "source_id",
+          "attributes"
+        ],
+        "attributes_type": "dict",
+        "attributes_keys": [
+          "venue",
+          "year",
+          "keywords"
+        ],
+        "record": {
+          "profile_id": "profile_070771",
+          "source": "dblp",
+          "content": "Title:\nUtility Cost Perspectives in Data Quality Management.\n\nAbstract:\nThe growing costs of managing data demand a closer examination of associated cost-benefit tradeoffs. As a step towards developing an economic perspective of data management, specifically data quality management, this study describes a value-driven model of data products and the processes that produce them. The contribution to benefit (utility) is associated with the use of data products and costs attributed to the different data processing stages. Utility/cost tradeoffs are thus linked to design and administrative decisions at the different processing stages. By modeling and quantifying the economic impact of these decisions, this study shows how economically superior data quality management policies may be developed. To illustrate it, the study uses the model to develop a data quality management policy for online error correction. The results indicate that decisions that consider economic tradeoffs can be very different compared with decisions that are driven by technical and functional requirements only.\n\nKeywords:\nData Quality Management, Data Warehouse, Information Value, Metadata",
+          "metadata": {
+            "object_type": "paper",
+            "source_id": "5c7e526ef56def9798ace089",
+            "attributes": {
+              "venue": {
+                "raw": "JOURNAL OF COMPUTER INFORMATION SYSTEMS"
+              },
+              "year": 2009,
+              "keywords": [
+                "Data Quality Management",
+                "Data Warehouse",
+                "Information Value",
+                "Metadata"
+              ]
+            }
+          }
+        }
+      },
+      {
+        "top_level_fields": [
+          "profile_id",
+          "source",
+          "content",
+          "metadata"
+        ],
+        "metadata_type": "dict",
+        "metadata_keys": [
+          "object_type",
+          "source_id",
+          "attributes"
+        ],
+        "attributes_type": "dict",
+        "attributes_keys": [
+          "venue",
+          "year",
+          "keywords"
+        ],
+        "record": {
+          "profile_id": "profile_016072",
+          "source": "dblp",
+          "content": "Title:\nHuman Action Recognition in Videos of Realistic Scenes Based on Multi-scale CNN Feature.\n\nAbstract:\nIn this paper, we develop a novel method to design a robust feature representation based on deep convolutional features and Latent Dirichlet Allocation (LDA) model for human action recognition. Compared to traditional CNN features which explore the outputs from the fully connected layers in CNN, we show that a low dimension feature representation generated on the deep convolutional layers is more discriminative. In addition, based on the convolutional feature maps, we use a multi-scale pooling strategy to better handle the objects with different scales and deformations. Moreover, we adopt LDA to explore the semantic relationship in video sequences and generate a topic histogram to represent a video, since LDA puts more emphasis on the content coherence than mere spatial contiguity. Extensive experimental results on two challenging datasets show that the proposed approach outperforms or is competitive with state-of-the-art methods for the application of human action recognition.\n\nKeywords:\nHuman action recognition, Multi-scale pooling, CNN feature representation, Latent Dirichlet Allocation (LDA)",
+          "metadata": {
+            "object_type": "paper",
+            "source_id": "5b16426b8fbcbf6e5a9b620c",
+            "attributes": {
+              "venue": {
+                "raw": "ADVANCES IN MULTIMEDIA INFORMATION PROCESSING - PCM 2017, PT II"
+              },
+              "year": 2017,
+              "keywords": [
+                "Human action recognition",
+                "Multi-scale pooling",
+                "CNN feature representation",
+                "Latent Dirichlet Allocation (LDA)"
+              ]
+            }
+          }
+        }
+      },
+      {
+        "top_level_fields": [
+          "profile_id",
+          "source",
+          "content",
+          "metadata"
+        ],
+        "metadata_type": "dict",
+        "metadata_keys": [
+          "object_type",
+          "source_id",
+          "attributes"
+        ],
+        "attributes_type": "dict",
+        "attributes_keys": [
+          "venue",
+          "year",
+          "keywords"
+        ],
+        "record": {
+          "profile_id": "profile_002282",
+          "source": "dblp",
+          "content": "Title:\nAlgorithm 686: FORTRAN subroutines for updating the QR decomposition\n\nAbstract:\nLet the matrix A is-an-element-of R(m X n), m greater-than-or-equal-to n, have a QR decomposition A = QR, where Q is-an-element-of R(m X n) has orthonormal columns, and R is-an-element-of R(n X n) is Upper triangular. Assume that Q and R are explicitly known. We present FORTRAN subroutines that update the QR decomposition in a numerically stable manner when A is modified by a matrix of rank one, or when a row or a column is inserted or deleted. These subroutines are modifications of the Algol procedures in Daniel et al. [5]. We also present a subroutine that permutes the columns of A and updates the QR decomposition so that the elements in the lower right corner of R will generally be small if the columns of A are nearly linearly dependent. This subroutine is an implementation of the rank-revealing QR decomposition scheme recently proposed by Chan [3].\n\nKeywords:\nfortran subroutine, subset selection, qr decomposition, updating, additional key words and phrases: qr decomposition",
+          "metadata": {
+            "object_type": "paper",
+            "source_id": "53e9baa7b7602d97046d57e3",
+            "attributes": {
+              "venue": {
+                "raw": "ACM Trans. Math. Softw."
+              },
+              "year": 1990,
+              "keywords": [
+                "fortran subroutine",
+                "subset selection",
+                "qr decomposition",
+                "updating",
+                "additional key words and phrases: qr decomposition"
+              ]
+            }
+          }
+        }
+      },
+      {
+        "top_level_fields": [
+          "profile_id",
+          "source",
+          "content",
+          "metadata"
+        ],
+        "metadata_type": "dict",
+        "metadata_keys": [
+          "object_type",
+          "source_id",
+          "attributes"
+        ],
+        "attributes_type": "dict",
+        "attributes_keys": [
+          "venue",
+          "year",
+          "keywords"
+        ],
+        "record": {
+          "profile_id": "profile_083695",
+          "source": "dblp",
+          "content": "Title:\nCPU-GPU Collaborative Acceleration of Bulletproofs - A Zero-Knowledge Proof Algorithm\n\nAbstract:\nZero-knowledge proofs help to protect the privacy and security of blockchains by keeping the transaction information private. Bulletproofs are the state-of-the-art zero-knowledge technologies that perform confidential transactions without a trusted setup. However, Bulletproofs are still computationally inefficient to be applied in blockchain applications, and it is of great significance to paralle...\n\nKeywords:\nzero-knowledge proof, blockchain, parallel acceleration, CPU-GPU co-acceleration, inner-product arguments",
+          "metadata": {
+            "object_type": "paper",
+            "source_id": "61c454185244ab9dcb312468",
+            "attributes": {
+              "venue": {
+                "raw": "2021 IEEE Intl Conf on Parallel & Distributed Processing with Applications, Big Data & Cloud Computing, Sustainable Computing & Communications, Social Computing & Networking (ISPA/BDCloud/SocialCom/SustainCom)"
+              },
+              "year": 2021,
+              "keywords": [
+                "zero-knowledge proof",
+                "blockchain",
+                "parallel acceleration",
+                "CPU-GPU co-acceleration",
+                "inner-product arguments"
+              ]
+            }
+          }
+        }
+      },
+      {
+        "top_level_fields": [
+          "profile_id",
+          "source",
+          "content",
+          "metadata"
+        ],
+        "metadata_type": "dict",
+        "metadata_keys": [
+          "object_type",
+          "source_id",
+          "attributes"
+        ],
+        "attributes_type": "dict",
+        "attributes_keys": [
+          "venue",
+          "year",
+          "keywords"
+        ],
+        "record": {
+          "profile_id": "profile_051804",
+          "source": "dblp",
+          "content": "Title:\nX-Bridge - Image-to-Image Translation with Reconstruction Capabilities.\n\nAbstract:\n\n\nKeywords:\nNone",
+          "metadata": {
+            "object_type": "paper",
+            "source_id": "6153e9bb91e011bb6e21adee",
+            "attributes": {
+              "venue": {
+                "raw": "SPECOM"
+              },
+              "year": 2021,
+              "keywords": []
+            }
+          }
+        }
+      }
+    ]
+  },
+  "movielens_tag_path_check": {
+    "metadata.raw_tags": {
+      "record_count": 62423,
+      "value_types": {
+        "list": 62423
+      },
+      "exists_in_all_movielens_records": true
+    },
+    "metadata.attributes.raw_tags": {
+      "record_count": 0,
+      "value_types": {},
+      "exists_in_all_movielens_records": false
+    },
+    "metadata.tags": {
+      "record_count": 0,
+      "value_types": {},
+      "exists_in_all_movielens_records": false
+    },
+    "metadata.attributes.tags": {
+      "record_count": 0,
+      "value_types": {},
+      "exists_in_all_movielens_records": false
+    }
+  },
+  "detected_movielens_tag_path": "metadata.raw_tags",
+  "detected_dblp_metadata_path": {
+    "metadata_root": "metadata",
+    "attributes_path": "metadata.attributes",
+    "metadata_key_presence": {
+      "attributes": 40000,
+      "object_type": 40000,
+      "source_id": 40000
+    },
+    "attribute_key_presence": {
+      "keywords": 40000,
+      "venue": 40000,
+      "year": 40000
+    }
+  },
+  "json_valid": true,
+  "label_generated": false,
+  "label_pool_generated": false,
+  "triplet_generated": false,
+  "input_modified": false
+}

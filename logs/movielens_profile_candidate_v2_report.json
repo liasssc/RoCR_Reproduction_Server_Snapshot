@@ -1,0 +1,35 @@
+{
+  "raw_directory": "data/raw/movie",
+  "raw_files": {
+    "movies": "data/raw/movie/ml-25m/movies.csv",
+    "tags": "data/raw/movie/ml-25m/tags.csv",
+    "ratings": "data/raw/movie/ml-25m/ratings.csv"
+  },
+  "ratings_file_check": {
+    "exists": true,
+    "size_bytes": 678260987,
+    "used_for_profile_construction": false
+  },
+  "input_movie_count": 62423,
+  "output_profile_count": 62423,
+  "empty_content_count": 0,
+  "no_tag_profile_count": 17172,
+  "total_raw_tag_count": 1093360,
+  "json_valid": true,
+  "raw_file_hashes_before": {
+    "data/raw/movie/ml-25m/movies.csv": "c50dea6973e619f9bc1decd4afa3e35358b83a5fb663dac0ec82252a011d023d",
+    "data/raw/movie/ml-25m/tags.csv": "84793c391a8e2a8b93190b5e780f781563a184c413d02ff2104cc2f442e2830a",
+    "data/raw/movie/ml-25m/ratings.csv": "9c85525758597dca76e8d98cebb9c13e018c2317b09a0878b6d383179526e385"
+  },
+  "raw_file_hashes_after": {
+    "data/raw/movie/ml-25m/movies.csv": "c50dea6973e619f9bc1decd4afa3e35358b83a5fb663dac0ec82252a011d023d",
+    "data/raw/movie/ml-25m/tags.csv": "84793c391a8e2a8b93190b5e780f781563a184c413d02ff2104cc2f442e2830a",
+    "data/raw/movie/ml-25m/ratings.csv": "9c85525758597dca76e8d98cebb9c13e018c2317b09a0878b6d383179526e385"
+  },
+  "raw_file_hashes_unchanged": true,
+  "old_profile_candidate_files_read": false,
+  "profile_id_generated": false,
+  "label_generated": false,
+  "cde_cdi_generated": false,
+  "triplet_generated": false
+}

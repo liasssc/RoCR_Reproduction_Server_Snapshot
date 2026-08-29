@@ -1,0 +1,28 @@
+{
+  "input_paper_count": 5259858,
+  "output_profile_count": 5259858,
+  "empty_content_count": 0,
+  "title_missing_count": 0,
+  "abstract_missing_count": 842843,
+  "keywords_missing_count": 1218616,
+  "json_validity_check": true,
+  "profile_id_continuity_check": true,
+  "validation": {
+    "json_valid": true,
+    "profile_id_continuous": true,
+    "duplicate_profile_id": 0,
+    "empty_content": 0,
+    "schema_valid": true
+  },
+  "raw_archive_modified": false,
+  "cdi_identification_performed": false,
+  "label_generated": false,
+  "triplet_generated": false,
+  "excluded_metadata_fields": [
+    "authors",
+    "url",
+    "doi",
+    "isbn",
+    "issn"
+  ]
+}

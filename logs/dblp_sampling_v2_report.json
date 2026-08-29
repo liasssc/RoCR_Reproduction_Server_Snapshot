@@ -1,0 +1,82 @@
+{
+  "raw_directory": "data/raw/dblp",
+  "raw_archive": "data/raw/dblp/dblp_v14.tar",
+  "archive_member": "dblp_v14.json",
+  "original_record_count": 5259858,
+  "sample_count": 40000,
+  "random_seed": 20260805,
+  "sampling_method": "uniform reservoir sampling without replacement",
+  "output_file": "data/profile_candidate/dblp_sampled.json",
+  "output_file_size_bytes": 72393416,
+  "field_check": {
+    "all_observed_raw_fields": [
+      "abstract",
+      "authors",
+      "doc_type",
+      "doi",
+      "fos",
+      "id",
+      "indexed_abstract",
+      "isbn",
+      "issn",
+      "issue",
+      "keywords",
+      "lang",
+      "n_citation",
+      "page_end",
+      "page_start",
+      "references",
+      "title",
+      "url",
+      "v12_authors",
+      "v12_id",
+      "venue",
+      "volume",
+      "year"
+    ],
+    "required_fields": [
+      "id",
+      "title",
+      "abstract",
+      "keywords",
+      "venue",
+      "year"
+    ],
+    "retained_fields": [
+      "id",
+      "title",
+      "abstract",
+      "keywords",
+      "venue",
+      "year",
+      "authors"
+    ],
+    "field_presence_in_full_dataset": {
+      "id": 5259858,
+      "title": 5259858,
+      "abstract": 5259858,
+      "keywords": 5259858,
+      "venue": 5259858,
+      "year": 5259858,
+      "authors": 5259858
+    },
+    "sample_missing_field_count": {
+      "id": 0,
+      "title": 0,
+      "abstract": 0,
+      "keywords": 0,
+      "venue": 0,
+      "year": 0,
+      "authors": 0
+    }
+  },
+  "json_valid": true,
+  "raw_archive_sha256_before": "c5032f95b12bd5ec7ea0b4abeeb20098dbd170c01b921f61911c721e268ef184",
+  "raw_archive_sha256_after": "c5032f95b12bd5ec7ea0b4abeeb20098dbd170c01b921f61911c721e268ef184",
+  "raw_archive_hash_unchanged": true,
+  "profile_id_generated": false,
+  "content_generated": false,
+  "label_generated": false,
+  "cdi_generated": false,
+  "triplet_generated": false
+}

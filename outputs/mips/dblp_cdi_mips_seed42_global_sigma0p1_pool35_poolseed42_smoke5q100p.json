@@ -1,0 +1,187 @@
+{
+  "seed": 42,
+  "baseline_initialization_seed": 42,
+  "train_path": "data/profile_candidate/dblp_cdi_sampled_train.json",
+  "test_path": "data/profile_candidate/dblp_cdi_sampled_test.json",
+  "train_profiles": 100,
+  "test_queries": 5,
+  "train_test_overlap_count": 0,
+  "retrieval_score": "raw_inner_product",
+  "candidate_pool_size": 35,
+  "candidate_pool_seed": 42,
+  "candidate_pool_strategy": "per_query_deterministic_uniform_without_replacement",
+  "profile_bank_size": 100,
+  "candidates_per_query": 35,
+  "device_name": "FeFET2",
+  "device_variation_sigma_override": 0.1,
+  "checkpoint_root": "outputs/checkpoints_global_sigma0p1",
+  "cdi_checkpoint": "outputs/checkpoints_global_sigma0p1/cdi/epoch_10.pt",
+  "noise_configuration_by_model": {
+    "original": {
+      "device_name": "FeFET2",
+      "device_variation_sigma_override": 0.1,
+      "effective_device_variation_sigma": 0.1,
+      "noise_model": "global_uniform_sigma"
+    },
+    "cdi": {
+      "device_name": "FeFET2",
+      "device_variation_sigma_override": 0.1,
+      "effective_device_variation_sigma": 0.1,
+      "noise_model": "global_uniform_sigma"
+    }
+  },
+  "results": {
+    "original": {
+      "model": "Original",
+      "queries": 5,
+      "profiles": 100,
+      "matched": 3,
+      "mips_accuracy": 0.6,
+      "mean_clean_top1_top2_margin": 0.0010771721601486206,
+      "mean_reference_score_abs_change": 0.0033211171627044677,
+      "unique_clean_top1_profiles": 4,
+      "unique_noisy_top1_profiles": 2,
+      "max_clean_top1_frequency": 2,
+      "max_noisy_top1_frequency": 3,
+      "max_clean_top1_rate": 0.4,
+      "max_noisy_top1_rate": 0.6,
+      "query_clean_norm": {
+        "min": 0.45616334676742554,
+        "mean": 0.4597340524196625,
+        "max": 0.46488580107688904
+      },
+      "profile_clean_norm": {
+        "min": 0.44984227418899536,
+        "mean": 0.45968472957611084,
+        "max": 0.4706801772117615,
+        "p95": 0.4657980501651764,
+        "p99": 0.47027623653411865
+      },
+      "profile_noisy_norm": {
+        "min": 0.4375436007976532,
+        "mean": 0.4504915773868561,
+        "max": 0.46993935108184814,
+        "p95": 0.4579542875289917,
+        "p99": 0.4671010375022888
+      },
+      "query_results": [
+        {
+          "query_id": "0",
+          "reference_profile_id": "90",
+          "noisy_profile_id": "19",
+          "matched": false,
+          "reference_score_clean": 0.21487808227539062,
+          "reference_score_noisy": 0.20649482309818268
+        },
+        {
+          "query_id": "1",
+          "reference_profile_id": "19",
+          "noisy_profile_id": "19",
+          "matched": true,
+          "reference_score_clean": 0.21387436985969543,
+          "reference_score_noisy": 0.21319237351417542
+        },
+        {
+          "query_id": "2",
+          "reference_profile_id": "37",
+          "noisy_profile_id": "37",
+          "matched": true,
+          "reference_score_clean": 0.2174776792526245,
+          "reference_score_noisy": 0.21689143776893616
+        },
+        {
+          "query_id": "3",
+          "reference_profile_id": "15",
+          "noisy_profile_id": "19",
+          "matched": false,
+          "reference_score_clean": 0.2130991518497467,
+          "reference_score_noisy": 0.20692786574363708
+        },
+        {
+          "query_id": "4",
+          "reference_profile_id": "37",
+          "noisy_profile_id": "37",
+          "matched": true,
+          "reference_score_clean": 0.21338880062103271,
+          "reference_score_noisy": 0.21260599792003632
+        }
+      ]
+    },
+    "cdi": {
+      "model": "RoCR-CDI",
+      "queries": 5,
+      "profiles": 100,
+      "matched": 0,
+      "mips_accuracy": 0.0,
+      "mean_clean_top1_top2_margin": 0.0001939505338668823,
+      "mean_reference_score_abs_change": 0.004766502976417541,
+      "unique_clean_top1_profiles": 2,
+      "unique_noisy_top1_profiles": 3,
+      "max_clean_top1_frequency": 3,
+      "max_noisy_top1_frequency": 2,
+      "max_clean_top1_rate": 0.6,
+      "max_noisy_top1_rate": 0.4,
+      "query_clean_norm": {
+        "min": 0.4715810716152191,
+        "mean": 0.47299137711524963,
+        "max": 0.4752250611782074
+      },
+      "profile_clean_norm": {
+        "min": 0.46975550055503845,
+        "mean": 0.47352632880210876,
+        "max": 0.47711408138275146,
+        "p95": 0.47621282935142517,
+        "p99": 0.4770599603652954
+      },
+      "profile_noisy_norm": {
+        "min": 0.45093363523483276,
+        "mean": 0.46745866537094116,
+        "max": 0.48540037870407104,
+        "p95": 0.4772813618183136,
+        "p99": 0.48318183422088623
+      },
+      "query_results": [
+        {
+          "query_id": "0",
+          "reference_profile_id": "81",
+          "noisy_profile_id": "19",
+          "matched": false,
+          "reference_score_clean": 0.22667436301708221,
+          "reference_score_noisy": 0.2225072681903839
+        },
+        {
+          "query_id": "1",
+          "reference_profile_id": "15",
+          "noisy_profile_id": "49",
+          "matched": false,
+          "reference_score_clean": 0.22514474391937256,
+          "reference_score_noisy": 0.21960148215293884
+        },
+        {
+          "query_id": "2",
+          "reference_profile_id": "81",
+          "noisy_profile_id": "37",
+          "matched": false,
+          "reference_score_clean": 0.22527062892913818,
+          "reference_score_noisy": 0.22096988558769226
+        },
+        {
+          "query_id": "3",
+          "reference_profile_id": "15",
+          "noisy_profile_id": "19",
+          "matched": false,
+          "reference_score_clean": 0.22535479068756104,
+          "reference_score_noisy": 0.21974137425422668
+        },
+        {
+          "query_id": "4",
+          "reference_profile_id": "81",
+          "noisy_profile_id": "37",
+          "matched": false,
+          "reference_score_clean": 0.22489222884178162,
+          "reference_score_noisy": 0.2206842303276062
+        }
+      ]
+    }
+  }
+}

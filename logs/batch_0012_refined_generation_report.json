@@ -1,0 +1,21 @@
+{
+  "input_file": "data/labels/llm_refinement_batches/batch_0012.json",
+  "output_file": "data/labels/llm_refinement_results/batch_0012_refined.json",
+  "record_count": 500,
+  "keep_count": 313,
+  "remove_count": 187,
+  "duplicate_check": true,
+  "json_validation": true,
+  "input_hash_before": "d2972a72d849681feb0c727372b5c13b2f89998dd2d552540609877e186ae19b",
+  "input_hash_after": "d2972a72d849681feb0c727372b5c13b2f89998dd2d552540609877e186ae19b",
+  "validation": {
+    "json_valid": true,
+    "record_count_is_500": true,
+    "label_id_count_matches": true,
+    "label_ids_unique": true,
+    "decisions_valid": true,
+    "field_order_exact": true,
+    "original_order_and_fields_preserved": true,
+    "input_hash_unchanged": true
+  }
+}

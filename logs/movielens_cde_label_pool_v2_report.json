@@ -1,0 +1,423 @@
+{
+  "total_labels": 172,
+  "allow_negative_sampling_true_count": 62,
+  "allow_negative_sampling_false_count": 110,
+  "true_list_top_50": [
+    {
+      "label": "children",
+      "allow_negative_sampling": true
+    },
+    {
+      "label": "fantasy",
+      "allow_negative_sampling": true
+    },
+    {
+      "label": "comedy",
+      "allow_negative_sampling": true
+    },
+    {
+      "label": "crime",
+      "allow_negative_sampling": true
+    },
+    {
+      "label": "romance",
+      "allow_negative_sampling": true
+    },
+    {
+      "label": "action",
+      "allow_negative_sampling": true
+    },
+    {
+      "label": "animation",
+      "allow_negative_sampling": true
+    },
+    {
+      "label": "drama",
+      "allow_negative_sampling": true
+    },
+    {
+      "label": "suspense",
+      "allow_negative_sampling": true
+    },
+    {
+      "label": "thriller",
+      "allow_negative_sampling": true
+    },
+    {
+      "label": "coming of age",
+      "allow_negative_sampling": true
+    },
+    {
+      "label": "sci-fi",
+      "allow_negative_sampling": true
+    },
+    {
+      "label": "dark comedy",
+      "allow_negative_sampling": true
+    },
+    {
+      "label": "mystery",
+      "allow_negative_sampling": true
+    },
+    {
+      "label": "horror",
+      "allow_negative_sampling": true
+    },
+    {
+      "label": "courtroom",
+      "allow_negative_sampling": true
+    },
+    {
+      "label": "biography",
+      "allow_negative_sampling": true
+    },
+    {
+      "label": "politics",
+      "allow_negative_sampling": true
+    },
+    {
+      "label": "musical",
+      "allow_negative_sampling": true
+    },
+    {
+      "label": "war",
+      "allow_negative_sampling": true
+    },
+    {
+      "label": "neo-noir",
+      "allow_negative_sampling": true
+    },
+    {
+      "label": "religion",
+      "allow_negative_sampling": true
+    },
+    {
+      "label": "screwball comedy",
+      "allow_negative_sampling": true
+    },
+    {
+      "label": "documentary",
+      "allow_negative_sampling": true
+    },
+    {
+      "label": "family",
+      "allow_negative_sampling": true
+    },
+    {
+      "label": "history",
+      "allow_negative_sampling": true
+    },
+    {
+      "label": "film noir",
+      "allow_negative_sampling": true
+    },
+    {
+      "label": "adventure",
+      "allow_negative_sampling": true
+    },
+    {
+      "label": "dark fantasy",
+      "allow_negative_sampling": true
+    },
+    {
+      "label": "satire",
+      "allow_negative_sampling": true
+    },
+    {
+      "label": "survival",
+      "allow_negative_sampling": true
+    },
+    {
+      "label": "road movie",
+      "allow_negative_sampling": true
+    },
+    {
+      "label": "dystopia",
+      "allow_negative_sampling": true
+    },
+    {
+      "label": "western",
+      "allow_negative_sampling": true
+    },
+    {
+      "label": "heist",
+      "allow_negative_sampling": true
+    },
+    {
+      "label": "psychological",
+      "allow_negative_sampling": true
+    },
+    {
+      "label": "gangster",
+      "allow_negative_sampling": true
+    },
+    {
+      "label": "time travel",
+      "allow_negative_sampling": true
+    },
+    {
+      "label": "slapstick comedy",
+      "allow_negative_sampling": true
+    },
+    {
+      "label": "post-apocalyptic",
+      "allow_negative_sampling": true
+    },
+    {
+      "label": "military",
+      "allow_negative_sampling": true
+    },
+    {
+      "label": "anthology",
+      "allow_negative_sampling": true
+    },
+    {
+      "label": "noir",
+      "allow_negative_sampling": true
+    },
+    {
+      "label": "science fiction",
+      "allow_negative_sampling": true
+    },
+    {
+      "label": "cult classic",
+      "allow_negative_sampling": true
+    },
+    {
+      "label": "supernatural",
+      "allow_negative_sampling": true
+    },
+    {
+      "label": "sports",
+      "allow_negative_sampling": true
+    },
+    {
+      "label": "stand-up comedy",
+      "allow_negative_sampling": true
+    },
+    {
+      "label": "alien",
+      "allow_negative_sampling": true
+    },
+    {
+      "label": "psychology",
+      "allow_negative_sampling": true
+    }
+  ],
+  "false_list_top_50": [
+    {
+      "label": "funny",
+      "allow_negative_sampling": false
+    },
+    {
+      "label": "based on novel or book",
+      "allow_negative_sampling": false
+    },
+    {
+      "label": "based on a book",
+      "allow_negative_sampling": false
+    },
+    {
+      "label": "spoof",
+      "allow_negative_sampling": false
+    },
+    {
+      "label": "sibling relationship",
+      "allow_negative_sampling": false
+    },
+    {
+      "label": "heartwarming",
+      "allow_negative_sampling": false
+    },
+    {
+      "label": "murder",
+      "allow_negative_sampling": false
+    },
+    {
+      "label": "gloves",
+      "allow_negative_sampling": false
+    },
+    {
+      "label": "nostalgia critic",
+      "allow_negative_sampling": false
+    },
+    {
+      "label": "looking for  birth parents",
+      "allow_negative_sampling": false
+    },
+    {
+      "label": "kids and family",
+      "allow_negative_sampling": false
+    },
+    {
+      "label": "music",
+      "allow_negative_sampling": false
+    },
+    {
+      "label": "italian bittersweet romance",
+      "allow_negative_sampling": false
+    },
+    {
+      "label": "grieving parents",
+      "allow_negative_sampling": false
+    },
+    {
+      "label": "funny when your 10. less funny when your not.",
+      "allow_negative_sampling": false
+    },
+    {
+      "label": "love triangle",
+      "allow_negative_sampling": false
+    },
+    {
+      "label": "friendship",
+      "allow_negative_sampling": false
+    },
+    {
+      "label": "witty",
+      "allow_negative_sampling": false
+    },
+    {
+      "label": "unfunny",
+      "allow_negative_sampling": false
+    },
+    {
+      "label": "disturbing",
+      "allow_negative_sampling": false
+    },
+    {
+      "label": "falling in love",
+      "allow_negative_sampling": false
+    },
+    {
+      "label": "dance lesson",
+      "allow_negative_sampling": false
+    },
+    {
+      "label": "love",
+      "allow_negative_sampling": false
+    },
+    {
+      "label": "magic",
+      "allow_negative_sampling": false
+    },
+    {
+      "label": "good comedy",
+      "allow_negative_sampling": false
+    },
+    {
+      "label": "love story",
+      "allow_negative_sampling": false
+    },
+    {
+      "label": "intense",
+      "allow_negative_sampling": false
+    },
+    {
+      "label": "humorous",
+      "allow_negative_sampling": false
+    },
+    {
+      "label": "imax",
+      "allow_negative_sampling": false
+    },
+    {
+      "label": "atmospheric",
+      "allow_negative_sampling": false
+    },
+    {
+      "label": "based on play or musical",
+      "allow_negative_sampling": false
+    },
+    {
+      "label": "off-beat comedy",
+      "allow_negative_sampling": false
+    },
+    {
+      "label": "vampire",
+      "allow_negative_sampling": false
+    },
+    {
+      "label": "viggo mortensen",
+      "allow_negative_sampling": false
+    },
+    {
+      "label": "multiple storylines",
+      "allow_negative_sampling": false
+    },
+    {
+      "label": "korean war",
+      "allow_negative_sampling": false
+    },
+    {
+      "label": "wife husband relationship",
+      "allow_negative_sampling": false
+    },
+    {
+      "label": "horror of war",
+      "allow_negative_sampling": false
+    },
+    {
+      "label": "parents",
+      "allow_negative_sampling": false
+    },
+    {
+      "label": "country music",
+      "allow_negative_sampling": false
+    },
+    {
+      "label": "nostalgic",
+      "allow_negative_sampling": false
+    },
+    {
+      "label": "star-crossed lovers",
+      "allow_negative_sampling": false
+    },
+    {
+      "label": "dysfunctional family",
+      "allow_negative_sampling": false
+    },
+    {
+      "label": "political prisoner",
+      "allow_negative_sampling": false
+    },
+    {
+      "label": "arranged marriage",
+      "allow_negative_sampling": false
+    },
+    {
+      "label": "grandparent grandchild relationship",
+      "allow_negative_sampling": false
+    },
+    {
+      "label": "suspicion of murder",
+      "allow_negative_sampling": false
+    },
+    {
+      "label": "touching",
+      "allow_negative_sampling": false
+    },
+    {
+      "label": "serial murder",
+      "allow_negative_sampling": false
+    },
+    {
+      "label": "revenge",
+      "allow_negative_sampling": false
+    }
+  ],
+  "validation": {
+    "json_valid": true,
+    "record_count_preserved": true,
+    "all_original_labels_preserved": true,
+    "only_allow_negative_sampling_added": true,
+    "allow_negative_sampling_is_boolean": true,
+    "input_label_pool_unchanged": true,
+    "labeled_profile_unchanged": true
+  },
+  "input_sha256_before": "663d99aa5d26458b475c51d2b8505ab8f41936be7cf334dd5786414c3637810f",
+  "input_sha256_after": "663d99aa5d26458b475c51d2b8505ab8f41936be7cf334dd5786414c3637810f",
+  "profile_sha256_before": "315c845cf66521dd539c62ae600ad9763ac99ad307750fcf3d65df4c93d549d7",
+  "profile_sha256_after": "315c845cf66521dd539c62ae600ad9763ac99ad307750fcf3d65df4c93d549d7",
+  "output_sha256": "40149bf6ac8ee47496957b6480f4265ac4933dc05002e8c5c48020d884fc1831"
+}

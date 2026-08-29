@@ -1,0 +1,48 @@
+[
+  {
+    "total_queries": 200,
+    "clean_exact_recall_at_1": 0.425,
+    "clean_exact_recall_at_5": 0.96,
+    "noisy_exact_recall_at_1": 0.425,
+    "noisy_exact_recall_at_5": 0.96,
+    "clean_label_recall_at_1": 0.425,
+    "clean_label_recall_at_5": 0.965,
+    "noisy_label_recall_at_1": 0.425,
+    "noisy_label_recall_at_5": 0.965,
+    "top1_consistency": 0.98,
+    "top5_overlap": 0.9510000000000008,
+    "avg_top1_score_gap": 0.0050679674744606015,
+    "exact_retention_at_1": 1.0,
+    "exact_retention_at_5": 1.0,
+    "label_retention_at_1": 1.0,
+    "label_retention_at_5": 1.0,
+    "model": "all-MiniLM-L6-v2",
+    "embedding_dim": 384
+  },
+  {
+    "total_queries": 200,
+    "clean_exact_recall_at_1": 0.005,
+    "clean_exact_recall_at_5": 0.025,
+    "noisy_exact_recall_at_1": 0.005,
+    "noisy_exact_recall_at_5": 0.025,
+    "clean_label_recall_at_1": 0.025,
+    "clean_label_recall_at_5": 0.035,
+    "noisy_label_recall_at_1": 0.025,
+    "noisy_label_recall_at_5": 0.035,
+    "top1_consistency": 1.0,
+    "top5_overlap": 0.9980000000000001,
+    "avg_top1_score_gap": 0.00807215690612793,
+    "exact_retention_at_1": 1.0,
+    "exact_retention_at_5": 1.0,
+    "label_retention_at_1": 1.0,
+    "label_retention_at_5": 1.0,
+    "model": "strict_movie_cde_k5_e2e_dim64",
+    "embedding_dim": 64,
+    "cim_config": {
+      "name": "default_cim",
+      "target_dim": 64,
+      "precision": "int8",
+      "sigma": 0.1
+    }
+  }
+]

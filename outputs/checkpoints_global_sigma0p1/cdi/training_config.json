@@ -1,0 +1,19 @@
+{
+  "mode": "cdi",
+  "batch_size": 128,
+  "lr": 2e-05,
+  "epochs": 10,
+  "margin": 0.2,
+  "embedding_dim": 64,
+  "precision": "int8",
+  "device_name": "FeFET2",
+  "device_variation_sigma": 0.1,
+  "device": "cuda",
+  "seed": 42,
+  "output_root": "/home/lnx/RoCR_Reproduction_train/outputs/checkpoints_global_sigma0p1",
+  "allow_overwrite": false,
+  "anchor_dropout": 0.0,
+  "positive_dropout": 0.1,
+  "negative_dropout": 0.9,
+  "dataset_path": "/home/lnx/RoCR_Reproduction_train/data/triplets/cdi_triplets_train.json"
+}

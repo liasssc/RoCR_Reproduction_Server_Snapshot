@@ -1,0 +1,72 @@
+This model was created with Sentence Transformers version 5.7.0, but you're using version 5.6.0. Consider updating to the latest version to avoid potential issues.
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights:  59%|█████▉    | 61/103 [00:00<00:00, 555.16it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 578.10it/s]
+/home/lnx/RoCR_Reproduction_train/src/models/rocr_model.py:47: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  input_dim = self.sentence_encoder.get_sentence_embedding_dimension()
+The `tokenize` method is deprecated, please use `preprocess` instead.
+CHECKPOINT:
+/home/lnx/RoCR_Reproduction_train/outputs/checkpoints_cdi_v5_dual_semantic_global_sigma0p1/cdi/epoch_3.pt
+
+CHECKPOINT CONFIG:
+{
+  "training_variant": "joint_cdi_dual_semantic_v5",
+  "precision": "int8",
+  "embedding_dim": 64,
+  "device_name": "FeFET2",
+  "device_variation_sigma": 0.1
+}
+
+SENTENCE ENCODER OUTPUT:
+{
+  "name": "sentence384",
+  "shape": [
+    16,
+    384
+  ],
+  "dtype": "torch.float32",
+  "device": "cuda:0",
+  "minimum": -0.22508320212364197,
+  "maximum": 0.21384067833423615,
+  "mean": 0.00017355752061121166,
+  "unique_values": 6143,
+  "finite": true,
+  "non_integer_value_count": 6144
+}
+
+MLPRESHAPE OUTPUT:
+{
+  "name": "reshape64",
+  "shape": [
+    16,
+    64
+  ],
+  "dtype": "torch.float32",
+  "device": "cuda:0",
+  "minimum": -0.10126448422670364,
+  "maximum": 0.11152592301368713,
+  "mean": 0.0006246822886168957,
+  "unique_values": 1024,
+  "finite": true,
+  "non_integer_value_count": 1024
+}
+
+DEVICE VARIATION OUTPUT:
+{
+  "name": "noisy64",
+  "shape": [
+    16,
+    64
+  ],
+  "dtype": "torch.float32",
+  "device": "cuda:0",
+  "minimum": -0.10032300651073456,
+  "maximum": 0.10051435977220535,
+  "mean": 0.0008234546985477209,
+  "unique_values": 1024,
+  "finite": true,
+  "non_integer_value_count": 1024
+}
+
+MODEL MODULES RELATED TO PRECISION:
+[]
+
+V5 PRECISION PIPELINE AUDIT PASSED

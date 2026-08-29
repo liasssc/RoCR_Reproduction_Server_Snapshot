@@ -1,0 +1,224 @@
+{
+  "data_raw_status": {
+    "exists": true,
+    "file_count": 17,
+    "size_bytes": 22742587980,
+    "size_human": "21.18 GiB",
+    "first_level_contents": [
+      {
+        "name": ".DS_Store",
+        "path": "data/raw/.DS_Store",
+        "type": "file",
+        "size_bytes": 10244,
+        "size_human": "10.00 KiB"
+      },
+      {
+        "name": "citation",
+        "path": "data/raw/citation",
+        "type": "directory"
+      },
+      {
+        "name": "dblp",
+        "path": "data/raw/dblp",
+        "type": "directory"
+      },
+      {
+        "name": "movie",
+        "path": "data/raw/movie",
+        "type": "directory"
+      },
+      {
+        "name": "profile_schema_design.txt",
+        "path": "data/raw/profile_schema_design.txt",
+        "type": "file",
+        "size_bytes": 2518,
+        "size_human": "2.46 KiB"
+      }
+    ],
+    "dataset_directories": [
+      "citation",
+      "dblp",
+      "movie"
+    ],
+    "raw_data_still_exists": true
+  },
+  "profile_candidate_status": {
+    "exists": true,
+    "file_count": 1,
+    "size_bytes": 6148,
+    "size_human": "6.00 KiB",
+    "contents": [
+      {
+        "name": ".DS_Store",
+        "path": "data/profile_candidate/.DS_Store",
+        "type": "file",
+        "size_bytes": 6148,
+        "size_human": "6.00 KiB"
+      }
+    ],
+    "is_empty": false,
+    "is_effectively_empty_ignoring_os_metadata": true,
+    "legacy_target_checks": {
+      "citation_profile.json": {
+        "exists": false,
+        "type": null,
+        "path": "data/profile_candidate/citation_profile.json"
+      },
+      "dblp_profile_sampled.json": {
+        "exists": false,
+        "type": null,
+        "path": "data/profile_candidate/dblp_profile_sampled.json"
+      },
+      "movielens_profile_final.json": {
+        "exists": false,
+        "type": null,
+        "path": "data/profile_candidate/movielens_profile_final.json"
+      },
+      "normalized": {
+        "exists": false,
+        "type": null,
+        "path": "data/profile_candidate/normalized"
+      },
+      "sampled": {
+        "exists": false,
+        "type": null,
+        "path": "data/profile_candidate/sampled"
+      }
+    }
+  },
+  "profile_status": {
+    "exists": true,
+    "file_count": 1,
+    "size_bytes": 6148,
+    "size_human": "6.00 KiB",
+    "contents": [
+      {
+        "name": ".DS_Store",
+        "path": "data/profile/.DS_Store",
+        "type": "file",
+        "size_bytes": 6148,
+        "size_human": "6.00 KiB"
+      }
+    ],
+    "is_empty": false,
+    "is_effectively_empty_ignoring_os_metadata": true,
+    "target_checks": {
+      "final_profile_data.json": {
+        "exists": false,
+        "type": null,
+        "path": "data/profile/final_profile_data.json"
+      },
+      "final_profile_data_shuffled.json": {
+        "exists": false,
+        "type": null,
+        "path": "data/profile/final_profile_data_shuffled.json"
+      },
+      "profile_with_source.json": {
+        "exists": false,
+        "type": null,
+        "path": "data/profile/profile_with_source.json"
+      }
+    }
+  },
+  "old_logs_found": [],
+  "old_scripts_found": [
+    "src/merge_final_profile_dataset.py",
+    "src/shuffle_final_profile_data.py"
+  ],
+  "storage_statistics": {
+    "current_file_count_excluding_generated_report": 6398,
+    "current_size_bytes_excluding_generated_report": 22868865402,
+    "current_size_human_excluding_generated_report": "21.30 GiB",
+    "data": {
+      "exists": true,
+      "file_count": 20,
+      "size_bytes": 22742610520,
+      "size_human": "21.18 GiB"
+    },
+    "logs_excluding_generated_report": {
+      "exists": true,
+      "file_count": 1,
+      "size_bytes": 6148,
+      "size_human": "6.00 KiB"
+    },
+    "src": {
+      "exists": true,
+      "file_count": 60,
+      "size_bytes": 574334,
+      "size_human": "560.87 KiB"
+    },
+    "generated_report_excluded": "logs/project_cleanup_check_report.json"
+  },
+  "logs_status": {
+    "exists": true,
+    "log_file_count_after_report": 2,
+    "files": [
+      "logs/.DS_Store",
+      "logs/project_cleanup_check_report.json"
+    ],
+    "checked_old_log_names": [
+      "final_profile_merge_report.json",
+      "final_profile_shuffle_report.json",
+      "profile_candidate_normalization_report.json",
+      "profile_candidate_sampling_report.json",
+      "profile_source_restore_report.json",
+      "citation_profile_conversion_report.json",
+      "movie_tags_stage2_rule_report.json",
+      "movie_tags_stage3_rule_report.json",
+      "movielens_profile_candidate_report.json"
+    ]
+  },
+  "src_status": {
+    "exists": true,
+    "python_script_count": 35,
+    "python_scripts": [
+      "00_prepare_profile.py",
+      "01_check_profile.py",
+      "01_split_explicit_implicit.py",
+      "02_inspect_raw_dataset.py",
+      "02_normalize_profile.py",
+      "03_build_label_pool.py",
+      "03_split_explicit_implicit.py",
+      "04_check_processed_profile.py",
+      "04_construct_cde.py",
+      "05_construct_cdi.py",
+      "05_prepare_classification_profile.py",
+      "06_check_triplets.py",
+      "06_inspect_mixed_profile.py",
+      "07_generate_embeddings.py",
+      "07_inspect_raw_sources.py",
+      "08_analyze_raw_profile_candidates.py",
+      "08_train_rocr.py",
+      "09_evaluate_mips.py",
+      "09_profile_mapping_design.py",
+      "10_inspect_raw_text_samples.py",
+      "analyze_movielens_tags.py",
+      "analyze_project_structure.py",
+      "analyze_raw_label_sources.py",
+      "check_project_cleanup_status.py",
+      "convert_dblp_to_profile.py",
+      "expand_movielens_preference.py",
+      "finalize_movielens_profile.py",
+      "merge_final_profile_dataset.py",
+      "merge_movielens_llm_review_results.py",
+      "print_raw_dataset_samples.py",
+      "restore_profile_source_metadata.py",
+      "sample_dblp_profile.py",
+      "sample_profile_candidates.py",
+      "save_movielens_llm_review_result.py",
+      "shuffle_final_profile_data.py"
+    ],
+    "checked_old_script_names": [
+      "convert_citation_to_profile.py",
+      "merge_final_profile_dataset.py",
+      "shuffle_final_profile_data.py"
+    ]
+  },
+  "operation_guarantees": {
+    "read_only_inspection": true,
+    "files_deleted": false,
+    "files_moved": false,
+    "files_renamed": false,
+    "existing_files_modified": false
+  }
+}

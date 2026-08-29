@@ -1,0 +1,3269 @@
+{
+  "basic_statistics": {
+    "processed_batches": [
+      "batch_0001_refined.json",
+      "batch_0002_refined.json",
+      "batch_0003_refined.json",
+      "batch_0004_refined.json",
+      "batch_0005_refined.json",
+      "batch_0006_refined.json",
+      "batch_0007_refined.json",
+      "batch_0008_refined.json",
+      "batch_0009_refined.json",
+      "batch_0010_refined.json",
+      "batch_0011_refined.json",
+      "batch_0012_refined.json",
+      "batch_0013_refined.json",
+      "batch_0014_refined.json",
+      "batch_0015_refined.json",
+      "batch_0016_refined.json",
+      "batch_0017_refined.json",
+      "batch_0018_refined.json",
+      "batch_0019_refined.json",
+      "batch_0020_refined.json"
+    ],
+    "processed_batch_count": 20,
+    "total_labels": 10000,
+    "keep_count": 6694,
+    "remove_count": 3306,
+    "keep_ratio": 0.6694
+  },
+  "label_statistics": {
+    "unique_label_id_count": 6694,
+    "unique_normalized_label_count": 6044,
+    "normalized_label_duplicate_count": 650,
+    "normalized_label_duplicate_group_count": 602,
+    "top_100_high_frequency_labels": [
+      {
+        "normalized_label": "sci-fi",
+        "frequency_sum": 8795,
+        "refined_record_count": 3,
+        "raw_label_variants": [
+          "Sci-Fi",
+          "Sci-fi",
+          "sci-fi"
+        ],
+        "label_ids": [
+          "label_000001",
+          "label_000669",
+          "label_000867"
+        ]
+      },
+      {
+        "normalized_label": "atmospheric",
+        "frequency_sum": 7053,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Atmospheric",
+          "atmospheric"
+        ],
+        "label_ids": [
+          "label_000002",
+          "label_000303"
+        ]
+      },
+      {
+        "normalized_label": "action",
+        "frequency_sum": 6782,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Action",
+          "action"
+        ],
+        "label_ids": [
+          "label_000003",
+          "label_000167"
+        ]
+      },
+      {
+        "normalized_label": "comedy",
+        "frequency_sum": 6363,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Comedy",
+          "comedy"
+        ],
+        "label_ids": [
+          "label_000004",
+          "label_000226"
+        ]
+      },
+      {
+        "normalized_label": "surreal",
+        "frequency_sum": 5584,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Surreal",
+          "surreal"
+        ],
+        "label_ids": [
+          "label_000005",
+          "label_000683"
+        ]
+      },
+      {
+        "normalized_label": "funny",
+        "frequency_sum": 5354,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Funny",
+          "funny"
+        ],
+        "label_ids": [
+          "label_000008",
+          "label_000249"
+        ]
+      },
+      {
+        "normalized_label": "based on a book",
+        "frequency_sum": 5193,
+        "refined_record_count": 3,
+        "raw_label_variants": [
+          "Based on a Book",
+          "Based on a book",
+          "based on a book"
+        ],
+        "label_ids": [
+          "label_000006",
+          "label_002029",
+          "label_003845"
+        ]
+      },
+      {
+        "normalized_label": "twist ending",
+        "frequency_sum": 4904,
+        "refined_record_count": 3,
+        "raw_label_variants": [
+          "Twist Ending",
+          "Twist ending",
+          "twist ending"
+        ],
+        "label_ids": [
+          "label_000007",
+          "label_002854",
+          "label_004295"
+        ]
+      },
+      {
+        "normalized_label": "visually appealing",
+        "frequency_sum": 4682,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Visually appealing",
+          "visually appealing"
+        ],
+        "label_ids": [
+          "label_000009",
+          "label_001130"
+        ]
+      },
+      {
+        "normalized_label": "romance",
+        "frequency_sum": 4480,
+        "refined_record_count": 3,
+        "raw_label_variants": [
+          "Romance",
+          "Romance ",
+          "romance"
+        ],
+        "label_ids": [
+          "label_000014",
+          "label_000223",
+          "label_005332"
+        ]
+      },
+      {
+        "normalized_label": "dystopia",
+        "frequency_sum": 4329,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Dystopia",
+          "dystopia"
+        ],
+        "label_ids": [
+          "label_000010",
+          "label_002175"
+        ]
+      },
+      {
+        "normalized_label": "dark comedy",
+        "frequency_sum": 4132,
+        "refined_record_count": 3,
+        "raw_label_variants": [
+          "Dark Comedy",
+          "Dark comedy",
+          "dark comedy"
+        ],
+        "label_ids": [
+          "label_000011",
+          "label_002009",
+          "label_004809"
+        ]
+      },
+      {
+        "normalized_label": "quirky",
+        "frequency_sum": 3999,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Quirky",
+          "quirky"
+        ],
+        "label_ids": [
+          "label_000016",
+          "label_000533"
+        ]
+      },
+      {
+        "normalized_label": "thought-provoking",
+        "frequency_sum": 3844,
+        "refined_record_count": 1,
+        "raw_label_variants": [
+          "thought-provoking"
+        ],
+        "label_ids": [
+          "label_000013"
+        ]
+      },
+      {
+        "normalized_label": "fantasy",
+        "frequency_sum": 3816,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Fantasy",
+          "fantasy"
+        ],
+        "label_ids": [
+          "label_000019",
+          "label_000599"
+        ]
+      },
+      {
+        "normalized_label": "stylized",
+        "frequency_sum": 3758,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Stylized",
+          "stylized"
+        ],
+        "label_ids": [
+          "label_000015",
+          "label_004515"
+        ]
+      },
+      {
+        "normalized_label": "classic",
+        "frequency_sum": 3733,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Classic",
+          "classic"
+        ],
+        "label_ids": [
+          "label_000020",
+          "label_000641"
+        ]
+      },
+      {
+        "normalized_label": "psychology",
+        "frequency_sum": 3646,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Psychology",
+          "psychology"
+        ],
+        "label_ids": [
+          "label_000017",
+          "label_005885"
+        ]
+      },
+      {
+        "normalized_label": "nudity (topless)",
+        "frequency_sum": 3589,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Nudity (Topless)",
+          "nudity (topless)"
+        ],
+        "label_ids": [
+          "label_000053",
+          "label_000082"
+        ]
+      },
+      {
+        "normalized_label": "violence",
+        "frequency_sum": 3386,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Violence",
+          "violence"
+        ],
+        "label_ids": [
+          "label_000021",
+          "label_002237"
+        ]
+      },
+      {
+        "normalized_label": "time travel",
+        "frequency_sum": 3295,
+        "refined_record_count": 3,
+        "raw_label_variants": [
+          "TIME TRAVEL",
+          "Time Travel",
+          "time travel"
+        ],
+        "label_ids": [
+          "label_000022",
+          "label_003895",
+          "label_009912"
+        ]
+      },
+      {
+        "normalized_label": "adventure",
+        "frequency_sum": 3286,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Adventure",
+          "adventure"
+        ],
+        "label_ids": [
+          "label_000031",
+          "label_000392"
+        ]
+      },
+      {
+        "normalized_label": "dark",
+        "frequency_sum": 3248,
+        "refined_record_count": 3,
+        "raw_label_variants": [
+          "DARK",
+          "Dark",
+          "dark"
+        ],
+        "label_ids": [
+          "label_000029",
+          "label_000553",
+          "label_007141"
+        ]
+      },
+      {
+        "normalized_label": "social commentary",
+        "frequency_sum": 3243,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Social Commentary",
+          "social commentary"
+        ],
+        "label_ids": [
+          "label_000024",
+          "label_003174"
+        ]
+      },
+      {
+        "normalized_label": "murder",
+        "frequency_sum": 3240,
+        "refined_record_count": 1,
+        "raw_label_variants": [
+          "murder"
+        ],
+        "label_ids": [
+          "label_000023"
+        ]
+      },
+      {
+        "normalized_label": "revenge",
+        "frequency_sum": 3146,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Revenge",
+          "revenge"
+        ],
+        "label_ids": [
+          "label_000028",
+          "label_000782"
+        ]
+      },
+      {
+        "normalized_label": "drama",
+        "frequency_sum": 3134,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Drama",
+          "drama"
+        ],
+        "label_ids": [
+          "label_000037",
+          "label_000313"
+        ]
+      },
+      {
+        "normalized_label": "space",
+        "frequency_sum": 3077,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Space",
+          "space"
+        ],
+        "label_ids": [
+          "label_000030",
+          "label_000968"
+        ]
+      },
+      {
+        "normalized_label": "cinematography",
+        "frequency_sum": 3076,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Cinematography",
+          "cinematography"
+        ],
+        "label_ids": [
+          "label_000027",
+          "label_001167"
+        ]
+      },
+      {
+        "normalized_label": "animation",
+        "frequency_sum": 3043,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Animation",
+          "animation"
+        ],
+        "label_ids": [
+          "label_000035",
+          "label_000439"
+        ]
+      },
+      {
+        "normalized_label": "thriller",
+        "frequency_sum": 2990,
+        "refined_record_count": 1,
+        "raw_label_variants": [
+          "thriller"
+        ],
+        "label_ids": [
+          "label_000025"
+        ]
+      },
+      {
+        "normalized_label": "superhero",
+        "frequency_sum": 2948,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Superhero",
+          "superhero"
+        ],
+        "label_ids": [
+          "label_000026",
+          "label_007016"
+        ]
+      },
+      {
+        "normalized_label": "disturbing",
+        "frequency_sum": 2945,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Disturbing",
+          "disturbing"
+        ],
+        "label_ids": [
+          "label_000032",
+          "label_001009"
+        ]
+      },
+      {
+        "normalized_label": "suspense",
+        "frequency_sum": 2929,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Suspense",
+          "suspense"
+        ],
+        "label_ids": [
+          "label_000033",
+          "label_001103"
+        ]
+      },
+      {
+        "normalized_label": "horror",
+        "frequency_sum": 2903,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Horror",
+          "horror"
+        ],
+        "label_ids": [
+          "label_000038",
+          "label_000575"
+        ]
+      },
+      {
+        "normalized_label": "aliens",
+        "frequency_sum": 2877,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Aliens",
+          "aliens"
+        ],
+        "label_ids": [
+          "label_000034",
+          "label_001489"
+        ]
+      },
+      {
+        "normalized_label": "coming of age",
+        "frequency_sum": 2777,
+        "refined_record_count": 4,
+        "raw_label_variants": [
+          "Coming Of Age",
+          "Coming of Age",
+          "Coming of age",
+          "coming of age"
+        ],
+        "label_ids": [
+          "label_000036",
+          "label_002200",
+          "label_002546",
+          "label_005559"
+        ]
+      },
+      {
+        "normalized_label": "great soundtrack",
+        "frequency_sum": 2660,
+        "refined_record_count": 3,
+        "raw_label_variants": [
+          "Great Soundtrack",
+          "Great soundtrack",
+          "great soundtrack"
+        ],
+        "label_ids": [
+          "label_000039",
+          "label_003199",
+          "label_003467"
+        ]
+      },
+      {
+        "normalized_label": "music",
+        "frequency_sum": 2632,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Music",
+          "music"
+        ],
+        "label_ids": [
+          "label_000042",
+          "label_000962"
+        ]
+      },
+      {
+        "normalized_label": "drugs",
+        "frequency_sum": 2602,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Drugs",
+          "drugs"
+        ],
+        "label_ids": [
+          "label_000040",
+          "label_003265"
+        ]
+      },
+      {
+        "normalized_label": "psychological",
+        "frequency_sum": 2579,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Psychological",
+          "psychological"
+        ],
+        "label_ids": [
+          "label_000043",
+          "label_000978"
+        ]
+      },
+      {
+        "normalized_label": "musical",
+        "frequency_sum": 2570,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Musical",
+          "musical"
+        ],
+        "label_ids": [
+          "label_000045",
+          "label_000772"
+        ]
+      },
+      {
+        "normalized_label": "black comedy",
+        "frequency_sum": 2501,
+        "refined_record_count": 3,
+        "raw_label_variants": [
+          "Black Comedy",
+          "Black comedy",
+          "black comedy"
+        ],
+        "label_ids": [
+          "label_000048",
+          "label_001262",
+          "label_002958"
+        ]
+      },
+      {
+        "normalized_label": "true story",
+        "frequency_sum": 2486,
+        "refined_record_count": 3,
+        "raw_label_variants": [
+          "True Story",
+          "True story",
+          "true story"
+        ],
+        "label_ids": [
+          "label_000047",
+          "label_001833",
+          "label_002311"
+        ]
+      },
+      {
+        "normalized_label": "predictable",
+        "frequency_sum": 2476,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Predictable",
+          "predictable"
+        ],
+        "label_ids": [
+          "label_000051",
+          "label_000881"
+        ]
+      },
+      {
+        "normalized_label": "friendship",
+        "frequency_sum": 2474,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Friendship",
+          "friendship"
+        ],
+        "label_ids": [
+          "label_000046",
+          "label_001289"
+        ]
+      },
+      {
+        "normalized_label": "cult film",
+        "frequency_sum": 2370,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Cult film",
+          "cult film"
+        ],
+        "label_ids": [
+          "label_000044",
+          "label_008356"
+        ]
+      },
+      {
+        "normalized_label": "world war ii",
+        "frequency_sum": 2362,
+        "refined_record_count": 3,
+        "raw_label_variants": [
+          "World War II",
+          "world war II",
+          "world war ii"
+        ],
+        "label_ids": [
+          "label_000069",
+          "label_000293",
+          "label_002746"
+        ]
+      },
+      {
+        "normalized_label": "based on a true story",
+        "frequency_sum": 2347,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Based on a true story",
+          "based on a true story"
+        ],
+        "label_ids": [
+          "label_000049",
+          "label_003766"
+        ]
+      },
+      {
+        "normalized_label": "satire",
+        "frequency_sum": 2334,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Satire",
+          "satire"
+        ],
+        "label_ids": [
+          "label_000052",
+          "label_001487"
+        ]
+      },
+      {
+        "normalized_label": "crime",
+        "frequency_sum": 2325,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Crime",
+          "crime"
+        ],
+        "label_ids": [
+          "label_000054",
+          "label_000673"
+        ]
+      },
+      {
+        "normalized_label": "post-apocalyptic",
+        "frequency_sum": 2278,
+        "refined_record_count": 1,
+        "raw_label_variants": [
+          "post-apocalyptic"
+        ],
+        "label_ids": [
+          "label_000050"
+        ]
+      },
+      {
+        "normalized_label": "mystery",
+        "frequency_sum": 2197,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Mystery",
+          "mystery"
+        ],
+        "label_ids": [
+          "label_000060",
+          "label_000660"
+        ]
+      },
+      {
+        "normalized_label": "family",
+        "frequency_sum": 2168,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Family",
+          "family"
+        ],
+        "label_ids": [
+          "label_000058",
+          "label_001146"
+        ]
+      },
+      {
+        "normalized_label": "mindfuck",
+        "frequency_sum": 2143,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Mindfuck",
+          "mindfuck"
+        ],
+        "label_ids": [
+          "label_000059",
+          "label_001055"
+        ]
+      },
+      {
+        "normalized_label": "bittersweet",
+        "frequency_sum": 2128,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Bittersweet",
+          "bittersweet"
+        ],
+        "label_ids": [
+          "label_000057",
+          "label_001916"
+        ]
+      },
+      {
+        "normalized_label": "war",
+        "frequency_sum": 2098,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "War",
+          "war"
+        ],
+        "label_ids": [
+          "label_000063",
+          "label_000697"
+        ]
+      },
+      {
+        "normalized_label": "serial killer",
+        "frequency_sum": 2087,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Serial Killer",
+          "serial killer"
+        ],
+        "label_ids": [
+          "label_000055",
+          "label_005340"
+        ]
+      },
+      {
+        "normalized_label": "high school",
+        "frequency_sum": 2060,
+        "refined_record_count": 3,
+        "raw_label_variants": [
+          "High School",
+          "High school",
+          "high school"
+        ],
+        "label_ids": [
+          "label_000062",
+          "label_001172",
+          "label_004979"
+        ]
+      },
+      {
+        "normalized_label": "independent film",
+        "frequency_sum": 2049,
+        "refined_record_count": 1,
+        "raw_label_variants": [
+          "independent film"
+        ],
+        "label_ids": [
+          "label_000056"
+        ]
+      },
+      {
+        "normalized_label": "boring",
+        "frequency_sum": 1983,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Boring",
+          "boring"
+        ],
+        "label_ids": [
+          "label_000066",
+          "label_000871"
+        ]
+      },
+      {
+        "normalized_label": "dreamlike",
+        "frequency_sum": 1936,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Dreamlike",
+          "dreamlike"
+        ],
+        "label_ids": [
+          "label_000061",
+          "label_007904"
+        ]
+      },
+      {
+        "normalized_label": "magic",
+        "frequency_sum": 1874,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Magic",
+          "magic"
+        ],
+        "label_ids": [
+          "label_000074",
+          "label_000830"
+        ]
+      },
+      {
+        "normalized_label": "tense",
+        "frequency_sum": 1855,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Tense",
+          "tense"
+        ],
+        "label_ids": [
+          "label_000070",
+          "label_001372"
+        ]
+      },
+      {
+        "normalized_label": "love",
+        "frequency_sum": 1841,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Love",
+          "love"
+        ],
+        "label_ids": [
+          "label_000065",
+          "label_002883"
+        ]
+      },
+      {
+        "normalized_label": "mental illness",
+        "frequency_sum": 1824,
+        "refined_record_count": 3,
+        "raw_label_variants": [
+          "MENTAL ILLNESS",
+          "Mental Illness",
+          "mental illness"
+        ],
+        "label_ids": [
+          "label_000068",
+          "label_004152",
+          "label_007276"
+        ]
+      },
+      {
+        "normalized_label": "artificial intelligence",
+        "frequency_sum": 1798,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Artificial Intelligence",
+          "artificial intelligence"
+        ],
+        "label_ids": [
+          "label_000067",
+          "label_006756"
+        ]
+      },
+      {
+        "normalized_label": "politics",
+        "frequency_sum": 1775,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Politics",
+          "politics"
+        ],
+        "label_ids": [
+          "label_000071",
+          "label_002731"
+        ]
+      },
+      {
+        "normalized_label": "great acting",
+        "frequency_sum": 1757,
+        "refined_record_count": 3,
+        "raw_label_variants": [
+          "Great Acting",
+          "Great acting",
+          "great acting"
+        ],
+        "label_ids": [
+          "label_000072",
+          "label_002326",
+          "label_006295"
+        ]
+      },
+      {
+        "normalized_label": "future",
+        "frequency_sum": 1744,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Future",
+          "future"
+        ],
+        "label_ids": [
+          "label_000077",
+          "label_001385"
+        ]
+      },
+      {
+        "normalized_label": "sequel",
+        "frequency_sum": 1723,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Sequel",
+          "sequel"
+        ],
+        "label_ids": [
+          "label_000073",
+          "label_002641"
+        ]
+      },
+      {
+        "normalized_label": "biography",
+        "frequency_sum": 1713,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Biography",
+          "biography"
+        ],
+        "label_ids": [
+          "label_000084",
+          "label_000755"
+        ]
+      },
+      {
+        "normalized_label": "violent",
+        "frequency_sum": 1699,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Violent",
+          "violent"
+        ],
+        "label_ids": [
+          "label_000076",
+          "label_002611"
+        ]
+      },
+      {
+        "normalized_label": "inspirational",
+        "frequency_sum": 1683,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Inspirational",
+          "inspirational"
+        ],
+        "label_ids": [
+          "label_000075",
+          "label_005617"
+        ]
+      },
+      {
+        "normalized_label": "science fiction",
+        "frequency_sum": 1633,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Science Fiction",
+          "science fiction"
+        ],
+        "label_ids": [
+          "label_000100",
+          "label_000507"
+        ]
+      },
+      {
+        "normalized_label": "alternate reality",
+        "frequency_sum": 1618,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Alternate Reality",
+          "alternate reality"
+        ],
+        "label_ids": [
+          "label_000078",
+          "label_008788"
+        ]
+      },
+      {
+        "normalized_label": "comic book",
+        "frequency_sum": 1611,
+        "refined_record_count": 3,
+        "raw_label_variants": [
+          "Comic Book",
+          "Comic book",
+          "comic book"
+        ],
+        "label_ids": [
+          "label_000079",
+          "label_005253",
+          "label_006792"
+        ]
+      },
+      {
+        "normalized_label": "witty",
+        "frequency_sum": 1593,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Witty",
+          "witty"
+        ],
+        "label_ids": [
+          "label_000080",
+          "label_003899"
+        ]
+      },
+      {
+        "normalized_label": "anime",
+        "frequency_sum": 1585,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Anime",
+          "anime"
+        ],
+        "label_ids": [
+          "label_000081",
+          "label_002749"
+        ]
+      },
+      {
+        "normalized_label": "history",
+        "frequency_sum": 1584,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "History",
+          "history"
+        ],
+        "label_ids": [
+          "label_000105",
+          "label_000539"
+        ]
+      },
+      {
+        "normalized_label": "religion",
+        "frequency_sum": 1570,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Religion",
+          "religion"
+        ],
+        "label_ids": [
+          "label_000083",
+          "label_002362"
+        ]
+      },
+      {
+        "normalized_label": "nonlinear",
+        "frequency_sum": 1521,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Nonlinear",
+          "nonlinear"
+        ],
+        "label_ids": [
+          "label_000087",
+          "label_002483"
+        ]
+      },
+      {
+        "normalized_label": "martial arts",
+        "frequency_sum": 1519,
+        "refined_record_count": 3,
+        "raw_label_variants": [
+          "Martial Arts",
+          "Martial arts",
+          "martial arts"
+        ],
+        "label_ids": [
+          "label_000085",
+          "label_004363",
+          "label_008517"
+        ]
+      },
+      {
+        "normalized_label": "parody",
+        "frequency_sum": 1485,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Parody",
+          "parody"
+        ],
+        "label_ids": [
+          "label_000091",
+          "label_001640"
+        ]
+      },
+      {
+        "normalized_label": "police",
+        "frequency_sum": 1479,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Police",
+          "police"
+        ],
+        "label_ids": [
+          "label_000088",
+          "label_003734"
+        ]
+      },
+      {
+        "normalized_label": "survival",
+        "frequency_sum": 1469,
+        "refined_record_count": 3,
+        "raw_label_variants": [
+          "SURVIVAL",
+          "Survival",
+          "survival"
+        ],
+        "label_ids": [
+          "label_000096",
+          "label_002026",
+          "label_003372"
+        ]
+      },
+      {
+        "normalized_label": "emotional",
+        "frequency_sum": 1453,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Emotional",
+          "emotional"
+        ],
+        "label_ids": [
+          "label_000090",
+          "label_004011"
+        ]
+      },
+      {
+        "normalized_label": "philosophy",
+        "frequency_sum": 1443,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Philosophy",
+          "philosophy"
+        ],
+        "label_ids": [
+          "label_000089",
+          "label_006643"
+        ]
+      },
+      {
+        "normalized_label": "beautiful",
+        "frequency_sum": 1440,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Beautiful",
+          "beautiful"
+        ],
+        "label_ids": [
+          "label_000098",
+          "label_001548"
+        ]
+      },
+      {
+        "normalized_label": "gay",
+        "frequency_sum": 1432,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Gay",
+          "gay"
+        ],
+        "label_ids": [
+          "label_000101",
+          "label_001148"
+        ]
+      },
+      {
+        "normalized_label": "philosophical",
+        "frequency_sum": 1432,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Philosophical",
+          "philosophical"
+        ],
+        "label_ids": [
+          "label_000092",
+          "label_002937"
+        ]
+      },
+      {
+        "normalized_label": "soundtrack",
+        "frequency_sum": 1407,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Soundtrack",
+          "soundtrack"
+        ],
+        "label_ids": [
+          "label_000104",
+          "label_001230"
+        ]
+      },
+      {
+        "normalized_label": "zombies",
+        "frequency_sum": 1389,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Zombies",
+          "zombies"
+        ],
+        "label_ids": [
+          "label_000097",
+          "label_002822"
+        ]
+      },
+      {
+        "normalized_label": "black and white",
+        "frequency_sum": 1381,
+        "refined_record_count": 1,
+        "raw_label_variants": [
+          "black and white"
+        ],
+        "label_ids": [
+          "label_000093"
+        ]
+      },
+      {
+        "normalized_label": "slow",
+        "frequency_sum": 1363,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Slow",
+          "slow"
+        ],
+        "label_ids": [
+          "label_000103",
+          "label_001766"
+        ]
+      },
+      {
+        "normalized_label": "documentary",
+        "frequency_sum": 1349,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Documentary",
+          "documentary"
+        ],
+        "label_ids": [
+          "label_000111",
+          "label_001059"
+        ]
+      },
+      {
+        "normalized_label": "rape",
+        "frequency_sum": 1336,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Rape",
+          "rape"
+        ],
+        "label_ids": [
+          "label_000099",
+          "label_005482"
+        ]
+      },
+      {
+        "normalized_label": "nudity (full frontal)",
+        "frequency_sum": 1335,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Nudity (Full Frontal)",
+          "nudity (full frontal)"
+        ],
+        "label_ids": [
+          "label_000173",
+          "label_000336"
+        ]
+      },
+      {
+        "normalized_label": "plot twist",
+        "frequency_sum": 1324,
+        "refined_record_count": 3,
+        "raw_label_variants": [
+          "Plot Twist",
+          "Plot twist",
+          "plot twist"
+        ],
+        "label_ids": [
+          "label_000106",
+          "label_003217",
+          "label_005662"
+        ]
+      },
+      {
+        "normalized_label": "remake",
+        "frequency_sum": 1309,
+        "refined_record_count": 2,
+        "raw_label_variants": [
+          "Remake",
+          "remake"
+        ],
+        "label_ids": [
+          "label_000102",
+          "label_003652"
+        ]
+      }
+    ]
+  },
+  "rule_category_keep_count": {
+    "experience": 88,
+    "style": 171,
+    "theme": 137,
+    "semantic_dimension": 6045,
+    "person_name": 253,
+    "time": 0,
+    "transaction_status": 0,
+    "user_behavior": 0,
+    "other": 0
+  },
+  "quality_checks": {
+    "kept_person_name": {
+      "exists": true,
+      "count": 253,
+      "records": [
+        {
+          "label_id": "label_000207",
+          "raw_label": "Samuel L. Jackson",
+          "normalized_label": "samuel l. jackson"
+        },
+        {
+          "label_id": "label_000292",
+          "raw_label": "Jim Carrey",
+          "normalized_label": "jim carrey"
+        },
+        {
+          "label_id": "label_000308",
+          "raw_label": "Keanu Reeves",
+          "normalized_label": "keanu reeves"
+        },
+        {
+          "label_id": "label_000633",
+          "raw_label": "Special Effects",
+          "normalized_label": "special effects"
+        },
+        {
+          "label_id": "label_000709",
+          "raw_label": "Vietnam War",
+          "normalized_label": "vietnam war"
+        },
+        {
+          "label_id": "label_001094",
+          "raw_label": "Cold War",
+          "normalized_label": "cold war"
+        },
+        {
+          "label_id": "label_001131",
+          "raw_label": "Amazing Cinematography",
+          "normalized_label": "amazing cinematography"
+        },
+        {
+          "label_id": "label_001172",
+          "raw_label": "High School",
+          "normalized_label": "high school"
+        },
+        {
+          "label_id": "label_001336",
+          "raw_label": "Good Romantic Comedies",
+          "normalized_label": "good romantic comedies"
+        },
+        {
+          "label_id": "label_001416",
+          "raw_label": "Alien Invasion",
+          "normalized_label": "alien invasion"
+        },
+        {
+          "label_id": "label_001428",
+          "raw_label": "US President",
+          "normalized_label": "us president"
+        },
+        {
+          "label_id": "label_001475",
+          "raw_label": "Kick-Butt Women",
+          "normalized_label": "kick-butt women"
+        },
+        {
+          "label_id": "label_001530",
+          "raw_label": "Gay Lead Character",
+          "normalized_label": "gay lead character"
+        },
+        {
+          "label_id": "label_001585",
+          "raw_label": "Civil War",
+          "normalized_label": "civil war"
+        },
+        {
+          "label_id": "label_001587",
+          "raw_label": "Dynamic CGI Action",
+          "normalized_label": "dynamic cgi action"
+        },
+        {
+          "label_id": "label_001619",
+          "raw_label": "American Civil War",
+          "normalized_label": "american civil war"
+        },
+        {
+          "label_id": "label_001625",
+          "raw_label": "Exceptional Acting",
+          "normalized_label": "exceptional acting"
+        },
+        {
+          "label_id": "label_001749",
+          "raw_label": "FIGHTING THE SYSTEM",
+          "normalized_label": "fighting the system"
+        },
+        {
+          "label_id": "label_001762",
+          "raw_label": "Plot Recycling",
+          "normalized_label": "plot recycling"
+        },
+        {
+          "label_id": "label_001804",
+          "raw_label": "Iraq War",
+          "normalized_label": "iraq war"
+        },
+        {
+          "label_id": "label_001831",
+          "raw_label": "Stoner Movie",
+          "normalized_label": "stoner movie"
+        },
+        {
+          "label_id": "label_001870",
+          "raw_label": "Visually Striking",
+          "normalized_label": "visually striking"
+        },
+        {
+          "label_id": "label_001879",
+          "raw_label": "Gay Character",
+          "normalized_label": "gay character"
+        },
+        {
+          "label_id": "label_001921",
+          "raw_label": "Notable Nudity",
+          "normalized_label": "notable nudity"
+        },
+        {
+          "label_id": "label_002040",
+          "raw_label": "Native Americans",
+          "normalized_label": "native americans"
+        },
+        {
+          "label_id": "label_002311",
+          "raw_label": "True Story",
+          "normalized_label": "true story"
+        },
+        {
+          "label_id": "label_002388",
+          "raw_label": "Nazi Germany",
+          "normalized_label": "nazi germany"
+        },
+        {
+          "label_id": "label_002426",
+          "raw_label": "Spanish Civil War",
+          "normalized_label": "spanish civil war"
+        },
+        {
+          "label_id": "label_002445",
+          "raw_label": "HAUNTED BY THE PAST",
+          "normalized_label": "haunted by the past"
+        },
+        {
+          "label_id": "label_002465",
+          "raw_label": "Survival Instinct",
+          "normalized_label": "survival instinct"
+        },
+        {
+          "label_id": "label_002531",
+          "raw_label": "Strong Women",
+          "normalized_label": "strong women"
+        },
+        {
+          "label_id": "label_002594",
+          "raw_label": "Near Future",
+          "normalized_label": "near future"
+        },
+        {
+          "label_id": "label_002612",
+          "raw_label": "Zach Braff",
+          "normalized_label": "zach braff"
+        },
+        {
+          "label_id": "label_002665",
+          "raw_label": "INNOCENCE LOST",
+          "normalized_label": "innocence lost"
+        },
+        {
+          "label_id": "label_002689",
+          "raw_label": "Spaghetti Western",
+          "normalized_label": "spaghetti western"
+        },
+        {
+          "label_id": "label_002712",
+          "raw_label": "Great Depression",
+          "normalized_label": "great depression"
+        },
+        {
+          "label_id": "label_002791",
+          "raw_label": "Beautiful Woman",
+          "normalized_label": "beautiful woman"
+        },
+        {
+          "label_id": "label_002795",
+          "raw_label": "CLASS DIFFERENCES",
+          "normalized_label": "class differences"
+        },
+        {
+          "label_id": "label_002842",
+          "raw_label": "Psychological Thriller",
+          "normalized_label": "psychological thriller"
+        },
+        {
+          "label_id": "label_002851",
+          "raw_label": "SUPERNATURAL ROMANCE",
+          "normalized_label": "supernatural romance"
+        },
+        {
+          "label_id": "label_002854",
+          "raw_label": "Twist Ending",
+          "normalized_label": "twist ending"
+        },
+        {
+          "label_id": "label_002873",
+          "raw_label": "Great Screenplays",
+          "normalized_label": "great screenplays"
+        },
+        {
+          "label_id": "label_002944",
+          "raw_label": "SPACE TRAVEL",
+          "normalized_label": "space travel"
+        },
+        {
+          "label_id": "label_002958",
+          "raw_label": "Black Comedy",
+          "normalized_label": "black comedy"
+        },
+        {
+          "label_id": "label_002978",
+          "raw_label": "Kung Fu",
+          "normalized_label": "kung fu"
+        },
+        {
+          "label_id": "label_002998",
+          "raw_label": "SIBLING RELATIONSHIPS",
+          "normalized_label": "sibling relationships"
+        },
+        {
+          "label_id": "label_003053",
+          "raw_label": "SUBURBAN DYSFUNCTION",
+          "normalized_label": "suburban dysfunction"
+        },
+        {
+          "label_id": "label_003084",
+          "raw_label": "Fight Choreography",
+          "normalized_label": "fight choreography"
+        },
+        {
+          "label_id": "label_003099",
+          "raw_label": "Mind Bending",
+          "normalized_label": "mind bending"
+        },
+        {
+          "label_id": "label_003174",
+          "raw_label": "Social Commentary",
+          "normalized_label": "social commentary"
+        },
+        {
+          "label_id": "label_003186",
+          "raw_label": "Cerebral Sci-Fi",
+          "normalized_label": "cerebral sci-fi"
+        },
+        {
+          "label_id": "label_003289",
+          "raw_label": "Political Thriller",
+          "normalized_label": "political thriller"
+        },
+        {
+          "label_id": "label_003300",
+          "raw_label": "The Chosen One",
+          "normalized_label": "the chosen one"
+        },
+        {
+          "label_id": "label_003380",
+          "raw_label": "Unexpected Ending",
+          "normalized_label": "unexpected ending"
+        },
+        {
+          "label_id": "label_003397",
+          "raw_label": "Creature Feature",
+          "normalized_label": "creature feature"
+        },
+        {
+          "label_id": "label_003443",
+          "raw_label": "WRITER'S LIFE",
+          "normalized_label": "writer's life"
+        },
+        {
+          "label_id": "label_003467",
+          "raw_label": "Great Soundtrack",
+          "normalized_label": "great soundtrack"
+        },
+        {
+          "label_id": "label_003468",
+          "raw_label": "Great Visuals",
+          "normalized_label": "great visuals"
+        },
+        {
+          "label_id": "label_003547",
+          "raw_label": "FATHERS AND SONS",
+          "normalized_label": "fathers and sons"
+        },
+        {
+          "label_id": "label_003586",
+          "raw_label": "United Nations",
+          "normalized_label": "united nations"
+        },
+        {
+          "label_id": "label_003613",
+          "raw_label": "Ensemble Cast",
+          "normalized_label": "ensemble cast"
+        },
+        {
+          "label_id": "label_003618",
+          "raw_label": "FIRST LOVE",
+          "normalized_label": "first love"
+        },
+        {
+          "label_id": "label_003623",
+          "raw_label": "HIGH SCHOOL LIFE",
+          "normalized_label": "high school life"
+        },
+        {
+          "label_id": "label_003694",
+          "raw_label": "Cult Classic",
+          "normalized_label": "cult classic"
+        },
+        {
+          "label_id": "label_003714",
+          "raw_label": "Human Computer Interaction",
+          "normalized_label": "human computer interaction"
+        },
+        {
+          "label_id": "label_003739",
+          "raw_label": "Reluctant Hero",
+          "normalized_label": "reluctant hero"
+        },
+        {
+          "label_id": "label_003750",
+          "raw_label": "Stock Market",
+          "normalized_label": "stock market"
+        },
+        {
+          "label_id": "label_003773",
+          "raw_label": "BOUNTY HUNTERS",
+          "normalized_label": "bounty hunters"
+        },
+        {
+          "label_id": "label_003831",
+          "raw_label": "Thumping Soundtrack",
+          "normalized_label": "thumping soundtrack"
+        },
+        {
+          "label_id": "label_003858",
+          "raw_label": "Dream Sequence",
+          "normalized_label": "dream sequence"
+        },
+        {
+          "label_id": "label_003877",
+          "raw_label": "Nick Nolte",
+          "normalized_label": "nick nolte"
+        },
+        {
+          "label_id": "label_003882",
+          "raw_label": "Sex Comedy",
+          "normalized_label": "sex comedy"
+        },
+        {
+          "label_id": "label_004037",
+          "raw_label": "Mental Institution",
+          "normalized_label": "mental institution"
+        },
+        {
+          "label_id": "label_004079",
+          "raw_label": "UNLIKELY FRIENDSHIPS",
+          "normalized_label": "unlikely friendships"
+        },
+        {
+          "label_id": "label_004152",
+          "raw_label": "Mental Illness",
+          "normalized_label": "mental illness"
+        },
+        {
+          "label_id": "label_004170",
+          "raw_label": "Sexual Humor",
+          "normalized_label": "sexual humor"
+        },
+        {
+          "label_id": "label_004179",
+          "raw_label": "TRAPPED OR CONFINED",
+          "normalized_label": "trapped or confined"
+        },
+        {
+          "label_id": "label_004224",
+          "raw_label": "Erotic Thriller",
+          "normalized_label": "erotic thriller"
+        },
+        {
+          "label_id": "label_004227",
+          "raw_label": "Father-Son Relationship",
+          "normalized_label": "father-son relationship"
+        },
+        {
+          "label_id": "label_004236",
+          "raw_label": "French New Wave",
+          "normalized_label": "french new wave"
+        },
+        {
+          "label_id": "label_004239",
+          "raw_label": "Girl Power",
+          "normalized_label": "girl power"
+        },
+        {
+          "label_id": "label_004281",
+          "raw_label": "Screwball Comedy",
+          "normalized_label": "screwball comedy"
+        },
+        {
+          "label_id": "label_004294",
+          "raw_label": "Truman Capote",
+          "normalized_label": "truman capote"
+        },
+        {
+          "label_id": "label_004363",
+          "raw_label": "Martial Arts",
+          "normalized_label": "martial arts"
+        },
+        {
+          "label_id": "label_004386",
+          "raw_label": "PSYCHIC ABILITIES",
+          "normalized_label": "psychic abilities"
+        },
+        {
+          "label_id": "label_004390",
+          "raw_label": "Romantic Comedy",
+          "normalized_label": "romantic comedy"
+        },
+        {
+          "label_id": "label_004474",
+          "raw_label": "Memorable Characters",
+          "normalized_label": "memorable characters"
+        },
+        {
+          "label_id": "label_004511",
+          "raw_label": "Space Opera",
+          "normalized_label": "space opera"
+        },
+        {
+          "label_id": "label_004589",
+          "raw_label": "LOVE TRIANGLES",
+          "normalized_label": "love triangles"
+        },
+        {
+          "label_id": "label_004668",
+          "raw_label": "Catchy Score",
+          "normalized_label": "catchy score"
+        },
+        {
+          "label_id": "label_004686",
+          "raw_label": "Easter Egg",
+          "normalized_label": "easter egg"
+        },
+        {
+          "label_id": "label_004701",
+          "raw_label": "Gulf War",
+          "normalized_label": "gulf war"
+        },
+        {
+          "label_id": "label_004704",
+          "raw_label": "HEROIC MISSION",
+          "normalized_label": "heroic mission"
+        },
+        {
+          "label_id": "label_004719",
+          "raw_label": "Mary Sue",
+          "normalized_label": "mary sue"
+        },
+        {
+          "label_id": "label_004795",
+          "raw_label": "BREAKUPS AND DIVORCES",
+          "normalized_label": "breakups and divorces"
+        },
+        {
+          "label_id": "label_004800",
+          "raw_label": "Character Development",
+          "normalized_label": "character development"
+        },
+        {
+          "label_id": "label_004811",
+          "raw_label": "Doris Day",
+          "normalized_label": "doris day"
+        },
+        {
+          "label_id": "label_004845",
+          "raw_label": "Laura Linney",
+          "normalized_label": "laura linney"
+        },
+        {
+          "label_id": "label_004944",
+          "raw_label": "DRUG ADDICTION",
+          "normalized_label": "drug addiction"
+        },
+        {
+          "label_id": "label_004955",
+          "raw_label": "EXTRAMARITAL AFFAIRS",
+          "normalized_label": "extramarital affairs"
+        },
+        {
+          "label_id": "label_004959",
+          "raw_label": "Female Lead",
+          "normalized_label": "female lead"
+        },
+        {
+          "label_id": "label_004977",
+          "raw_label": "Hammer Horror",
+          "normalized_label": "hammer horror"
+        },
+        {
+          "label_id": "label_005011",
+          "raw_label": "OBSESSIVE QUESTS",
+          "normalized_label": "obsessive quests"
+        },
+        {
+          "label_id": "label_005044",
+          "raw_label": "Strong Female Lead",
+          "normalized_label": "strong female lead"
+        },
+        {
+          "label_id": "label_005045",
+          "raw_label": "Stylized Action",
+          "normalized_label": "stylized action"
+        },
+        {
+          "label_id": "label_005111",
+          "raw_label": "ECCENTRIC FAMILIES",
+          "normalized_label": "eccentric families"
+        },
+        {
+          "label_id": "label_005163",
+          "raw_label": "NOTHING GOES RIGHT",
+          "normalized_label": "nothing goes right"
+        },
+        {
+          "label_id": "label_005193",
+          "raw_label": "Secret Agency",
+          "normalized_label": "secret agency"
+        },
+        {
+          "label_id": "label_005205",
+          "raw_label": "Teacher Student",
+          "normalized_label": "teacher student"
+        },
+        {
+          "label_id": "label_005217",
+          "raw_label": "UNREQUITED LOVE",
+          "normalized_label": "unrequited love"
+        },
+        {
+          "label_id": "label_005253",
+          "raw_label": "Comic Book",
+          "normalized_label": "comic book"
+        },
+        {
+          "label_id": "label_005265",
+          "raw_label": "DOCTORS AND PATIENTS",
+          "normalized_label": "doctors and patients"
+        },
+        {
+          "label_id": "label_005291",
+          "raw_label": "Holy Grail",
+          "normalized_label": "holy grail"
+        },
+        {
+          "label_id": "label_005317",
+          "raw_label": "New Year's Eve",
+          "normalized_label": "new year's eve"
+        },
+        {
+          "label_id": "label_005326",
+          "raw_label": "RAGS TO RICHES",
+          "normalized_label": "rags to riches"
+        },
+        {
+          "label_id": "label_005340",
+          "raw_label": "Serial Killer",
+          "normalized_label": "serial killer"
+        },
+        {
+          "label_id": "label_005368",
+          "raw_label": "WORK ETHICS",
+          "normalized_label": "work ethics"
+        },
+        {
+          "label_id": "label_005374",
+          "raw_label": "Art Direction",
+          "normalized_label": "art direction"
+        },
+        {
+          "label_id": "label_005398",
+          "raw_label": "Classical Studies",
+          "normalized_label": "classical studies"
+        },
+        {
+          "label_id": "label_005416",
+          "raw_label": "EXPERIMENTS GONE AWRY",
+          "normalized_label": "experiments gone awry"
+        },
+        {
+          "label_id": "label_005527",
+          "raw_label": "Young Adult",
+          "normalized_label": "young adult"
+        },
+        {
+          "label_id": "label_005570",
+          "raw_label": "Dead Nazis",
+          "normalized_label": "dead nazis"
+        },
+        {
+          "label_id": "label_005662",
+          "raw_label": "Plot Twist",
+          "normalized_label": "plot twist"
+        },
+        {
+          "label_id": "label_005679",
+          "raw_label": "Rock Opera",
+          "normalized_label": "rock opera"
+        },
+        {
+          "label_id": "label_005689",
+          "raw_label": "SEXUAL AWAKENING",
+          "normalized_label": "sexual awakening"
+        },
+        {
+          "label_id": "label_005760",
+          "raw_label": "Cameron Crowe",
+          "normalized_label": "cameron crowe"
+        },
+        {
+          "label_id": "label_005775",
+          "raw_label": "CONS AND SCAMS",
+          "normalized_label": "cons and scams"
+        },
+        {
+          "label_id": "label_005799",
+          "raw_label": "FEMMES FATALES",
+          "normalized_label": "femmes fatales"
+        },
+        {
+          "label_id": "label_005944",
+          "raw_label": "World Politics",
+          "normalized_label": "world politics"
+        },
+        {
+          "label_id": "label_006002",
+          "raw_label": "CRIME GONE AWRY",
+          "normalized_label": "crime gone awry"
+        },
+        {
+          "label_id": "label_006012",
+          "raw_label": "DRUG TRADE",
+          "normalized_label": "drug trade"
+        },
+        {
+          "label_id": "label_006015",
+          "raw_label": "Egyptian Mythology",
+          "normalized_label": "egyptian mythology"
+        },
+        {
+          "label_id": "label_006078",
+          "raw_label": "Man Versus Machine",
+          "normalized_label": "man versus machine"
+        },
+        {
+          "label_id": "label_006089",
+          "raw_label": "MISSING PERSONS",
+          "normalized_label": "missing persons"
+        },
+        {
+          "label_id": "label_006092",
+          "raw_label": "MOTHERS AND DAUGHTERS",
+          "normalized_label": "mothers and daughters"
+        },
+        {
+          "label_id": "label_006096",
+          "raw_label": "New French Extremism",
+          "normalized_label": "new french extremism"
+        },
+        {
+          "label_id": "label_006143",
+          "raw_label": "Script Recycle",
+          "normalized_label": "script recycle"
+        },
+        {
+          "label_id": "label_006234",
+          "raw_label": "Body Horror",
+          "normalized_label": "body horror"
+        },
+        {
+          "label_id": "label_006257",
+          "raw_label": "CULTURE CLASH",
+          "normalized_label": "culture clash"
+        },
+        {
+          "label_id": "label_006279",
+          "raw_label": "Fantasy World",
+          "normalized_label": "fantasy world"
+        },
+        {
+          "label_id": "label_006295",
+          "raw_label": "Great Acting",
+          "normalized_label": "great acting"
+        },
+        {
+          "label_id": "label_006396",
+          "raw_label": "RELIGIOUS ZEALOTRY",
+          "normalized_label": "religious zealotry"
+        },
+        {
+          "label_id": "label_006404",
+          "raw_label": "Sci-Fi Thriller",
+          "normalized_label": "sci-fi thriller"
+        },
+        {
+          "label_id": "label_006504",
+          "raw_label": "Central Intelligence Agency",
+          "normalized_label": "central intelligence agency"
+        },
+        {
+          "label_id": "label_006529",
+          "raw_label": "Deus Ex Machina Ending",
+          "normalized_label": "deus ex machina ending"
+        },
+        {
+          "label_id": "label_006580",
+          "raw_label": "Intelligent Sc-Fi",
+          "normalized_label": "intelligent sc-fi"
+        },
+        {
+          "label_id": "label_006594",
+          "raw_label": "Ku Klux Klan",
+          "normalized_label": "ku klux klan"
+        },
+        {
+          "label_id": "label_006659",
+          "raw_label": "ROBOTS AND ANDROIDS",
+          "normalized_label": "robots and androids"
+        },
+        {
+          "label_id": "label_006700",
+          "raw_label": "The Shoah",
+          "normalized_label": "the shoah"
+        },
+        {
+          "label_id": "label_006707",
+          "raw_label": "To Be Continued",
+          "normalized_label": "to be continued"
+        },
+        {
+          "label_id": "label_006771",
+          "raw_label": "Black Lead Character",
+          "normalized_label": "black lead character"
+        },
+        {
+          "label_id": "label_006782",
+          "raw_label": "Chick Flick",
+          "normalized_label": "chick flick"
+        },
+        {
+          "label_id": "label_006796",
+          "raw_label": "CRUMBLING MARRIAGES",
+          "normalized_label": "crumbling marriages"
+        },
+        {
+          "label_id": "label_006802",
+          "raw_label": "Darkly Funny",
+          "normalized_label": "darkly funny"
+        },
+        {
+          "label_id": "label_006838",
+          "raw_label": "FORBIDDEN LOVE",
+          "normalized_label": "forbidden love"
+        },
+        {
+          "label_id": "label_006855",
+          "raw_label": "Great Adaptations",
+          "normalized_label": "great adaptations"
+        },
+        {
+          "label_id": "label_006899",
+          "raw_label": "Korean War",
+          "normalized_label": "korean war"
+        },
+        {
+          "label_id": "label_006922",
+          "raw_label": "Meta Referential",
+          "normalized_label": "meta referential"
+        },
+        {
+          "label_id": "label_006924",
+          "raw_label": "Mind Games",
+          "normalized_label": "mind games"
+        },
+        {
+          "label_id": "label_007001",
+          "raw_label": "SMALL-TOWN LIFE",
+          "normalized_label": "small-town life"
+        },
+        {
+          "label_id": "label_007008",
+          "raw_label": "Space Station",
+          "normalized_label": "space station"
+        },
+        {
+          "label_id": "label_007057",
+          "raw_label": "AGE DISPARITY ROMANCE",
+          "normalized_label": "age disparity romance"
+        },
+        {
+          "label_id": "label_007086",
+          "raw_label": "Bad Science",
+          "normalized_label": "bad science"
+        },
+        {
+          "label_id": "label_007120",
+          "raw_label": "CIA Agent",
+          "normalized_label": "cia agent"
+        },
+        {
+          "label_id": "label_007133",
+          "raw_label": "Crappy Remake",
+          "normalized_label": "crappy remake"
+        },
+        {
+          "label_id": "label_007170",
+          "raw_label": "Experiment Gone Awry",
+          "normalized_label": "experiment gone awry"
+        },
+        {
+          "label_id": "label_007176",
+          "raw_label": "Fatih Akin",
+          "normalized_label": "fatih akin"
+        },
+        {
+          "label_id": "label_007193",
+          "raw_label": "FUTURE DYSTOPIAS",
+          "normalized_label": "future dystopias"
+        },
+        {
+          "label_id": "label_007194",
+          "raw_label": "Gay Cowboy",
+          "normalized_label": "gay cowboy"
+        },
+        {
+          "label_id": "label_007276",
+          "raw_label": "MENTAL ILLNESS",
+          "normalized_label": "mental illness"
+        },
+        {
+          "label_id": "label_007280",
+          "raw_label": "MIND GAMES",
+          "normalized_label": "mind games"
+        },
+        {
+          "label_id": "label_007321",
+          "raw_label": "Quite Romantic",
+          "normalized_label": "quite romantic"
+        },
+        {
+          "label_id": "label_007429",
+          "raw_label": "Ancient Greece",
+          "normalized_label": "ancient greece"
+        },
+        {
+          "label_id": "label_007443",
+          "raw_label": "Bad Acting",
+          "normalized_label": "bad acting"
+        },
+        {
+          "label_id": "label_007445",
+          "raw_label": "Bad Writing",
+          "normalized_label": "bad writing"
+        },
+        {
+          "label_id": "label_007507",
+          "raw_label": "DOWN ON THEIR LUCK",
+          "normalized_label": "down on their luck"
+        },
+        {
+          "label_id": "label_007526",
+          "raw_label": "Excellent Animation",
+          "normalized_label": "excellent animation"
+        },
+        {
+          "label_id": "label_007535",
+          "raw_label": "Found Footage",
+          "normalized_label": "found footage"
+        },
+        {
+          "label_id": "label_007543",
+          "raw_label": "Good Action",
+          "normalized_label": "good action"
+        },
+        {
+          "label_id": "label_007595",
+          "raw_label": "JOURNEY OF SELF-DISCOVERY",
+          "normalized_label": "journey of self-discovery"
+        },
+        {
+          "label_id": "label_007618",
+          "raw_label": "Male Full Frontal Nudity",
+          "normalized_label": "male full frontal nudity"
+        },
+        {
+          "label_id": "label_007640",
+          "raw_label": "MURDER INVESTIGATIONS",
+          "normalized_label": "murder investigations"
+        },
+        {
+          "label_id": "label_007647",
+          "raw_label": "New Hollywood",
+          "normalized_label": "new hollywood"
+        },
+        {
+          "label_id": "label_007680",
+          "raw_label": "Polish Film School",
+          "normalized_label": "polish film school"
+        },
+        {
+          "label_id": "label_007690",
+          "raw_label": "RACE AGAINST TIME",
+          "normalized_label": "race against time"
+        },
+        {
+          "label_id": "label_007772",
+          "raw_label": "Urban Decay",
+          "normalized_label": "urban decay"
+        },
+        {
+          "label_id": "label_007776",
+          "raw_label": "Vampire Human Love",
+          "normalized_label": "vampire human love"
+        },
+        {
+          "label_id": "label_007798",
+          "raw_label": "ACTOR'S LIFE",
+          "normalized_label": "actor's life"
+        },
+        {
+          "label_id": "label_007802",
+          "raw_label": "African American",
+          "normalized_label": "african american"
+        },
+        {
+          "label_id": "label_007804",
+          "raw_label": "Alan J. Pakula",
+          "normalized_label": "alan j. pakula"
+        },
+        {
+          "label_id": "label_007838",
+          "raw_label": "Bill Maher",
+          "normalized_label": "bill maher"
+        },
+        {
+          "label_id": "label_007856",
+          "raw_label": "Carpe Diem",
+          "normalized_label": "carpe diem"
+        },
+        {
+          "label_id": "label_007877",
+          "raw_label": "Convoluted Plot",
+          "normalized_label": "convoluted plot"
+        },
+        {
+          "label_id": "label_007891",
+          "raw_label": "Czechoslovak New Wave",
+          "normalized_label": "czechoslovak new wave"
+        },
+        {
+          "label_id": "label_007940",
+          "raw_label": "FISH OUT OF WATER",
+          "normalized_label": "fish out of water"
+        },
+        {
+          "label_id": "label_007959",
+          "raw_label": "Great Ending",
+          "normalized_label": "great ending"
+        },
+        {
+          "label_id": "label_007966",
+          "raw_label": "Hal Ashby",
+          "normalized_label": "hal ashby"
+        },
+        {
+          "label_id": "label_008067",
+          "raw_label": "Murder Mystery",
+          "normalized_label": "murder mystery"
+        },
+        {
+          "label_id": "label_008097",
+          "raw_label": "OUT FOR REVENGE",
+          "normalized_label": "out for revenge"
+        },
+        {
+          "label_id": "label_008107",
+          "raw_label": "Period Drama",
+          "normalized_label": "period drama"
+        },
+        {
+          "label_id": "label_008185",
+          "raw_label": "STAR-CROSSED LOVERS",
+          "normalized_label": "star-crossed lovers"
+        },
+        {
+          "label_id": "label_008194",
+          "raw_label": "Summer Camp",
+          "normalized_label": "summer camp"
+        },
+        {
+          "label_id": "label_008246",
+          "raw_label": "Zombie Movie",
+          "normalized_label": "zombie movie"
+        },
+        {
+          "label_id": "label_008267",
+          "raw_label": "American Revolution",
+          "normalized_label": "american revolution"
+        },
+        {
+          "label_id": "label_008390",
+          "raw_label": "END OF THE WORLD",
+          "normalized_label": "end of the world"
+        },
+        {
+          "label_id": "label_008408",
+          "raw_label": "FATHERS AND DAUGHTERS",
+          "normalized_label": "fathers and daughters"
+        },
+        {
+          "label_id": "label_008413",
+          "raw_label": "Femme Fatale",
+          "normalized_label": "femme fatale"
+        },
+        {
+          "label_id": "label_008415",
+          "raw_label": "Foster Home",
+          "normalized_label": "foster home"
+        },
+        {
+          "label_id": "label_008437",
+          "raw_label": "Graphic Violence",
+          "normalized_label": "graphic violence"
+        },
+        {
+          "label_id": "label_008439",
+          "raw_label": "Great Ensemble Cast",
+          "normalized_label": "great ensemble cast"
+        },
+        {
+          "label_id": "label_008546",
+          "raw_label": "MOTHERS AND SONS",
+          "normalized_label": "mothers and sons"
+        },
+        {
+          "label_id": "label_008574",
+          "raw_label": "OPPOSITES ATTRACT",
+          "normalized_label": "opposites attract"
+        },
+        {
+          "label_id": "label_008604",
+          "raw_label": "Predictable Twist",
+          "normalized_label": "predictable twist"
+        },
+        {
+          "label_id": "label_008661",
+          "raw_label": "SERIAL KILLERS",
+          "normalized_label": "serial killers"
+        },
+        {
+          "label_id": "label_008691",
+          "raw_label": "Stop Motion",
+          "normalized_label": "stop motion"
+        },
+        {
+          "label_id": "label_008711",
+          "raw_label": "Teresa Palmer",
+          "normalized_label": "teresa palmer"
+        },
+        {
+          "label_id": "label_008712",
+          "raw_label": "Thandie Newton",
+          "normalized_label": "thandie newton"
+        },
+        {
+          "label_id": "label_008740",
+          "raw_label": "UNLIKELY HEROES",
+          "normalized_label": "unlikely heroes"
+        },
+        {
+          "label_id": "label_008748",
+          "raw_label": "Virtual Reality",
+          "normalized_label": "virtual reality"
+        },
+        {
+          "label_id": "label_008759",
+          "raw_label": "Wistful Melancholia",
+          "normalized_label": "wistful melancholia"
+        },
+        {
+          "label_id": "label_008760",
+          "raw_label": "WOMEN DURING WARTIME",
+          "normalized_label": "women during wartime"
+        },
+        {
+          "label_id": "label_008788",
+          "raw_label": "Alternate Reality",
+          "normalized_label": "alternate reality"
+        },
+        {
+          "label_id": "label_008793",
+          "raw_label": "AMERICANS ABROAD",
+          "normalized_label": "americans abroad"
+        },
+        {
+          "label_id": "label_008813",
+          "raw_label": "ARRANGED MARRIAGES",
+          "normalized_label": "arranged marriages"
+        },
+        {
+          "label_id": "label_008954",
+          "raw_label": "FANTASY LIFE",
+          "normalized_label": "fantasy life"
+        },
+        {
+          "label_id": "label_008980",
+          "raw_label": "German Expressionism",
+          "normalized_label": "german expressionism"
+        },
+        {
+          "label_id": "label_008983",
+          "raw_label": "God Complex",
+          "normalized_label": "god complex"
+        },
+        {
+          "label_id": "label_009059",
+          "raw_label": "LIVING WITH DISABILITY",
+          "normalized_label": "living with disability"
+        },
+        {
+          "label_id": "label_009072",
+          "raw_label": "Marc Webb",
+          "normalized_label": "marc webb"
+        },
+        {
+          "label_id": "label_009074",
+          "raw_label": "Mark Waters",
+          "normalized_label": "mark waters"
+        },
+        {
+          "label_id": "label_009076",
+          "raw_label": "Mary Stuart Masterson",
+          "normalized_label": "mary stuart masterson"
+        },
+        {
+          "label_id": "label_009093",
+          "raw_label": "MISFITS AND OUTSIDERS",
+          "normalized_label": "misfits and outsiders"
+        },
+        {
+          "label_id": "label_009111",
+          "raw_label": "New French Extremity",
+          "normalized_label": "new french extremity"
+        },
+        {
+          "label_id": "label_009116",
+          "raw_label": "No Happy End",
+          "normalized_label": "no happy end"
+        },
+        {
+          "label_id": "label_009206",
+          "raw_label": "SELF-DESTRUCTIVE ROMANCE",
+          "normalized_label": "self-destructive romance"
+        },
+        {
+          "label_id": "label_009227",
+          "raw_label": "Single Mother",
+          "normalized_label": "single mother"
+        },
+        {
+          "label_id": "label_009230",
+          "raw_label": "Small Town",
+          "normalized_label": "small town"
+        },
+        {
+          "label_id": "label_009232",
+          "raw_label": "Social Drama",
+          "normalized_label": "social drama"
+        },
+        {
+          "label_id": "label_009271",
+          "raw_label": "Tom Selleck",
+          "normalized_label": "tom selleck"
+        },
+        {
+          "label_id": "label_009476",
+          "raw_label": "Dark Humor",
+          "normalized_label": "dark humor"
+        },
+        {
+          "label_id": "label_009529",
+          "raw_label": "FALTERING FRIENDSHIPS",
+          "normalized_label": "faltering friendships"
+        },
+        {
+          "label_id": "label_009540",
+          "raw_label": "Fighting Robots",
+          "normalized_label": "fighting robots"
+        },
+        {
+          "label_id": "label_009559",
+          "raw_label": "Gay Interest",
+          "normalized_label": "gay interest"
+        },
+        {
+          "label_id": "label_009681",
+          "raw_label": "Magical Realism",
+          "normalized_label": "magical realism"
+        },
+        {
+          "label_id": "label_009693",
+          "raw_label": "Melanie Griffith",
+          "normalized_label": "melanie griffith"
+        },
+        {
+          "label_id": "label_009694",
+          "raw_label": "MEMBERS OF THE PRESS",
+          "normalized_label": "members of the press"
+        },
+        {
+          "label_id": "label_009711",
+          "raw_label": "Murphy's Law",
+          "normalized_label": "murphy's law"
+        },
+        {
+          "label_id": "label_009713",
+          "raw_label": "MUSICIAN'S LIFE",
+          "normalized_label": "musician's life"
+        },
+        {
+          "label_id": "label_009715",
+          "raw_label": "Napoleanic War",
+          "normalized_label": "napoleanic war"
+        },
+        {
+          "label_id": "label_009810",
+          "raw_label": "Religious Themes",
+          "normalized_label": "religious themes"
+        },
+        {
+          "label_id": "label_009823",
+          "raw_label": "Roman Empire",
+          "normalized_label": "roman empire"
+        },
+        {
+          "label_id": "label_009877",
+          "raw_label": "Space Travel",
+          "normalized_label": "space travel"
+        },
+        {
+          "label_id": "label_009897",
+          "raw_label": "Supernatural Power",
+          "normalized_label": "supernatural power"
+        }
+      ],
+      "note": "This is a Stage-1 rule_category check, not proof that every row is an actual person; several semantic phrases were misclassified."
+    },
+    "kept_transaction_status": {
+      "exists": false,
+      "count": 0,
+      "records": []
+    },
+    "obvious_platform_or_media_labels": {
+      "exists": false,
+      "count": 0,
+      "records": []
+    },
+    "possible_movie_work_ip_or_character_labels": {
+      "exists": true,
+      "count": 39,
+      "records": [
+        {
+          "label_id": "label_000122",
+          "raw_label": "franchise",
+          "normalized_label": "franchise"
+        },
+        {
+          "label_id": "label_000838",
+          "raw_label": "character development",
+          "normalized_label": "character development"
+        },
+        {
+          "label_id": "label_000880",
+          "raw_label": "parallel universe",
+          "normalized_label": "parallel universe"
+        },
+        {
+          "label_id": "label_001442",
+          "raw_label": "alternate universe",
+          "normalized_label": "alternate universe"
+        },
+        {
+          "label_id": "label_001530",
+          "raw_label": "Gay Lead Character",
+          "normalized_label": "gay lead character"
+        },
+        {
+          "label_id": "label_001584",
+          "raw_label": "character study",
+          "normalized_label": "character study"
+        },
+        {
+          "label_id": "label_001643",
+          "raw_label": "strong female character",
+          "normalized_label": "strong female character"
+        },
+        {
+          "label_id": "label_001652",
+          "raw_label": "based on tv series",
+          "normalized_label": "based on tv series"
+        },
+        {
+          "label_id": "label_001677",
+          "raw_label": "character driven",
+          "normalized_label": "character driven"
+        },
+        {
+          "label_id": "label_001879",
+          "raw_label": "Gay Character",
+          "normalized_label": "gay character"
+        },
+        {
+          "label_id": "label_002491",
+          "raw_label": "series",
+          "normalized_label": "series"
+        },
+        {
+          "label_id": "label_002544",
+          "raw_label": "Character study",
+          "normalized_label": "character study"
+        },
+        {
+          "label_id": "label_002684",
+          "raw_label": "series of murders",
+          "normalized_label": "series of murders"
+        },
+        {
+          "label_id": "label_003056",
+          "raw_label": "adapted from:book series",
+          "normalized_label": "adapted from:book series"
+        },
+        {
+          "label_id": "label_004088",
+          "raw_label": "alien series",
+          "normalized_label": "alien series"
+        },
+        {
+          "label_id": "label_004160",
+          "raw_label": "Parallel universe",
+          "normalized_label": "parallel universe"
+        },
+        {
+          "label_id": "label_004354",
+          "raw_label": "LGBT character",
+          "normalized_label": "lgbt character"
+        },
+        {
+          "label_id": "label_004800",
+          "raw_label": "Character Development",
+          "normalized_label": "character development"
+        },
+        {
+          "label_id": "label_004902",
+          "raw_label": "stupid character choices",
+          "normalized_label": "stupid character choices"
+        },
+        {
+          "label_id": "label_005449",
+          "raw_label": "main character(s) of color",
+          "normalized_label": "main character(s) of color"
+        },
+        {
+          "label_id": "label_005698",
+          "raw_label": "superman",
+          "normalized_label": "superman"
+        },
+        {
+          "label_id": "label_005764",
+          "raw_label": "character depth",
+          "normalized_label": "character depth"
+        },
+        {
+          "label_id": "label_006115",
+          "raw_label": "poor character development",
+          "normalized_label": "poor character development"
+        },
+        {
+          "label_id": "label_006327",
+          "raw_label": "lack of character development",
+          "normalized_label": "lack of character development"
+        },
+        {
+          "label_id": "label_006386",
+          "raw_label": "radio series",
+          "normalized_label": "radio series"
+        },
+        {
+          "label_id": "label_006537",
+          "raw_label": "dwelling as character",
+          "normalized_label": "dwelling as character"
+        },
+        {
+          "label_id": "label_006747",
+          "raw_label": "ambiguous character alignments",
+          "normalized_label": "ambiguous character alignments"
+        },
+        {
+          "label_id": "label_006771",
+          "raw_label": "Black Lead Character",
+          "normalized_label": "black lead character"
+        },
+        {
+          "label_id": "label_006901",
+          "raw_label": "lack of character depth",
+          "normalized_label": "lack of character depth"
+        },
+        {
+          "label_id": "label_007116",
+          "raw_label": "Character evolution",
+          "normalized_label": "character evolution"
+        },
+        {
+          "label_id": "label_007238",
+          "raw_label": "james bond spoof",
+          "normalized_label": "james bond spoof"
+        },
+        {
+          "label_id": "label_007608",
+          "raw_label": "lesbian character",
+          "normalized_label": "lesbian character"
+        },
+        {
+          "label_id": "label_007770",
+          "raw_label": "universe",
+          "normalized_label": "universe"
+        },
+        {
+          "label_id": "label_008192",
+          "raw_label": "stupid main character",
+          "normalized_label": "stupid main character"
+        },
+        {
+          "label_id": "label_008554",
+          "raw_label": "mute character",
+          "normalized_label": "mute character"
+        },
+        {
+          "label_id": "label_008835",
+          "raw_label": "bast background universe",
+          "normalized_label": "bast background universe"
+        },
+        {
+          "label_id": "label_008885",
+          "raw_label": "character growth",
+          "normalized_label": "character growth"
+        },
+        {
+          "label_id": "label_009422",
+          "raw_label": "character motivation",
+          "normalized_label": "character motivation"
+        },
+        {
+          "label_id": "label_009703",
+          "raw_label": "mini series",
+          "normalized_label": "mini series"
+        }
+      ],
+      "note": "Heuristic keyword detection; manual review is required."
+    },
+    "schema_consistent_across_batches": false,
+    "schema_variants": [
+      {
+        "fields": [
+          "label_id",
+          "raw_label",
+          "normalized_label",
+          "frequency",
+          "rule_category",
+          "decision",
+          "category",
+          "confidence",
+          "reason"
+        ],
+        "batches": [
+          "batch_0001_refined.json",
+          "batch_0002_refined.json",
+          "batch_0003_refined.json",
+          "batch_0004_refined.json",
+          "batch_0005_refined.json",
+          "batch_0010_refined.json"
+        ]
+      },
+      {
+        "fields": [
+          "label_id",
+          "raw_label",
+          "normalized_label",
+          "frequency",
+          "rule_category",
+          "decision",
+          "reason"
+        ],
+        "batches": [
+          "batch_0006_refined.json",
+          "batch_0007_refined.json",
+          "batch_0008_refined.json",
+          "batch_0009_refined.json",
+          "batch_0011_refined.json",
+          "batch_0012_refined.json",
+          "batch_0013_refined.json",
+          "batch_0014_refined.json",
+          "batch_0015_refined.json",
+          "batch_0016_refined.json",
+          "batch_0017_refined.json",
+          "batch_0018_refined.json",
+          "batch_0019_refined.json",
+          "batch_0020_refined.json"
+        ]
+      }
+    ],
+    "batch_validation": [
+      {
+        "batch": "batch_0001_refined.json",
+        "record_count": 500,
+        "json_valid": true,
+        "label_ids_unique": true,
+        "decisions_valid": true,
+        "fields": [
+          "label_id",
+          "raw_label",
+          "normalized_label",
+          "frequency",
+          "rule_category",
+          "decision",
+          "category",
+          "confidence",
+          "reason"
+        ]
+      },
+      {
+        "batch": "batch_0002_refined.json",
+        "record_count": 500,
+        "json_valid": true,
+        "label_ids_unique": true,
+        "decisions_valid": true,
+        "fields": [
+          "label_id",
+          "raw_label",
+          "normalized_label",
+          "frequency",
+          "rule_category",
+          "decision",
+          "category",
+          "confidence",
+          "reason"
+        ]
+      },
+      {
+        "batch": "batch_0003_refined.json",
+        "record_count": 500,
+        "json_valid": true,
+        "label_ids_unique": true,
+        "decisions_valid": true,
+        "fields": [
+          "label_id",
+          "raw_label",
+          "normalized_label",
+          "frequency",
+          "rule_category",
+          "decision",
+          "category",
+          "confidence",
+          "reason"
+        ]
+      },
+      {
+        "batch": "batch_0004_refined.json",
+        "record_count": 500,
+        "json_valid": true,
+        "label_ids_unique": true,
+        "decisions_valid": true,
+        "fields": [
+          "label_id",
+          "raw_label",
+          "normalized_label",
+          "frequency",
+          "rule_category",
+          "decision",
+          "category",
+          "confidence",
+          "reason"
+        ]
+      },
+      {
+        "batch": "batch_0005_refined.json",
+        "record_count": 500,
+        "json_valid": true,
+        "label_ids_unique": true,
+        "decisions_valid": true,
+        "fields": [
+          "label_id",
+          "raw_label",
+          "normalized_label",
+          "frequency",
+          "rule_category",
+          "decision",
+          "category",
+          "confidence",
+          "reason"
+        ]
+      },
+      {
+        "batch": "batch_0006_refined.json",
+        "record_count": 500,
+        "json_valid": true,
+        "label_ids_unique": true,
+        "decisions_valid": true,
+        "fields": [
+          "label_id",
+          "raw_label",
+          "normalized_label",
+          "frequency",
+          "rule_category",
+          "decision",
+          "reason"
+        ]
+      },
+      {
+        "batch": "batch_0007_refined.json",
+        "record_count": 500,
+        "json_valid": true,
+        "label_ids_unique": true,
+        "decisions_valid": true,
+        "fields": [
+          "label_id",
+          "raw_label",
+          "normalized_label",
+          "frequency",
+          "rule_category",
+          "decision",
+          "reason"
+        ]
+      },
+      {
+        "batch": "batch_0008_refined.json",
+        "record_count": 500,
+        "json_valid": true,
+        "label_ids_unique": true,
+        "decisions_valid": true,
+        "fields": [
+          "label_id",
+          "raw_label",
+          "normalized_label",
+          "frequency",
+          "rule_category",
+          "decision",
+          "reason"
+        ]
+      },
+      {
+        "batch": "batch_0009_refined.json",
+        "record_count": 500,
+        "json_valid": true,
+        "label_ids_unique": true,
+        "decisions_valid": true,
+        "fields": [
+          "label_id",
+          "raw_label",
+          "normalized_label",
+          "frequency",
+          "rule_category",
+          "decision",
+          "reason"
+        ]
+      },
+      {
+        "batch": "batch_0010_refined.json",
+        "record_count": 500,
+        "json_valid": true,
+        "label_ids_unique": true,
+        "decisions_valid": true,
+        "fields": [
+          "label_id",
+          "raw_label",
+          "normalized_label",
+          "frequency",
+          "rule_category",
+          "decision",
+          "category",
+          "confidence",
+          "reason"
+        ]
+      },
+      {
+        "batch": "batch_0011_refined.json",
+        "record_count": 500,
+        "json_valid": true,
+        "label_ids_unique": true,
+        "decisions_valid": true,
+        "fields": [
+          "label_id",
+          "raw_label",
+          "normalized_label",
+          "frequency",
+          "rule_category",
+          "decision",
+          "reason"
+        ]
+      },
+      {
+        "batch": "batch_0012_refined.json",
+        "record_count": 500,
+        "json_valid": true,
+        "label_ids_unique": true,
+        "decisions_valid": true,
+        "fields": [
+          "label_id",
+          "raw_label",
+          "normalized_label",
+          "frequency",
+          "rule_category",
+          "decision",
+          "reason"
+        ]
+      },
+      {
+        "batch": "batch_0013_refined.json",
+        "record_count": 500,
+        "json_valid": true,
+        "label_ids_unique": true,
+        "decisions_valid": true,
+        "fields": [
+          "label_id",
+          "raw_label",
+          "normalized_label",
+          "frequency",
+          "rule_category",
+          "decision",
+          "reason"
+        ]
+      },
+      {
+        "batch": "batch_0014_refined.json",
+        "record_count": 500,
+        "json_valid": true,
+        "label_ids_unique": true,
+        "decisions_valid": true,
+        "fields": [
+          "label_id",
+          "raw_label",
+          "normalized_label",
+          "frequency",
+          "rule_category",
+          "decision",
+          "reason"
+        ]
+      },
+      {
+        "batch": "batch_0015_refined.json",
+        "record_count": 500,
+        "json_valid": true,
+        "label_ids_unique": true,
+        "decisions_valid": true,
+        "fields": [
+          "label_id",
+          "raw_label",
+          "normalized_label",
+          "frequency",
+          "rule_category",
+          "decision",
+          "reason"
+        ]
+      },
+      {
+        "batch": "batch_0016_refined.json",
+        "record_count": 500,
+        "json_valid": true,
+        "label_ids_unique": true,
+        "decisions_valid": true,
+        "fields": [
+          "label_id",
+          "raw_label",
+          "normalized_label",
+          "frequency",
+          "rule_category",
+          "decision",
+          "reason"
+        ]
+      },
+      {
+        "batch": "batch_0017_refined.json",
+        "record_count": 500,
+        "json_valid": true,
+        "label_ids_unique": true,
+        "decisions_valid": true,
+        "fields": [
+          "label_id",
+          "raw_label",
+          "normalized_label",
+          "frequency",
+          "rule_category",
+          "decision",
+          "reason"
+        ]
+      },
+      {
+        "batch": "batch_0018_refined.json",
+        "record_count": 500,
+        "json_valid": true,
+        "label_ids_unique": true,
+        "decisions_valid": true,
+        "fields": [
+          "label_id",
+          "raw_label",
+          "normalized_label",
+          "frequency",
+          "rule_category",
+          "decision",
+          "reason"
+        ]
+      },
+      {
+        "batch": "batch_0019_refined.json",
+        "record_count": 500,
+        "json_valid": true,
+        "label_ids_unique": true,
+        "decisions_valid": true,
+        "fields": [
+          "label_id",
+          "raw_label",
+          "normalized_label",
+          "frequency",
+          "rule_category",
+          "decision",
+          "reason"
+        ]
+      },
+      {
+        "batch": "batch_0020_refined.json",
+        "record_count": 500,
+        "json_valid": true,
+        "label_ids_unique": true,
+        "decisions_valid": true,
+        "fields": [
+          "label_id",
+          "raw_label",
+          "normalized_label",
+          "frequency",
+          "rule_category",
+          "decision",
+          "reason"
+        ]
+      }
+    ]
+  },
+  "cde_usability_estimate": {
+    "profile_population": 62423,
+    "profiles_with_any_raw_tag": 45251,
+    "estimated_label_pool_size": 6044,
+    "estimated_effective_profile_count": 40207,
+    "estimated_profile_label_pair_count": 741869,
+    "effective_profile_ratio": 0.644106,
+    "method": "Exact normalized-label matching between current keep labels and candidate_labels.raw_label for all MovieLens profiles."
+  },
+  "triplet_scale_prediction": {
+    "positive_pair_count": 741869,
+    "negative_labels_per_positive": 5,
+    "predicted_negative_pair_count": 3709345,
+    "predicted_triplet_count": 3709345
+  },
+  "final_recommendation": {
+    "ready_for_triplet": false,
+    "recommended_action": "refine",
+    "reason": "Complete batch coverage is available, but targeted review is recommended before triplet construction: 0 platform/media hits, 39 possible work/IP hits, 0 kept transaction-status labels, and schema_consistent=False. Kept person_name rows also require manual semantic review because the Stage-1 rule category contains known false positives."
+  }
+}

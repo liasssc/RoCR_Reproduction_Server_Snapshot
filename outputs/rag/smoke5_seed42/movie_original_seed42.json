@@ -1,0 +1,74 @@
+{
+  "mode": "original",
+  "seed": 42,
+  "device_noise_seed": 42,
+  "retrieval_query_format": "movie_description_only",
+  "profile_embedding_type": "noisy",
+  "test_inputs": "data/lamp2/user_based/test_inputs.json",
+  "test_outputs": "data/lamp2/user_based/test_outputs.json",
+  "checkpoint": null,
+  "metrics": {
+    "queries": 5,
+    "valid_predictions": 5,
+    "invalid_predictions": 0,
+    "accuracy": 0.2,
+    "macro_f1": 0.04444444444444444
+  },
+  "results": [
+    {
+      "query_id": "120",
+      "gold_label": "twist ending",
+      "retrieved_profile_id": "1203",
+      "retrieved_tag": "sci-fi",
+      "retrieved_description": "A mysterious story of two magicians whose intense rivalry leads them on a life-long battle for supremacy -- full of obsession, deceit and jealousy with dangerous and deadly consequences.",
+      "raw_output": "sci-fi\n\nThis movie is a science fiction film about two magicians whose intense",
+      "prediction": "sci-fi",
+      "valid_prediction": true,
+      "correct": false
+    },
+    {
+      "query_id": "121",
+      "gold_label": "twist ending",
+      "retrieved_profile_id": "1214",
+      "retrieved_tag": "twist ending",
+      "retrieved_description": "Jack Harper is one of the last few drone repairmen stationed on Earth. Part of a massive operation to extract vital resources after decades of war with a terrifying threat known as the Scavs, Jack’s mission is nearly complete. His existence is brought crashing down when he rescues a beautiful  stranger from a downed spacecraft. Her arrival triggers a chain of events that  forces him to question everything he knows and puts the fate of humanity in his hands.",
+      "raw_output": "Twist ending\n\nThe movie is about a mysterious story of two magicians whose intense rivalry",
+      "prediction": "twist ending",
+      "valid_prediction": true,
+      "correct": true
+    },
+    {
+      "query_id": "122",
+      "gold_label": "romance",
+      "retrieved_profile_id": "1226",
+      "retrieved_tag": "comedy",
+      "retrieved_description": "On the first day at his new school, Cameron instantly falls for Bianca, the gorgeous girl of his dreams. The only problem is that Bianca is forbidden to date until her ill-tempered, completely un-dateable older sister Kat goes out, too. In an attempt to solve his problem, Cameron singles out the only guy who could possibly be a match for Kat: a mysterious bad boy with a nasty reputation of his own.",
+      "raw_output": "Comedy\n\nThe movie is about a boy who falls in love with a girl who",
+      "prediction": "comedy",
+      "valid_prediction": true,
+      "correct": false
+    },
+    {
+      "query_id": "123",
+      "gold_label": "action",
+      "retrieved_profile_id": "1236",
+      "retrieved_tag": "comedy",
+      "retrieved_description": "On the first day at his new school, Cameron instantly falls for Bianca, the gorgeous girl of his dreams. The only problem is that Bianca is forbidden to date until her ill-tempered, completely un-dateable older sister Kat goes out, too. In an attempt to solve his problem, Cameron singles out the only guy who could possibly be a match for Kat: a mysterious bad boy with a nasty reputation of his own.",
+      "raw_output": "Comedy\n\nThis movie is a comedy because it focuses on the humorous relationship between Cameron",
+      "prediction": "comedy",
+      "valid_prediction": true,
+      "correct": false
+    },
+    {
+      "query_id": "124",
+      "gold_label": "comedy",
+      "retrieved_profile_id": "1246",
+      "retrieved_tag": "comedy",
+      "retrieved_description": "On the first day at his new school, Cameron instantly falls for Bianca, the gorgeous girl of his dreams. The only problem is that Bianca is forbidden to date until her ill-tempered, completely un-dateable older sister Kat goes out, too. In an attempt to solve his problem, Cameron singles out the only guy who could possibly be a match for Kat: a mysterious bad boy with a nasty reputation of his own.",
+      "raw_output": "The tag is \"true story\".\n\nThe movie is a true story about Frank",
+      "prediction": "true story",
+      "valid_prediction": true,
+      "correct": false
+    }
+  ]
+}

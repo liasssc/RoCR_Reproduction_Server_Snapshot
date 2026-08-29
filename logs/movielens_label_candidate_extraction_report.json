@@ -1,0 +1,19 @@
+{
+  "input_file": "data/profile/profile_all.json",
+  "output_file": "data/labels/movielens_label_candidates.json",
+  "movielens_profile_count": 62423,
+  "profiles_with_tags": 45251,
+  "profiles_without_tags": 17172,
+  "raw_tag_count": 1093360,
+  "unique_tag_count": 73051,
+  "empty_tag_count": 9,
+  "json_valid": true,
+  "profile_all_sha256_before": "275022dabfd2ebc08052746773df523e1cb3df21d6a9f5271f165fc17b819d47",
+  "profile_all_sha256_after": "275022dabfd2ebc08052746773df523e1cb3df21d6a9f5271f165fc17b819d47",
+  "profile_all_hash_unchanged": true,
+  "label_source_path": "metadata.raw_tags",
+  "label_classification_performed": false,
+  "label_cleaning_performed": false,
+  "positive_negative_generated": false,
+  "triplet_generated": false
+}

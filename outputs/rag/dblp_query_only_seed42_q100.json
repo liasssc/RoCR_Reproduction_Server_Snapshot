@@ -1,0 +1,815 @@
+{
+  "mode": "query_only",
+  "seed": 42,
+  "queries": 100,
+  "test_path": "/home/lnx/RoCR_Reproduction_train/data/profile_candidate/dblp_cdi_abstract_only_test_eval_unique.json",
+  "llm_path": "/home/lnx/RoCR_Reproduction_train/models/gemma-2b-it",
+  "batch_size": 5,
+  "max_new_tokens": 32,
+  "do_sample": false,
+  "retrieval_enabled": false,
+  "rouge1_fmeasure": 0.42532865946979315,
+  "rougeL_fmeasure": 0.35732562843375265,
+  "results": [
+    {
+      "query_id": "0",
+      "gold_title": "Language Modelling as a Multi-Task Problem",
+      "prediction": "Sure, here is the predicted title:\n\n**Language Modelling as a Multi-Task Problem**",
+      "raw_output": "Sure, here is the predicted title:\n\n**Language Modelling as a Multi-Task Problem**",
+      "rouge1_fmeasure": 0.7000000000000001,
+      "rougeL_fmeasure": 0.7000000000000001
+    },
+    {
+      "query_id": "1",
+      "gold_title": "A Non-blocking Self-Organizing Linked List Algorithm",
+      "prediction": "Sure, the predicted title is:\n\n**First Non-Blocking Self-Organizing Linked List Algorithm with Linearizable Search, Insertion, and Removal Operations**",
+      "raw_output": "Sure, the predicted title is:\n\n**First Non-Blocking Self-Organizing Linked List Algorithm with Linearizable Search, Insertion, and Removal Operations**",
+      "rouge1_fmeasure": 0.4999999999999999,
+      "rougeL_fmeasure": 0.4999999999999999
+    },
+    {
+      "query_id": "2",
+      "gold_title": "A Graphical Model-Level Debugger For Heterogenous Reconfigurable Architectures",
+      "prediction": "Predicting the title from the abstract is not possible, as the title is not explicitly mentioned in the abstract.",
+      "raw_output": "Predicting the title from the abstract is not possible, as the title is not explicitly mentioned in the abstract.",
+      "rouge1_fmeasure": 0.0,
+      "rougeL_fmeasure": 0.0
+    },
+    {
+      "query_id": "3",
+      "gold_title": "Autonomous component carrier selection: interference management in local area environments for LTE-advanced",
+      "prediction": "Autonomous Component Carrier Selection for Interference Management in LTE-Advanced",
+      "raw_output": "Autonomous Component Carrier Selection for Interference Management in LTE-Advanced",
+      "rouge1_fmeasure": 0.8695652173913044,
+      "rougeL_fmeasure": 0.7826086956521738
+    },
+    {
+      "query_id": "4",
+      "gold_title": "A two-level method of production planning and scheduling for bi-objective reentrant hybrid flow shops.",
+      "prediction": "**Multi-Objective Production Planning and Scheduling of Reentrant Hybrid Flow Shops**",
+      "raw_output": "**Multi-Objective Production Planning and Scheduling of Reentrant Hybrid Flow Shops**",
+      "rouge1_fmeasure": 0.7407407407407406,
+      "rougeL_fmeasure": 0.5925925925925926
+    },
+    {
+      "query_id": "5",
+      "gold_title": "The problem of consistency in the design of Fitts' law experiments: consider either target distance and width or movement form and scale",
+      "prediction": "Sure, here is the predicted title:\n\n**The equivocalness of the Fitts' law expression and its impact on experimental design**",
+      "raw_output": "Sure, here is the predicted title:\n\n**The equivocalness of the Fitts' law expression and its impact on experimental design**",
+      "rouge1_fmeasure": 0.3414634146341463,
+      "rougeL_fmeasure": 0.2926829268292683
+    },
+    {
+      "query_id": "6",
+      "gold_title": "Optimization of Authorised/Licensed Shared Access resources",
+      "prediction": "ASA/LSA: Optimizing Spectrum Sharing for LTE Networks",
+      "raw_output": "ASA/LSA: Optimizing Spectrum Sharing for LTE Networks",
+      "rouge1_fmeasure": 0.26666666666666666,
+      "rougeL_fmeasure": 0.26666666666666666
+    },
+    {
+      "query_id": "7",
+      "gold_title": "An Evaluation System for End-User Computing Capability in a Computing Business Environment",
+      "prediction": "Evaluating End-User Computing Capability",
+      "raw_output": "Evaluating End-User Computing Capability",
+      "rouge1_fmeasure": 0.5555555555555556,
+      "rougeL_fmeasure": 0.5555555555555556
+    },
+    {
+      "query_id": "8",
+      "gold_title": "Power Management Support to Optimal Duty-Cycling in Stateful Multitasking WSN",
+      "prediction": "Sure, the predicted title is:\n\n**Power Management Infrastructure for Heterogeneous Concurrent Applications in WSN**",
+      "raw_output": "Sure, the predicted title is:\n\n**Power Management Infrastructure for Heterogeneous Concurrent Applications in WSN**",
+      "rouge1_fmeasure": 0.32,
+      "rougeL_fmeasure": 0.32
+    },
+    {
+      "query_id": "9",
+      "gold_title": "Fast Scalable Coding Based On A 3d Low Bit Rate Fractal Video Encoder",
+      "prediction": "Video Encoding with Fine Rate Control Using Fractal Compression and Rate Distortion Heuristic",
+      "raw_output": "Video Encoding with Fine Rate Control Using Fractal Compression and Rate Distortion Heuristic",
+      "rouge1_fmeasure": 0.3076923076923077,
+      "rougeL_fmeasure": 0.15384615384615385
+    },
+    {
+      "query_id": "10",
+      "gold_title": "QoS-aware service composition using blockchain-based smart contracts.",
+      "prediction": "Sure, the predicted title is \"Composition of Services through Smart Contract Algorithms\".",
+      "raw_output": "Sure, the predicted title is \"Composition of Services through Smart Contract Algorithms\".",
+      "rouge1_fmeasure": 0.380952380952381,
+      "rougeL_fmeasure": 0.28571428571428575
+    },
+    {
+      "query_id": "11",
+      "gold_title": "Semisupervised Classification Based Clustering Approach in WSN for Forest Fire Detection",
+      "prediction": "Forest Fire Detection and Monitoring Using Wireless Sensor Network",
+      "raw_output": "Forest Fire Detection and Monitoring Using Wireless Sensor Network",
+      "rouge1_fmeasure": 0.3,
+      "rougeL_fmeasure": 0.3
+    },
+    {
+      "query_id": "12",
+      "gold_title": "On the behaviour of under-tuned super-twisting sliding mode control loops",
+      "prediction": "Super-twisting Sliding-Mode Control Loops with Regularization and Averaging Theory",
+      "raw_output": "Super-twisting Sliding-Mode Control Loops with Regularization and Averaging Theory",
+      "rouge1_fmeasure": 0.5217391304347826,
+      "rougeL_fmeasure": 0.5217391304347826
+    },
+    {
+      "query_id": "13",
+      "gold_title": "Simple forest canopy thermal-exitance model",
+      "prediction": "Predicting the title from the abstract is not possible without further context or clues.",
+      "raw_output": "Predicting the title from the abstract is not possible without further context or clues.",
+      "rouge1_fmeasure": 0.0,
+      "rougeL_fmeasure": 0.0
+    },
+    {
+      "query_id": "14",
+      "gold_title": "Knowledge-Based Cost Modelling Of Composite Wing Structures",
+      "prediction": "Knowledge-Based Cost Modelling for Composite Part Concept Evaluation",
+      "raw_output": "Knowledge-Based Cost Modelling for Composite Part Concept Evaluation",
+      "rouge1_fmeasure": 0.5882352941176471,
+      "rougeL_fmeasure": 0.5882352941176471
+    },
+    {
+      "query_id": "15",
+      "gold_title": "Simple power analysis attacks using chosen message against ECC hardware implementations",
+      "prediction": "Novel Chosen-Message Side-Channel Analysis Attacks for Public-Key Cryptosystems Based on Scalar Multiplications",
+      "raw_output": "Novel Chosen-Message Side-Channel Analysis Attacks for Public-Key Cryptosystems Based on Scalar Multiplications",
+      "rouge1_fmeasure": 0.30769230769230765,
+      "rougeL_fmeasure": 0.15384615384615383
+    },
+    {
+      "query_id": "16",
+      "gold_title": "Efficient methods to convert LiDAR-derived ellipsoid heights to orthometric heights.",
+      "prediction": "Sure, the predicted title is:\n\n**Minimization of point-to-point computations for orthometric height determination from LiDAR data**",
+      "raw_output": "Sure, the predicted title is:\n\n**Minimization of point-to-point computations for orthometric height determination from LiDAR data**",
+      "rouge1_fmeasure": 0.27586206896551724,
+      "rougeL_fmeasure": 0.20689655172413793
+    },
+    {
+      "query_id": "17",
+      "gold_title": "Cuffless Blood Pressure Estimation Algorithms for Continuous Health-Care Monitoring.",
+      "prediction": "Continuous and cuffless estimation of systolic blood pressure using pulse arrival time",
+      "raw_output": "Continuous and cuffless estimation of systolic blood pressure using pulse arrival time",
+      "rouge1_fmeasure": 0.45454545454545453,
+      "rougeL_fmeasure": 0.2727272727272727
+    },
+    {
+      "query_id": "18",
+      "gold_title": "The Virtual Shared Memory Performance of a Parallel Graph Reducer",
+      "prediction": "The predicted title is \"Improving Memory Management and Communication in a Parallel Graph Reducer\".",
+      "raw_output": "The predicted title is \"Improving Memory Management and Communication in a Parallel Graph Reducer\".",
+      "rouge1_fmeasure": 0.5,
+      "rougeL_fmeasure": 0.5
+    },
+    {
+      "query_id": "19",
+      "gold_title": "Dynamic Resource Assignment for Heterogeneous Services in 5G Downlink Under Imperfect CSI",
+      "prediction": "Radio Access Network Resource Slicing Problem in 5G",
+      "raw_output": "Radio Access Network Resource Slicing Problem in 5G",
+      "rouge1_fmeasure": 0.3,
+      "rougeL_fmeasure": 0.3
+    },
+    {
+      "query_id": "20",
+      "gold_title": "Evaluating Cellular Automata Models by Evolutionary Multiobjective Calibration",
+      "prediction": "Multi-objective calibration of Cellular Automata using temporal data",
+      "raw_output": "Multi-objective calibration of Cellular Automata using temporal data",
+      "rouge1_fmeasure": 0.35294117647058826,
+      "rougeL_fmeasure": 0.23529411764705882
+    },
+    {
+      "query_id": "21",
+      "gold_title": "Does nationality affect eWOM? Factors affecting customer satisfaction and eWOM in Indonesian Online Clothing Brands",
+      "prediction": "Factors Affecting Customer Satisfaction and Electronic Word-of-Mouth in Online Shopping",
+      "raw_output": "Factors Affecting Customer Satisfaction and Electronic Word-of-Mouth in Online Shopping",
+      "rouge1_fmeasure": 0.5185185185185186,
+      "rougeL_fmeasure": 0.5185185185185186
+    },
+    {
+      "query_id": "22",
+      "gold_title": "Measuring the performance of laser spot clicking techniques",
+      "prediction": "Sure, the predicted title is:\n\n**Performance Comparison of Laser Spot Clicking Techniques**",
+      "raw_output": "Sure, the predicted title is:\n\n**Performance Comparison of Laser Spot Clicking Techniques**",
+      "rouge1_fmeasure": 0.7000000000000001,
+      "rougeL_fmeasure": 0.7000000000000001
+    },
+    {
+      "query_id": "23",
+      "gold_title": "An Approximation Algorithm for the Minimum Weight Vertex-Connectivity Problem in Complete Graphs with Sharpened Triangle Inequality",
+      "prediction": "Beta-Sharpened Triangle Inequality Minimum Weight Spanning Subgraph",
+      "raw_output": "Beta-Sharpened Triangle Inequality Minimum Weight Spanning Subgraph",
+      "rouge1_fmeasure": 0.4,
+      "rougeL_fmeasure": 0.24
+    },
+    {
+      "query_id": "24",
+      "gold_title": "Priming Neural Machine Translation.",
+      "prediction": "Sure, here is the predicted title:\n\nMimicking Priming in Neural Machine Translation",
+      "raw_output": "Sure, here is the predicted title:\n\nMimicking Priming in Neural Machine Translation",
+      "rouge1_fmeasure": 0.5,
+      "rougeL_fmeasure": 0.5
+    },
+    {
+      "query_id": "25",
+      "gold_title": "Outsourced XML Database: Query Assurance Optimization",
+      "prediction": "Query Assurance in XML Database Outsourcing Using Temporary Time Stamps and Hash Granularity",
+      "raw_output": "Query Assurance in XML Database Outsourcing Using Temporary Time Stamps and Hash Granularity",
+      "rouge1_fmeasure": 0.5263157894736842,
+      "rougeL_fmeasure": 0.21052631578947367
+    },
+    {
+      "query_id": "26",
+      "gold_title": "Channel estimation for OFDM systems in Power Line Communication",
+      "prediction": "Adaptive Maximum A-Posteriori Based Channel Estimation for Orthogonal Frequency Division Multiplexing Systems",
+      "raw_output": "Adaptive Maximum A-Posteriori Based Channel Estimation for Orthogonal Frequency Division Multiplexing Systems",
+      "rouge1_fmeasure": 0.3636363636363637,
+      "rougeL_fmeasure": 0.3636363636363637
+    },
+    {
+      "query_id": "27",
+      "gold_title": "Trimmomatic: a flexible trimmer for Illumina sequence data.",
+      "prediction": "Trimmomatic: A Flexible and Efficient Preprocessing Tool for Next-Generation Sequencing Data",
+      "raw_output": "Trimmomatic: A Flexible and Efficient Preprocessing Tool for Next-Generation Sequencing Data",
+      "rouge1_fmeasure": 0.6,
+      "rougeL_fmeasure": 0.6
+    },
+    {
+      "query_id": "28",
+      "gold_title": "Mobile crowdsourcing - activation of smartphones users to elicit specialized knowledge through worker profile match",
+      "prediction": "Bundled Crowdsourcing Mechanism for Mobile Devices",
+      "raw_output": "Bundled Crowdsourcing Mechanism for Mobile Devices",
+      "rouge1_fmeasure": 0.2,
+      "rougeL_fmeasure": 0.1
+    },
+    {
+      "query_id": "29",
+      "gold_title": "An Immune-based Algorithm for Topology Optimization",
+      "prediction": "Artificial Immune Systems for Topology Optimization",
+      "raw_output": "Artificial Immune Systems for Topology Optimization",
+      "rouge1_fmeasure": 0.6153846153846153,
+      "rougeL_fmeasure": 0.6153846153846153
+    },
+    {
+      "query_id": "30",
+      "gold_title": "An unequal error protection method for progressively compressed 3-D meshes.",
+      "prediction": "Packet-loss resilient 3-D graphics trans-mission system",
+      "raw_output": "Packet-loss resilient 3-D graphics trans-mission system",
+      "rouge1_fmeasure": 0.19999999999999998,
+      "rougeL_fmeasure": 0.19999999999999998
+    },
+    {
+      "query_id": "31",
+      "gold_title": "Properties of Sparse Distributed Representations and their Application to Hierarchical Temporal Memory.",
+      "prediction": "Sparse Distributed Representations in Hierarchical Temporal Memory Systems",
+      "raw_output": "Sparse Distributed Representations in Hierarchical Temporal Memory Systems",
+      "rouge1_fmeasure": 0.6,
+      "rougeL_fmeasure": 0.6
+    },
+    {
+      "query_id": "32",
+      "gold_title": "Finding Leafless Elementary Trapping Sets And Elementary Absorbing Sets Of Ldpc Codes Is Hard",
+      "prediction": "Finding the minimum size of a leafless elementary trapping set",
+      "raw_output": "Finding the minimum size of a leafless elementary trapping set",
+      "rouge1_fmeasure": 0.5,
+      "rougeL_fmeasure": 0.41666666666666663
+    },
+    {
+      "query_id": "33",
+      "gold_title": "A Serial Unequal Error Protection Codes System Using Mmse-Fde For Fading Channels",
+      "prediction": "Sure, the predicted title is \"A Novel UEP Scheme Using MMSE-FDE for Fast and Selective Fading\".",
+      "raw_output": "Sure, the predicted title is \"A Novel UEP Scheme Using MMSE-FDE for Fast and Selective Fading\".",
+      "rouge1_fmeasure": 0.4000000000000001,
+      "rougeL_fmeasure": 0.4000000000000001
+    },
+    {
+      "query_id": "34",
+      "gold_title": "Biocompatible Nanolayered Polymerization Of Mems Devices",
+      "prediction": "Sure, the predicted title is:\n\n**Characterization of polymeric and biocompatible nanolayers deposited on solid-state substrates**",
+      "raw_output": "Sure, the predicted title is:\n\n**Characterization of polymeric and biocompatible nanolayers deposited on solid-state substrates**",
+      "rouge1_fmeasure": 0.36363636363636365,
+      "rougeL_fmeasure": 0.18181818181818182
+    },
+    {
+      "query_id": "35",
+      "gold_title": "Towards Automated Regression Analysis And Management Throughout Software Life-Cycle.",
+      "prediction": "Application Baselining: A Framework for Early Detection and Containment of Software Regression",
+      "raw_output": "Application Baselining: A Framework for Early Detection and Containment of Software Regression",
+      "rouge1_fmeasure": 0.2727272727272727,
+      "rougeL_fmeasure": 0.1818181818181818
+    },
+    {
+      "query_id": "36",
+      "gold_title": "The stability of gradient-like methods",
+      "prediction": "Sure, the predicted title is:\n\n**Total Exponential Stability of Gradient-Like Methods for Nonlinear System of Equations**",
+      "raw_output": "Sure, the predicted title is:\n\n**Total Exponential Stability of Gradient-Like Methods for Nonlinear System of Equations**",
+      "rouge1_fmeasure": 0.5217391304347826,
+      "rougeL_fmeasure": 0.5217391304347826
+    },
+    {
+      "query_id": "37",
+      "gold_title": "Iris recognition with match-on-card",
+      "prediction": "Sure, the predicted title is \"A Biometric Smart Card with Iris Coding for On-Card Matching\".",
+      "raw_output": "Sure, the predicted title is \"A Biometric Smart Card with Iris Coding for On-Card Matching\".",
+      "rouge1_fmeasure": 0.45454545454545453,
+      "rougeL_fmeasure": 0.2727272727272727
+    },
+    {
+      "query_id": "38",
+      "gold_title": "Adaptation of front end parameters in a speech recognizer",
+      "prediction": "Sure, here is the predicted title:\n\nOptimal Feature Extraction by Adapting Module Parameters",
+      "raw_output": "Sure, here is the predicted title:\n\nOptimal Feature Extraction by Adapting Module Parameters",
+      "rouge1_fmeasure": 0.18181818181818185,
+      "rougeL_fmeasure": 0.18181818181818185
+    },
+    {
+      "query_id": "39",
+      "gold_title": "Adapting CRISP-DM Process for Social Network Analytics: Application to Healthcare",
+      "prediction": "CRISP$eSNeP: A Methodology for Analyzing Electronic Social Network Platforms",
+      "raw_output": "CRISP$eSNeP: A Methodology for Analyzing Electronic Social Network Platforms",
+      "rouge1_fmeasure": 0.380952380952381,
+      "rougeL_fmeasure": 0.380952380952381
+    },
+    {
+      "query_id": "40",
+      "gold_title": "Maxmin overlay multicast: rate allocation and tree construction",
+      "prediction": "Optimal Rate Allocation in Overlay Multicast Tree",
+      "raw_output": "Optimal Rate Allocation in Overlay Multicast Tree",
+      "rouge1_fmeasure": 0.6666666666666666,
+      "rougeL_fmeasure": 0.39999999999999997
+    },
+    {
+      "query_id": "41",
+      "gold_title": "A Dynamic Forwarding Point (DFP) Control Scheme for Fast Handoff",
+      "prediction": "Dynamic Forwarding Point Control Scheme for Fast Handoff in Mobile Networks",
+      "raw_output": "Dynamic Forwarding Point Control Scheme for Fast Handoff in Mobile Networks",
+      "rouge1_fmeasure": 0.761904761904762,
+      "rougeL_fmeasure": 0.761904761904762
+    },
+    {
+      "query_id": "42",
+      "gold_title": "Accounting for non-stationarity in epidemiology by embedding time-varying parameters in stochastic models.",
+      "prediction": "Predicting the title from the abstract is not possible, as the title is not explicitly mentioned in the abstract.",
+      "raw_output": "Predicting the title from the abstract is not possible, as the title is not explicitly mentioned in the abstract.",
+      "rouge1_fmeasure": 0.06060606060606061,
+      "rougeL_fmeasure": 0.06060606060606061
+    },
+    {
+      "query_id": "43",
+      "gold_title": "Ramsey Numbers of Interval 2-chromatic Ordered Graphs",
+      "prediction": "Sure, here is the predicted title:\n\n**Lower bounds for the t-color Ramsey number of ordered graphs**",
+      "raw_output": "Sure, here is the predicted title:\n\n**Lower bounds for the t-color Ramsey number of ordered graphs**",
+      "rouge1_fmeasure": 0.4,
+      "rougeL_fmeasure": 0.4
+    },
+    {
+      "query_id": "44",
+      "gold_title": "A high-Q resonant pressure microsensor with through-glass electrical interconnections based on wafer-level MEMS vacuum packaging.",
+      "prediction": "High-Q Resonant Pressure Microsensor with Through-Glass Electrical Interconnections Based on Wafer-Level MEMS Vacuum Packaging",
+      "raw_output": "High-Q Resonant Pressure Microsensor with Through-Glass Electrical Interconnections Based on Wafer-Level MEMS Vacuum Packaging",
+      "rouge1_fmeasure": 0.9714285714285714,
+      "rougeL_fmeasure": 0.9714285714285714
+    },
+    {
+      "query_id": "45",
+      "gold_title": "An approach for extractive text summarization using fuzzy evolutionary and clustering algorithms",
+      "prediction": "Automatic Text Summarization Using a Two-Stage Hybrid Model",
+      "raw_output": "Automatic Text Summarization Using a Two-Stage Hybrid Model",
+      "rouge1_fmeasure": 0.28571428571428575,
+      "rougeL_fmeasure": 0.28571428571428575
+    },
+    {
+      "query_id": "46",
+      "gold_title": "Force-directed scheduling for dynamic power optimization",
+      "prediction": "Sure, here is the predicted title:\n\n**Latency-Constrained Scheduling Algorithm for Dynamic Power Usage of Forces**",
+      "raw_output": "Sure, here is the predicted title:\n\n**Latency-Constrained Scheduling Algorithm for Dynamic Power Usage of Forces**",
+      "rouge1_fmeasure": 0.43478260869565216,
+      "rougeL_fmeasure": 0.34782608695652173
+    },
+    {
+      "query_id": "47",
+      "gold_title": "A Feasible Method for Realizing Leakage of DHCP Transactions under the Implementation of DHCP Snooping: To what extent can DHCP snooping protect clients from the cyberattack based on DHCP spoofing",
+      "prediction": "DHCP Spoofing from Outside",
+      "raw_output": "DHCP Spoofing from Outside",
+      "rouge1_fmeasure": 0.17647058823529416,
+      "rougeL_fmeasure": 0.11764705882352941
+    },
+    {
+      "query_id": "48",
+      "gold_title": "Improved integral attacks on reduced-round CLEFIA block cipher",
+      "prediction": "Sure, here is the predicted title:\n\n**Improving Integral Distinguisher of CLEFIA by Byte-Pattern**",
+      "raw_output": "Sure, here is the predicted title:\n\n**Improving Integral Distinguisher of CLEFIA by Byte-Pattern**",
+      "rouge1_fmeasure": 0.2608695652173913,
+      "rougeL_fmeasure": 0.2608695652173913
+    },
+    {
+      "query_id": "49",
+      "gold_title": "Exploiting History-Dependent Effects to Infer Network Connectivity",
+      "prediction": "Distinguishing Causal Connections from Common Input Connections in Networks",
+      "raw_output": "Distinguishing Causal Connections from Common Input Connections in Networks",
+      "rouge1_fmeasure": 0.23529411764705882,
+      "rougeL_fmeasure": 0.11764705882352941
+    },
+    {
+      "query_id": "50",
+      "gold_title": "Pieces-of-parts for supervoxel segmentation with global context: Application to DCE-MRI tumour delineation.",
+      "prediction": "Automatic Rectal Tumour Segmentation from DCE-MRI Scans",
+      "raw_output": "Automatic Rectal Tumour Segmentation from DCE-MRI Scans",
+      "rouge1_fmeasure": 0.3478260869565218,
+      "rougeL_fmeasure": 0.26086956521739135
+    },
+    {
+      "query_id": "51",
+      "gold_title": "Antipattern-Based Problem Injection for Assessing Performance and Reliability Evaluation Techniques",
+      "prediction": "Extensible Tool for Injecting Performance Antipatterns",
+      "raw_output": "Extensible Tool for Injecting Performance Antipatterns",
+      "rouge1_fmeasure": 0.4705882352941177,
+      "rougeL_fmeasure": 0.23529411764705885
+    },
+    {
+      "query_id": "52",
+      "gold_title": "Hybridization of Integrated Microwave and Mechanical Power Harvester.",
+      "prediction": "Integrated Ambient Kinetic and Microwave Energy Scavenger",
+      "raw_output": "Integrated Ambient Kinetic and Microwave Energy Scavenger",
+      "rouge1_fmeasure": 0.39999999999999997,
+      "rougeL_fmeasure": 0.26666666666666666
+    },
+    {
+      "query_id": "53",
+      "gold_title": "Dynamic Heuristic Planner Selection",
+      "prediction": "Sure, here is the predicted title:\n\n**Dynamic Heuristic Selection for Planning**",
+      "raw_output": "Sure, here is the predicted title:\n\n**Dynamic Heuristic Selection for Planning**",
+      "rouge1_fmeasure": 0.39999999999999997,
+      "rougeL_fmeasure": 0.39999999999999997
+    },
+    {
+      "query_id": "54",
+      "gold_title": "Tree-based reparameterization framework for analysis of sum-product and related algorithms",
+      "prediction": "Tree-based reparameterization for a class of algorithms for computing approximate marginals in graphs with cycles",
+      "raw_output": "Tree-based reparameterization for a class of algorithms for computing approximate marginals in graphs with cycles",
+      "rouge1_fmeasure": 0.42857142857142855,
+      "rougeL_fmeasure": 0.42857142857142855
+    },
+    {
+      "query_id": "55",
+      "gold_title": "Open geospatial tools for humanitarian data creation, analysis, and learning through the global lens of YouthMappers",
+      "prediction": "YouthMappers: A Community of Open Geospatial Tools and Learning",
+      "raw_output": "YouthMappers: A Community of Open Geospatial Tools and Learning",
+      "rouge1_fmeasure": 0.56,
+      "rougeL_fmeasure": 0.39999999999999997
+    },
+    {
+      "query_id": "56",
+      "gold_title": "BCov: a method for predicting β-sheet topology using sparse inverse covariance estimation and integer programming.",
+      "prediction": "BCov: An unsupervised method for predicting the beta-sheet topology of proteins",
+      "raw_output": "BCov: An unsupervised method for predicting the beta-sheet topology of proteins",
+      "rouge1_fmeasure": 0.4444444444444445,
+      "rougeL_fmeasure": 0.4444444444444445
+    },
+    {
+      "query_id": "57",
+      "gold_title": "Red/white projections and rod/long-wave cone color: an annotated bibliography",
+      "prediction": "The predicted title is not mentioned in the context, so I cannot extract the requested information from the context.",
+      "raw_output": "The predicted title is not mentioned in the context, so I cannot extract the requested information from the context.",
+      "rouge1_fmeasure": 0.0,
+      "rougeL_fmeasure": 0.0
+    },
+    {
+      "query_id": "58",
+      "gold_title": "A Distributed Multi-group Mutual Exclusion Algorithm for Intersection Traffic Control",
+      "prediction": "Connected Vehicle Traffic Control in Intersection from Distributed Algorithms in VANET",
+      "raw_output": "Connected Vehicle Traffic Control in Intersection from Distributed Algorithms in VANET",
+      "rouge1_fmeasure": 0.45454545454545453,
+      "rougeL_fmeasure": 0.18181818181818182
+    },
+    {
+      "query_id": "59",
+      "gold_title": "Multi-person Absolute 3D Human Pose Estimation with Weak Depth Supervision.",
+      "prediction": "Sure, the predicted title is \"A weakly supervised monocular 3D human pose estimation network with RGB-D images\".",
+      "raw_output": "Sure, the predicted title is \"A weakly supervised monocular 3D human pose estimation network with RGB-D images\".",
+      "rouge1_fmeasure": 0.41379310344827586,
+      "rougeL_fmeasure": 0.3448275862068966
+    },
+    {
+      "query_id": "60",
+      "gold_title": "Multilevel optimization strategies based on metamodel-assisted evolutionary algorithms, for computationally expensive problems",
+      "prediction": "Predicting the title from the abstract is not possible from the context, so I cannot generate the requested information from the context.",
+      "raw_output": "Predicting the title from the abstract is not possible from the context, so I cannot generate the requested information from the context.",
+      "rouge1_fmeasure": 0.0,
+      "rougeL_fmeasure": 0.0
+    },
+    {
+      "query_id": "61",
+      "gold_title": "Research on switching losses for induction heating power supply with LLC resonant load.",
+      "prediction": "Sure, the predicted title is \"Comparison of Switching Losses in a Power System with Cycle Control and Normal Parallel Control\".",
+      "raw_output": "Sure, the predicted title is \"Comparison of Switching Losses in a Power System with Cycle Control and Normal Parallel Control\".",
+      "rouge1_fmeasure": 0.24242424242424246,
+      "rougeL_fmeasure": 0.24242424242424246
+    },
+    {
+      "query_id": "62",
+      "gold_title": "Semi-supervised multi-class Adaboost by exploiting unlabeled data",
+      "prediction": "Semi-Supervised Learning by Multi-Class Boosting",
+      "raw_output": "Semi-Supervised Learning by Multi-Class Boosting",
+      "rouge1_fmeasure": 0.6250000000000001,
+      "rougeL_fmeasure": 0.5
+    },
+    {
+      "query_id": "63",
+      "gold_title": "Allele-specific methylation and expression of an imprinted U2af1-rs1 (SP2) gene.",
+      "prediction": "Sure, here is the predicted title:\n\nMethylation of the U2AF1-rs1(SP2) promoter in the two-cell stage",
+      "raw_output": "Sure, here is the predicted title:\n\nMethylation of the U2AF1-rs1(SP2) promoter in the two-cell stage",
+      "rouge1_fmeasure": 0.33333333333333337,
+      "rougeL_fmeasure": 0.33333333333333337
+    },
+    {
+      "query_id": "64",
+      "gold_title": "Beyond one-hot encoding: Lower dimensional target embedding.",
+      "prediction": "Random projections of the label space are a valid tool to find lower dimensional embeddings.",
+      "raw_output": "Random projections of the label space are a valid tool to find lower dimensional embeddings.",
+      "rouge1_fmeasure": 0.26086956521739135,
+      "rougeL_fmeasure": 0.26086956521739135
+    },
+    {
+      "query_id": "65",
+      "gold_title": "Fragment-based genetic programming for fully automated multi-objective web service composition.",
+      "prediction": "Automatic generation of service compositions in a multi-objective context using a fragmented tree representation",
+      "raw_output": "Automatic generation of service compositions in a multi-objective context using a fragmented tree representation",
+      "rouge1_fmeasure": 0.3703703703703704,
+      "rougeL_fmeasure": 0.14814814814814814
+    },
+    {
+      "query_id": "66",
+      "gold_title": "Computational modular model library of gas turbine",
+      "prediction": "Designing and Developing a Generic Modular Library of Air Gas Turbine",
+      "raw_output": "Designing and Developing a Generic Modular Library of Air Gas Turbine",
+      "rouge1_fmeasure": 0.5555555555555556,
+      "rougeL_fmeasure": 0.5555555555555556
+    },
+    {
+      "query_id": "67",
+      "gold_title": "Quasi Resonant Inverter Load Recognition Method",
+      "prediction": "Load-detection method for quasi-resonant induction heating hobs",
+      "raw_output": "Load-detection method for quasi-resonant induction heating hobs",
+      "rouge1_fmeasure": 0.5333333333333333,
+      "rougeL_fmeasure": 0.26666666666666666
+    },
+    {
+      "query_id": "68",
+      "gold_title": "Toward a More Realistic Performance Evaluation of Interconnection Networks",
+      "prediction": "Interconnection Network Design Impact on Application Performance",
+      "raw_output": "Interconnection Network Design Impact on Application Performance",
+      "rouge1_fmeasure": 0.375,
+      "rougeL_fmeasure": 0.25
+    },
+    {
+      "query_id": "69",
+      "gold_title": "Weighted multiple neural network boundary control for a flexible manipulator with uncertain parameters",
+      "prediction": "Sure, the predicted title is:\n\n**Unified Framework of Weighted Multiple Neural Network Boundary Control for Vibration Suppression in Flexible Manipulator**",
+      "raw_output": "Sure, the predicted title is:\n\n**Unified Framework of Weighted Multiple Neural Network Boundary Control for Vibration Suppression in Flexible Manipulator**",
+      "rouge1_fmeasure": 0.5454545454545455,
+      "rougeL_fmeasure": 0.5454545454545455
+    },
+    {
+      "query_id": "70",
+      "gold_title": "Optimization of coverage mission for lightweight unmanned aerial vehicles applied in crop data acquisition",
+      "prediction": "Sure, here is the predicted title:\n\n**Optimizing the path for improved coverage of crop data acquisition using spiral algorithms**",
+      "raw_output": "Sure, here is the predicted title:\n\n**Optimizing the path for improved coverage of crop data acquisition using spiral algorithms**",
+      "rouge1_fmeasure": 0.4242424242424242,
+      "rougeL_fmeasure": 0.30303030303030304
+    },
+    {
+      "query_id": "71",
+      "gold_title": "The Complexity of Induced Tree Reconfiguration Problems.",
+      "prediction": "Sure, here is the predicted title:\n\n**Reconfiguration Problem for Induced Trees**",
+      "raw_output": "Sure, here is the predicted title:\n\n**Reconfiguration Problem for Induced Trees**",
+      "rouge1_fmeasure": 0.5555555555555556,
+      "rougeL_fmeasure": 0.33333333333333326
+    },
+    {
+      "query_id": "72",
+      "gold_title": "Parallel and serial hypercoherences",
+      "prediction": "Sure, here is the predicted title:\n\n**Parallel and Serial Hypercoherences from Sequential Algorithms**",
+      "raw_output": "Sure, here is the predicted title:\n\n**Parallel and Serial Hypercoherences from Sequential Algorithms**",
+      "rouge1_fmeasure": 0.47058823529411764,
+      "rougeL_fmeasure": 0.47058823529411764
+    },
+    {
+      "query_id": "73",
+      "gold_title": "Direction-Aware Time Slot Assignment For Largest Bandwidth In Slotted Wireless Ad Hoc Networks",
+      "prediction": "Slotted Wireless Ad Hoc Network Time Slot Assignment",
+      "raw_output": "Slotted Wireless Ad Hoc Network Time Slot Assignment",
+      "rouge1_fmeasure": 0.7272727272727273,
+      "rougeL_fmeasure": 0.45454545454545453
+    },
+    {
+      "query_id": "74",
+      "gold_title": "A Novel Aggregation Method For Pythagorean Fuzzy Multiple Attribute Group Decision Making",
+      "prediction": "Sure, here is the predicted title:\n\n**A Novel Pythagorean Fuzzy Aggregation Operator for Multiple Attribute Group Decision-Making**",
+      "raw_output": "Sure, here is the predicted title:\n\n**A Novel Pythagorean Fuzzy Aggregation Operator for Multiple Attribute Group Decision-Making**",
+      "rouge1_fmeasure": 0.7333333333333334,
+      "rougeL_fmeasure": 0.6
+    },
+    {
+      "query_id": "75",
+      "gold_title": "Simultaneous Model Selection and Model Calibration for the Proliferation of Tumor and Normal Cells During In Vitro Chemotherapy Experiments.",
+      "prediction": "Sure, here is the predicted title:\n\n**Analysis of proliferation of tumor and normal cells under the influence of doxorubicin using approximate Bayesian computation**",
+      "raw_output": "Sure, here is the predicted title:\n\n**Analysis of proliferation of tumor and normal cells under the influence of doxorubicin using approximate Bayesian computation**",
+      "rouge1_fmeasure": 0.3333333333333333,
+      "rougeL_fmeasure": 0.3333333333333333
+    },
+    {
+      "query_id": "76",
+      "gold_title": "Cutting structure-aware analog placement based on self-aligned double patterning with e-beam lithography",
+      "prediction": "Optimal Placement of Self-aligned Double Patterning with E-beam Lithography",
+      "raw_output": "Optimal Placement of Self-aligned Double Patterning with E-beam Lithography",
+      "rouge1_fmeasure": 0.6923076923076923,
+      "rougeL_fmeasure": 0.6923076923076923
+    },
+    {
+      "query_id": "77",
+      "gold_title": "Estimation of the facial impression from individual facial features for constructing the makeup support system",
+      "prediction": "Makeup Support System for Facial Impressions",
+      "raw_output": "Makeup Support System for Facial Impressions",
+      "rouge1_fmeasure": 0.5714285714285715,
+      "rougeL_fmeasure": 0.28571428571428575
+    },
+    {
+      "query_id": "78",
+      "gold_title": "A note on maximal solutions of nonlinear parabolic equations with absorption.",
+      "prediction": "Sure, the predicted title is \"Existence and uniqueness of solutions for the problem (P) in a bounded domain\".",
+      "raw_output": "Sure, the predicted title is \"Existence and uniqueness of solutions for the problem (P) in a bounded domain\".",
+      "rouge1_fmeasure": 0.20689655172413793,
+      "rougeL_fmeasure": 0.06896551724137931
+    },
+    {
+      "query_id": "79",
+      "gold_title": "CMOS-integrated film bulk acoustic resonators for label-free biosensing.",
+      "prediction": "Array of CMOS-integrated film bulk acoustic resonators for multiplexed detection of DNA",
+      "raw_output": "Array of CMOS-integrated film bulk acoustic resonators for multiplexed detection of DNA",
+      "rouge1_fmeasure": 0.608695652173913,
+      "rougeL_fmeasure": 0.608695652173913
+    },
+    {
+      "query_id": "80",
+      "gold_title": "NoHR: Integrating XSB Prolog with the OWL 2 Profiles and Beyond.",
+      "prediction": "Sure, the predicted title is \"NoHR: A Hybrid Ontology Reasoner for Protege\".",
+      "raw_output": "Sure, the predicted title is \"NoHR: A Hybrid Ontology Reasoner for Protege\".",
+      "rouge1_fmeasure": 0.17391304347826086,
+      "rougeL_fmeasure": 0.08695652173913043
+    },
+    {
+      "query_id": "81",
+      "gold_title": "Should ΔΣ modulators used in AC motor drives be adapted to the mechanical load of the motor?",
+      "prediction": "ΔΣ Modulator Noise Transfer Function Adaptation for Motor Drives",
+      "raw_output": "ΔΣ Modulator Noise Transfer Function Adaptation for Motor Drives",
+      "rouge1_fmeasure": 0.3333333333333333,
+      "rougeL_fmeasure": 0.25
+    },
+    {
+      "query_id": "82",
+      "gold_title": "Prediction of Motor Function in Very Preterm Infants Using Connectome Features and Local Synthetic Instances",
+      "prediction": "Predicting the paper title from the abstract is not possible from the context, as the abstract does not provide a title.",
+      "raw_output": "Predicting the paper title from the abstract is not possible from the context, as the abstract does not provide a title.",
+      "rouge1_fmeasure": 0.05555555555555555,
+      "rougeL_fmeasure": 0.05555555555555555
+    },
+    {
+      "query_id": "83",
+      "gold_title": "Finite Element Modelling Of Underground Water Flow In Low Permeability Lands",
+      "prediction": "Sure, the predicted title is:\n\n**Validation of Darcy's Law for Underground Water Flow**",
+      "raw_output": "Sure, the predicted title is:\n\n**Validation of Darcy's Law for Underground Water Flow**",
+      "rouge1_fmeasure": 0.32,
+      "rougeL_fmeasure": 0.32
+    },
+    {
+      "query_id": "84",
+      "gold_title": "Expanders are universal for the class of all spanning trees",
+      "prediction": "Sure, here is the predicted title:\n\nRandomly constructed sparse universal graphs for trees",
+      "raw_output": "Sure, here is the predicted title:\n\nRandomly constructed sparse universal graphs for trees",
+      "rouge1_fmeasure": 0.34782608695652173,
+      "rougeL_fmeasure": 0.2608695652173913
+    },
+    {
+      "query_id": "85",
+      "gold_title": "New Reconstructed Database for Cost Reduction in Indoor Fingerprinting Localization",
+      "prediction": "**Reconstructing Indoor Fingerprinting Database Using Novel Path-Loss Propagation and Interpolation Methods**",
+      "raw_output": "**Reconstructing Indoor Fingerprinting Database Using Novel Path-Loss Propagation and Interpolation Methods**",
+      "rouge1_fmeasure": 0.3636363636363636,
+      "rougeL_fmeasure": 0.2727272727272727
+    },
+    {
+      "query_id": "86",
+      "gold_title": "Agile policy development for digital government: an exploratory case study",
+      "prediction": "Agile Sprinting in Digital Government Policy Making",
+      "raw_output": "Agile Sprinting in Digital Government Policy Making",
+      "rouge1_fmeasure": 0.47058823529411764,
+      "rougeL_fmeasure": 0.3529411764705882
+    },
+    {
+      "query_id": "87",
+      "gold_title": "Parallel transport dynamics for mixed quantum states with applications to time-dependent density functional theory",
+      "prediction": "Parallel Transport Dynamics for Mixed Quantum States",
+      "raw_output": "Parallel Transport Dynamics for Mixed Quantum States",
+      "rouge1_fmeasure": 0.6363636363636364,
+      "rougeL_fmeasure": 0.6363636363636364
+    },
+    {
+      "query_id": "88",
+      "gold_title": "A New Technique For Incorporating Rll Properties Into 5g Ldpc Codes Without Additional Redundancy",
+      "prediction": "Predicting the title from the abstract is:\n\nRLL Properties in 5G LDPC Codes",
+      "raw_output": "Predicting the title from the abstract is:\n\nRLL Properties in 5G LDPC Codes",
+      "rouge1_fmeasure": 0.3703703703703704,
+      "rougeL_fmeasure": 0.3703703703703704
+    },
+    {
+      "query_id": "89",
+      "gold_title": "Electrically facilitated solar cargo hauler - A key to easy and safe transportation of goods without dependency on the national grid.",
+      "prediction": "Sure, here is the predicted title:\n\n**Eco-Friendly and Safe Cargo Transportation Using Three Hub Motors**",
+      "raw_output": "Sure, here is the predicted title:\n\n**Eco-Friendly and Safe Cargo Transportation Using Three Hub Motors**",
+      "rouge1_fmeasure": 0.2777777777777778,
+      "rougeL_fmeasure": 0.16666666666666663
+    },
+    {
+      "query_id": "90",
+      "gold_title": "Factorization of Motion Polynomials.",
+      "prediction": "Factorizations of Monic Bounded Motion Polynomials",
+      "raw_output": "Factorizations of Monic Bounded Motion Polynomials",
+      "rouge1_fmeasure": 0.8,
+      "rougeL_fmeasure": 0.8
+    },
+    {
+      "query_id": "91",
+      "gold_title": "QoECenter: A Visual Platform for QoE Evaluation of Streaming Video Services",
+      "prediction": "Sure, the predicted title is \"QoECenter: A Web-Based Visual Platform for Comprehensive QoE Evaluations of Streaming Video Services\".",
+      "raw_output": "Sure, the predicted title is \"QoECenter: A Web-Based Visual Platform for Comprehensive QoE Evaluations of Streaming Video Services\".",
+      "rouge1_fmeasure": 0.7333333333333334,
+      "rougeL_fmeasure": 0.7333333333333334
+    },
+    {
+      "query_id": "92",
+      "gold_title": "Who Said That? The Crossmodal Matching Identity for Inferring Unfamiliar Faces from Voices",
+      "prediction": "Matching Unfamiliar Person's Face to Unfamiliar Voice",
+      "raw_output": "Matching Unfamiliar Person's Face to Unfamiliar Voice",
+      "rouge1_fmeasure": 0.380952380952381,
+      "rougeL_fmeasure": 0.380952380952381
+    },
+    {
+      "query_id": "93",
+      "gold_title": "How sample paths of leaky integrate-and-fire models are influenced by the presence of a firing threshold",
+      "prediction": "Stochastic Differential Equations of a Diffusion Process Conditioned to Stay Below a Level S Up to a Fixed Time",
+      "raw_output": "Stochastic Differential Equations of a Diffusion Process Conditioned to Stay Below a Level S Up to a Fixed Time",
+      "rouge1_fmeasure": 0.10810810810810811,
+      "rougeL_fmeasure": 0.10810810810810811
+    },
+    {
+      "query_id": "94",
+      "gold_title": "Microbiome data integration by robust similarity network fusion",
+      "prediction": "Robust Similarity Network Fusion for Multi-View Integration of Microbiome Data",
+      "raw_output": "Robust Similarity Network Fusion for Multi-View Integration of Microbiome Data",
+      "rouge1_fmeasure": 0.7368421052631579,
+      "rougeL_fmeasure": 0.4210526315789474
+    },
+    {
+      "query_id": "95",
+      "gold_title": "Online allocation for contention-free-routing NoCs",
+      "prediction": "Time-Division-Multiplexed Networks Based on the Contention-Free Routing Model",
+      "raw_output": "Time-Division-Multiplexed Networks Based on the Contention-Free Routing Model",
+      "rouge1_fmeasure": 0.33333333333333326,
+      "rougeL_fmeasure": 0.33333333333333326
+    },
+    {
+      "query_id": "96",
+      "gold_title": "Zur Qualifizierung von Mietspiegeln.",
+      "prediction": "Der Entwurf zum neuen Mietspiegelgesetz, der 2016 vom Bundesjustizministerium vorgelegt wurde",
+      "raw_output": "Der Entwurf zum neuen Mietspiegelgesetz, der 2016 vom Bundesjustizministerium vorgelegt wurde",
+      "rouge1_fmeasure": 0.0,
+      "rougeL_fmeasure": 0.0
+    },
+    {
+      "query_id": "97",
+      "gold_title": "A Behavioral Decision Model Based On Fuzzy Targets In Decision Making Using Weather Information",
+      "prediction": "Sure, here is the predicted title:\n\nFuzzy Target-Based Decision Making: An Interpretation in Terms of Personal Philosophy",
+      "raw_output": "Sure, here is the predicted title:\n\nFuzzy Target-Based Decision Making: An Interpretation in Terms of Personal Philosophy",
+      "rouge1_fmeasure": 0.375,
+      "rougeL_fmeasure": 0.25
+    },
+    {
+      "query_id": "98",
+      "gold_title": "Mobile cloud based food calorie measurement",
+      "prediction": "Mobile Cloud-Based Food Calorie Measurement System",
+      "raw_output": "Mobile Cloud-Based Food Calorie Measurement System",
+      "rouge1_fmeasure": 0.923076923076923,
+      "rougeL_fmeasure": 0.923076923076923
+    },
+    {
+      "query_id": "99",
+      "gold_title": "Managing the decision-making process for opportunistic mobile data offloading",
+      "prediction": "Multi-criteria decision-making framework for managing data offloading from 3G networks using mobile-to-mobile opportunistic communications",
+      "raw_output": "Multi-criteria decision-making framework for managing data offloading from 3G networks using mobile-to-mobile opportunistic communications",
+      "rouge1_fmeasure": 0.5714285714285714,
+      "rougeL_fmeasure": 0.35714285714285715
+    }
+  ]
+}

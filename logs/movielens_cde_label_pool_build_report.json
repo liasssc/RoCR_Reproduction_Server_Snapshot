@@ -1,0 +1,224 @@
+{
+  "input_profile_count": 3793,
+  "unique_label_count": 172,
+  "label_total_occurrence_count": 3793,
+  "top_50_label_frequency": [
+    {
+      "label": "comedy",
+      "count": 438
+    },
+    {
+      "label": "musical",
+      "count": 274
+    },
+    {
+      "label": "romance",
+      "count": 245
+    },
+    {
+      "label": "drama",
+      "count": 228
+    },
+    {
+      "label": "action",
+      "count": 204
+    },
+    {
+      "label": "horror",
+      "count": 172
+    },
+    {
+      "label": "crime",
+      "count": 160
+    },
+    {
+      "label": "sci-fi",
+      "count": 140
+    },
+    {
+      "label": "war",
+      "count": 137
+    },
+    {
+      "label": "animation",
+      "count": 118
+    },
+    {
+      "label": "family",
+      "count": 116
+    },
+    {
+      "label": "thriller",
+      "count": 102
+    },
+    {
+      "label": "coming of age",
+      "count": 100
+    },
+    {
+      "label": "documentary",
+      "count": 96
+    },
+    {
+      "label": "film noir",
+      "count": 96
+    },
+    {
+      "label": "adventure",
+      "count": 88
+    },
+    {
+      "label": "surreal",
+      "count": 86
+    },
+    {
+      "label": "history",
+      "count": 84
+    },
+    {
+      "label": "fantasy",
+      "count": 82
+    },
+    {
+      "label": "mystery",
+      "count": 80
+    },
+    {
+      "label": "politics",
+      "count": 76
+    },
+    {
+      "label": "dark comedy",
+      "count": 71
+    },
+    {
+      "label": "western",
+      "count": 63
+    },
+    {
+      "label": "satire",
+      "count": 59
+    },
+    {
+      "label": "neo-noir",
+      "count": 48
+    },
+    {
+      "label": "road movie",
+      "count": 45
+    },
+    {
+      "label": "friendship",
+      "count": 37
+    },
+    {
+      "label": "funny",
+      "count": 24
+    },
+    {
+      "label": "biography",
+      "count": 24
+    },
+    {
+      "label": "suspense",
+      "count": 20
+    },
+    {
+      "label": "atmospheric",
+      "count": 20
+    },
+    {
+      "label": "children",
+      "count": 15
+    },
+    {
+      "label": "touching",
+      "count": 13
+    },
+    {
+      "label": "science fiction",
+      "count": 12
+    },
+    {
+      "label": "based on a book",
+      "count": 11
+    },
+    {
+      "label": "disturbing",
+      "count": 9
+    },
+    {
+      "label": "humorous",
+      "count": 8
+    },
+    {
+      "label": "based on novel or book",
+      "count": 7
+    },
+    {
+      "label": "social issues",
+      "count": 6
+    },
+    {
+      "label": "murder",
+      "count": 5
+    },
+    {
+      "label": "nostalgic",
+      "count": 5
+    },
+    {
+      "label": "emotional",
+      "count": 4
+    },
+    {
+      "label": "world war ii",
+      "count": 4
+    },
+    {
+      "label": "spoof",
+      "count": 3
+    },
+    {
+      "label": "witty",
+      "count": 3
+    },
+    {
+      "label": "survival",
+      "count": 3
+    },
+    {
+      "label": "psychological",
+      "count": 3
+    },
+    {
+      "label": "post-apocalyptic",
+      "count": 3
+    },
+    {
+      "label": "tense",
+      "count": 3
+    },
+    {
+      "label": "scary",
+      "count": 3
+    }
+  ],
+  "empty_label_exists": false,
+  "empty_label_count": 0,
+  "duplicate_label_exists_in_output": false,
+  "duplicate_label_count_in_output": 0,
+  "repeated_label_occurrence_count_in_input": 3621,
+  "validation": {
+    "json_valid": true,
+    "schema_valid": true,
+    "all_profile_labels_covered": true,
+    "missing_profile_labels": [],
+    "output_duplicate_label_count": 0,
+    "output_labels_unique": true,
+    "input_file_unchanged": true
+  },
+  "input_sha256_before": "315c845cf66521dd539c62ae600ad9763ac99ad307750fcf3d65df4c93d549d7",
+  "input_sha256_after": "315c845cf66521dd539c62ae600ad9763ac99ad307750fcf3d65df4c93d549d7",
+  "output_sha256": "663d99aa5d26458b475c51d2b8505ab8f41936be7cf334dd5786414c3637810f"
+}

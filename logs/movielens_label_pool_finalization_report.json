@@ -1,0 +1,1009 @@
+{
+  "processed_batches": [
+    "batch_0001_refined.json",
+    "batch_0002_refined.json",
+    "batch_0003_refined.json",
+    "batch_0004_refined.json",
+    "batch_0005_refined.json",
+    "batch_0006_refined.json",
+    "batch_0007_refined.json",
+    "batch_0008_refined.json",
+    "batch_0009_refined.json",
+    "batch_0010_refined.json",
+    "batch_0011_refined.json",
+    "batch_0012_refined.json",
+    "batch_0013_refined.json",
+    "batch_0014_refined.json",
+    "batch_0015_refined.json",
+    "batch_0016_refined.json",
+    "batch_0017_refined.json",
+    "batch_0018_refined.json",
+    "batch_0019_refined.json",
+    "batch_0020_refined.json"
+  ],
+  "input_keep_record_count": 6694,
+  "second_stage_survivor_record_count": 6654,
+  "final_label_count": 6005,
+  "deleted_record_count": 40,
+  "deleted_by_reason": {
+    "location_entity": 2,
+    "movie_entity": 15,
+    "person_name": 20,
+    "time": 1,
+    "user_behavior": 2
+  },
+  "deleted_examples": {
+    "movie_entity": [
+      {
+        "label_id": "label_000122",
+        "raw_label": "franchise",
+        "normalized_label": "franchise"
+      },
+      {
+        "label_id": "label_000880",
+        "raw_label": "parallel universe",
+        "normalized_label": "parallel universe"
+      },
+      {
+        "label_id": "label_001442",
+        "raw_label": "alternate universe",
+        "normalized_label": "alternate universe"
+      },
+      {
+        "label_id": "label_001652",
+        "raw_label": "based on tv series",
+        "normalized_label": "based on tv series"
+      },
+      {
+        "label_id": "label_002491",
+        "raw_label": "series",
+        "normalized_label": "series"
+      },
+      {
+        "label_id": "label_002684",
+        "raw_label": "series of murders",
+        "normalized_label": "series of murders"
+      },
+      {
+        "label_id": "label_003056",
+        "raw_label": "adapted from:book series",
+        "normalized_label": "adapted from:book series"
+      },
+      {
+        "label_id": "label_004088",
+        "raw_label": "alien series",
+        "normalized_label": "alien series"
+      },
+      {
+        "label_id": "label_004160",
+        "raw_label": "Parallel universe",
+        "normalized_label": "parallel universe"
+      },
+      {
+        "label_id": "label_005698",
+        "raw_label": "superman",
+        "normalized_label": "superman"
+      },
+      {
+        "label_id": "label_006386",
+        "raw_label": "radio series",
+        "normalized_label": "radio series"
+      },
+      {
+        "label_id": "label_006837",
+        "raw_label": "final fantasy",
+        "normalized_label": "final fantasy"
+      },
+      {
+        "label_id": "label_007770",
+        "raw_label": "universe",
+        "normalized_label": "universe"
+      },
+      {
+        "label_id": "label_008835",
+        "raw_label": "bast background universe",
+        "normalized_label": "bast background universe"
+      },
+      {
+        "label_id": "label_009703",
+        "raw_label": "mini series",
+        "normalized_label": "mini series"
+      }
+    ],
+    "person_name": [
+      {
+        "label_id": "label_000207",
+        "raw_label": "Samuel L. Jackson",
+        "normalized_label": "samuel l. jackson"
+      },
+      {
+        "label_id": "label_000292",
+        "raw_label": "Jim Carrey",
+        "normalized_label": "jim carrey"
+      },
+      {
+        "label_id": "label_000308",
+        "raw_label": "Keanu Reeves",
+        "normalized_label": "keanu reeves"
+      },
+      {
+        "label_id": "label_002612",
+        "raw_label": "Zach Braff",
+        "normalized_label": "zach braff"
+      },
+      {
+        "label_id": "label_003877",
+        "raw_label": "Nick Nolte",
+        "normalized_label": "nick nolte"
+      },
+      {
+        "label_id": "label_004294",
+        "raw_label": "Truman Capote",
+        "normalized_label": "truman capote"
+      },
+      {
+        "label_id": "label_004811",
+        "raw_label": "Doris Day",
+        "normalized_label": "doris day"
+      },
+      {
+        "label_id": "label_004845",
+        "raw_label": "Laura Linney",
+        "normalized_label": "laura linney"
+      },
+      {
+        "label_id": "label_005760",
+        "raw_label": "Cameron Crowe",
+        "normalized_label": "cameron crowe"
+      },
+      {
+        "label_id": "label_007176",
+        "raw_label": "Fatih Akin",
+        "normalized_label": "fatih akin"
+      },
+      {
+        "label_id": "label_007804",
+        "raw_label": "Alan J. Pakula",
+        "normalized_label": "alan j. pakula"
+      },
+      {
+        "label_id": "label_007838",
+        "raw_label": "Bill Maher",
+        "normalized_label": "bill maher"
+      },
+      {
+        "label_id": "label_007966",
+        "raw_label": "Hal Ashby",
+        "normalized_label": "hal ashby"
+      },
+      {
+        "label_id": "label_008711",
+        "raw_label": "Teresa Palmer",
+        "normalized_label": "teresa palmer"
+      },
+      {
+        "label_id": "label_008712",
+        "raw_label": "Thandie Newton",
+        "normalized_label": "thandie newton"
+      },
+      {
+        "label_id": "label_009072",
+        "raw_label": "Marc Webb",
+        "normalized_label": "marc webb"
+      },
+      {
+        "label_id": "label_009074",
+        "raw_label": "Mark Waters",
+        "normalized_label": "mark waters"
+      },
+      {
+        "label_id": "label_009076",
+        "raw_label": "Mary Stuart Masterson",
+        "normalized_label": "mary stuart masterson"
+      },
+      {
+        "label_id": "label_009271",
+        "raw_label": "Tom Selleck",
+        "normalized_label": "tom selleck"
+      },
+      {
+        "label_id": "label_009693",
+        "raw_label": "Melanie Griffith",
+        "normalized_label": "melanie griffith"
+      }
+    ],
+    "location_entity": [
+      {
+        "label_id": "label_000214",
+        "raw_label": "England",
+        "normalized_label": "england"
+      },
+      {
+        "label_id": "label_007110",
+        "raw_label": "cambodia",
+        "normalized_label": "cambodia"
+      }
+    ],
+    "user_behavior": [
+      {
+        "label_id": "label_002161",
+        "raw_label": "favorite",
+        "normalized_label": "favorite"
+      },
+      {
+        "label_id": "label_006797",
+        "raw_label": "cult favorite",
+        "normalized_label": "cult favorite"
+      }
+    ],
+    "time": [
+      {
+        "label_id": "label_002315",
+        "raw_label": "9/11",
+        "normalized_label": "9/11"
+      }
+    ]
+  },
+  "merged_duplicate_record_count": 649,
+  "category_statistics": {
+    "experience": 85,
+    "style": 185,
+    "theme": 280,
+    "semantic_dimension": 5455
+  },
+  "top_100_labels": [
+    {
+      "label_id": "label_000001",
+      "label": "sci-fi",
+      "frequency": 8795,
+      "category": "style",
+      "source_count": 3
+    },
+    {
+      "label_id": "label_000002",
+      "label": "atmospheric",
+      "frequency": 7053,
+      "category": "semantic_dimension",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000003",
+      "label": "action",
+      "frequency": 6782,
+      "category": "semantic_dimension",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000004",
+      "label": "comedy",
+      "frequency": 6363,
+      "category": "style",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000005",
+      "label": "surreal",
+      "frequency": 5584,
+      "category": "style",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000006",
+      "label": "funny",
+      "frequency": 5354,
+      "category": "experience",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000007",
+      "label": "based on a book",
+      "frequency": 5193,
+      "category": "semantic_dimension",
+      "source_count": 3
+    },
+    {
+      "label_id": "label_000008",
+      "label": "twist ending",
+      "frequency": 4904,
+      "category": "semantic_dimension",
+      "source_count": 3
+    },
+    {
+      "label_id": "label_000009",
+      "label": "visually appealing",
+      "frequency": 4682,
+      "category": "semantic_dimension",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000010",
+      "label": "romance",
+      "frequency": 4480,
+      "category": "theme",
+      "source_count": 3
+    },
+    {
+      "label_id": "label_000011",
+      "label": "dystopia",
+      "frequency": 4329,
+      "category": "theme",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000012",
+      "label": "dark comedy",
+      "frequency": 4132,
+      "category": "style",
+      "source_count": 3
+    },
+    {
+      "label_id": "label_000013",
+      "label": "quirky",
+      "frequency": 3999,
+      "category": "semantic_dimension",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000014",
+      "label": "thought-provoking",
+      "frequency": 3844,
+      "category": "semantic_dimension",
+      "source_count": 1
+    },
+    {
+      "label_id": "label_000015",
+      "label": "fantasy",
+      "frequency": 3816,
+      "category": "semantic_dimension",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000016",
+      "label": "stylized",
+      "frequency": 3758,
+      "category": "semantic_dimension",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000017",
+      "label": "classic",
+      "frequency": 3733,
+      "category": "semantic_dimension",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000018",
+      "label": "psychology",
+      "frequency": 3646,
+      "category": "semantic_dimension",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000019",
+      "label": "nudity (topless)",
+      "frequency": 3589,
+      "category": "semantic_dimension",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000020",
+      "label": "violence",
+      "frequency": 3386,
+      "category": "semantic_dimension",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000021",
+      "label": "time travel",
+      "frequency": 3295,
+      "category": "semantic_dimension",
+      "source_count": 3
+    },
+    {
+      "label_id": "label_000022",
+      "label": "adventure",
+      "frequency": 3286,
+      "category": "semantic_dimension",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000023",
+      "label": "dark",
+      "frequency": 3248,
+      "category": "semantic_dimension",
+      "source_count": 3
+    },
+    {
+      "label_id": "label_000024",
+      "label": "social commentary",
+      "frequency": 3243,
+      "category": "theme",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000025",
+      "label": "murder",
+      "frequency": 3240,
+      "category": "semantic_dimension",
+      "source_count": 1
+    },
+    {
+      "label_id": "label_000026",
+      "label": "revenge",
+      "frequency": 3146,
+      "category": "theme",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000027",
+      "label": "drama",
+      "frequency": 3134,
+      "category": "style",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000028",
+      "label": "space",
+      "frequency": 3077,
+      "category": "semantic_dimension",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000029",
+      "label": "cinematography",
+      "frequency": 3076,
+      "category": "style",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000030",
+      "label": "animation",
+      "frequency": 3043,
+      "category": "style",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000031",
+      "label": "thriller",
+      "frequency": 2990,
+      "category": "style",
+      "source_count": 1
+    },
+    {
+      "label_id": "label_000032",
+      "label": "superhero",
+      "frequency": 2948,
+      "category": "semantic_dimension",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000033",
+      "label": "disturbing",
+      "frequency": 2945,
+      "category": "experience",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000034",
+      "label": "suspense",
+      "frequency": 2929,
+      "category": "semantic_dimension",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000035",
+      "label": "horror",
+      "frequency": 2903,
+      "category": "style",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000036",
+      "label": "aliens",
+      "frequency": 2877,
+      "category": "semantic_dimension",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000037",
+      "label": "coming of age",
+      "frequency": 2777,
+      "category": "theme",
+      "source_count": 4
+    },
+    {
+      "label_id": "label_000038",
+      "label": "great soundtrack",
+      "frequency": 2660,
+      "category": "style",
+      "source_count": 3
+    },
+    {
+      "label_id": "label_000039",
+      "label": "music",
+      "frequency": 2632,
+      "category": "semantic_dimension",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000040",
+      "label": "drugs",
+      "frequency": 2602,
+      "category": "semantic_dimension",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000041",
+      "label": "psychological",
+      "frequency": 2579,
+      "category": "semantic_dimension",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000042",
+      "label": "musical",
+      "frequency": 2570,
+      "category": "semantic_dimension",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000043",
+      "label": "black comedy",
+      "frequency": 2501,
+      "category": "style",
+      "source_count": 3
+    },
+    {
+      "label_id": "label_000044",
+      "label": "true story",
+      "frequency": 2486,
+      "category": "semantic_dimension",
+      "source_count": 3
+    },
+    {
+      "label_id": "label_000045",
+      "label": "predictable",
+      "frequency": 2476,
+      "category": "semantic_dimension",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000046",
+      "label": "friendship",
+      "frequency": 2474,
+      "category": "theme",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000047",
+      "label": "cult film",
+      "frequency": 2370,
+      "category": "semantic_dimension",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000048",
+      "label": "world war ii",
+      "frequency": 2362,
+      "category": "theme",
+      "source_count": 3
+    },
+    {
+      "label_id": "label_000049",
+      "label": "based on a true story",
+      "frequency": 2347,
+      "category": "semantic_dimension",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000050",
+      "label": "satire",
+      "frequency": 2334,
+      "category": "semantic_dimension",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000051",
+      "label": "crime",
+      "frequency": 2325,
+      "category": "theme",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000052",
+      "label": "post-apocalyptic",
+      "frequency": 2278,
+      "category": "semantic_dimension",
+      "source_count": 1
+    },
+    {
+      "label_id": "label_000053",
+      "label": "mystery",
+      "frequency": 2197,
+      "category": "semantic_dimension",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000054",
+      "label": "family",
+      "frequency": 2168,
+      "category": "theme",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000055",
+      "label": "mindfuck",
+      "frequency": 2143,
+      "category": "semantic_dimension",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000056",
+      "label": "bittersweet",
+      "frequency": 2128,
+      "category": "semantic_dimension",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000057",
+      "label": "war",
+      "frequency": 2098,
+      "category": "theme",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000058",
+      "label": "serial killer",
+      "frequency": 2087,
+      "category": "semantic_dimension",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000059",
+      "label": "high school",
+      "frequency": 2060,
+      "category": "semantic_dimension",
+      "source_count": 3
+    },
+    {
+      "label_id": "label_000060",
+      "label": "independent film",
+      "frequency": 2049,
+      "category": "semantic_dimension",
+      "source_count": 1
+    },
+    {
+      "label_id": "label_000061",
+      "label": "boring",
+      "frequency": 1983,
+      "category": "experience",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000062",
+      "label": "dreamlike",
+      "frequency": 1936,
+      "category": "semantic_dimension",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000063",
+      "label": "magic",
+      "frequency": 1874,
+      "category": "semantic_dimension",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000064",
+      "label": "tense",
+      "frequency": 1855,
+      "category": "experience",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000065",
+      "label": "love",
+      "frequency": 1841,
+      "category": "theme",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000066",
+      "label": "mental illness",
+      "frequency": 1824,
+      "category": "semantic_dimension",
+      "source_count": 3
+    },
+    {
+      "label_id": "label_000067",
+      "label": "artificial intelligence",
+      "frequency": 1798,
+      "category": "semantic_dimension",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000068",
+      "label": "politics",
+      "frequency": 1775,
+      "category": "theme",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000069",
+      "label": "great acting",
+      "frequency": 1757,
+      "category": "semantic_dimension",
+      "source_count": 3
+    },
+    {
+      "label_id": "label_000070",
+      "label": "future",
+      "frequency": 1744,
+      "category": "semantic_dimension",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000071",
+      "label": "sequel",
+      "frequency": 1723,
+      "category": "semantic_dimension",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000072",
+      "label": "biography",
+      "frequency": 1713,
+      "category": "semantic_dimension",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000073",
+      "label": "violent",
+      "frequency": 1699,
+      "category": "semantic_dimension",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000074",
+      "label": "inspirational",
+      "frequency": 1683,
+      "category": "semantic_dimension",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000075",
+      "label": "science fiction",
+      "frequency": 1633,
+      "category": "style",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000076",
+      "label": "alternate reality",
+      "frequency": 1618,
+      "category": "semantic_dimension",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000077",
+      "label": "comic book",
+      "frequency": 1611,
+      "category": "semantic_dimension",
+      "source_count": 3
+    },
+    {
+      "label_id": "label_000078",
+      "label": "witty",
+      "frequency": 1593,
+      "category": "experience",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000079",
+      "label": "anime",
+      "frequency": 1585,
+      "category": "style",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000080",
+      "label": "history",
+      "frequency": 1584,
+      "category": "theme",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000081",
+      "label": "religion",
+      "frequency": 1570,
+      "category": "theme",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000082",
+      "label": "nonlinear",
+      "frequency": 1521,
+      "category": "semantic_dimension",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000083",
+      "label": "martial arts",
+      "frequency": 1519,
+      "category": "semantic_dimension",
+      "source_count": 3
+    },
+    {
+      "label_id": "label_000084",
+      "label": "parody",
+      "frequency": 1485,
+      "category": "semantic_dimension",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000085",
+      "label": "police",
+      "frequency": 1479,
+      "category": "semantic_dimension",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000086",
+      "label": "survival",
+      "frequency": 1469,
+      "category": "theme",
+      "source_count": 3
+    },
+    {
+      "label_id": "label_000087",
+      "label": "emotional",
+      "frequency": 1453,
+      "category": "experience",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000088",
+      "label": "philosophy",
+      "frequency": 1443,
+      "category": "semantic_dimension",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000089",
+      "label": "beautiful",
+      "frequency": 1440,
+      "category": "experience",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000090",
+      "label": "gay",
+      "frequency": 1432,
+      "category": "semantic_dimension",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000091",
+      "label": "philosophical",
+      "frequency": 1432,
+      "category": "semantic_dimension",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000092",
+      "label": "soundtrack",
+      "frequency": 1407,
+      "category": "style",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000093",
+      "label": "zombies",
+      "frequency": 1389,
+      "category": "semantic_dimension",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000094",
+      "label": "black and white",
+      "frequency": 1381,
+      "category": "semantic_dimension",
+      "source_count": 1
+    },
+    {
+      "label_id": "label_000095",
+      "label": "slow",
+      "frequency": 1363,
+      "category": "semantic_dimension",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000096",
+      "label": "documentary",
+      "frequency": 1349,
+      "category": "style",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000097",
+      "label": "rape",
+      "frequency": 1336,
+      "category": "semantic_dimension",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000098",
+      "label": "nudity (full frontal)",
+      "frequency": 1335,
+      "category": "semantic_dimension",
+      "source_count": 2
+    },
+    {
+      "label_id": "label_000099",
+      "label": "plot twist",
+      "frequency": 1324,
+      "category": "semantic_dimension",
+      "source_count": 3
+    },
+    {
+      "label_id": "label_000100",
+      "label": "remake",
+      "frequency": 1309,
+      "category": "semantic_dimension",
+      "source_count": 2
+    }
+  ],
+  "validation": {
+    "json_valid": true,
+    "label_unique": true,
+    "normalized_label_duplicate_count": 0,
+    "no_transaction_status_or_user_behavior_source": true,
+    "no_known_person_name": true,
+    "input_hashes_unchanged": true
+  },
+  "input_hashes_before": {
+    "data/labels/llm_refinement_results/batch_0001_refined.json": "86bbe26892bfdbdb5bcd6c68598885c0ac8f9cab9734c581204df3fa044781a7",
+    "data/labels/llm_refinement_results/batch_0002_refined.json": "d152dcd763e3c2f2d92ceeb186b3604bac06684c46457ca18f3ed574181b146c",
+    "data/labels/llm_refinement_results/batch_0003_refined.json": "d83f083abaca16ec3a7a33bd93c6d3b347a0f0b14b309cbd185676cc8a56a6a9",
+    "data/labels/llm_refinement_results/batch_0004_refined.json": "1c6a7ba000bb7626bce428b8407c9b347d02aee6de2158b19288231d33cf0847",
+    "data/labels/llm_refinement_results/batch_0005_refined.json": "1fed95d43fe47341a30ce9ce6a21d7f11b5b34c99bf0d093a9cc44a3fc9eeeb5",
+    "data/labels/llm_refinement_results/batch_0006_refined.json": "65f65ff1a887cf3d5efefe016a5149f15f8409b8bdc1050413b7be9d6e23c869",
+    "data/labels/llm_refinement_results/batch_0007_refined.json": "9d764b344783aa6dae7a4b6afbd0963413fa2a714b89a33611a76bf76c39f1f1",
+    "data/labels/llm_refinement_results/batch_0008_refined.json": "1d6bb045486d51b2c7fe152b65079ab664a42c48d093bfb9b3124bca85980aa5",
+    "data/labels/llm_refinement_results/batch_0009_refined.json": "9a0f4fe4dfd9c669b768f64e97f4f89e5a6547b61fa0097804e2f0a0fbcb7715",
+    "data/labels/llm_refinement_results/batch_0010_refined.json": "218c73b95023f3bf8a8d8edacc3f7608b851ea2681eb412a4ac14f65f1fbd3c1",
+    "data/labels/llm_refinement_results/batch_0011_refined.json": "d1fd21b6727cc7461975f3c51ee9c17c493ffe6afdeb2df2739a09bffd351d0c",
+    "data/labels/llm_refinement_results/batch_0012_refined.json": "85f718511a82313b7c185ff7a4bccaffd914de4c86a83952224c22e35b9e92e5",
+    "data/labels/llm_refinement_results/batch_0013_refined.json": "edafae672bd90a29095565b816fc406c5a1effd5582fa6e8cc7ba41ba27e0ac1",
+    "data/labels/llm_refinement_results/batch_0014_refined.json": "ce9817d221fb22f7192003eac084fe246876c3093760e9b239ce06388265d739",
+    "data/labels/llm_refinement_results/batch_0015_refined.json": "7aadcc48d8abb5608ccd01229cdfbc067a945ab3c22c5b4c000847d13b44cd94",
+    "data/labels/llm_refinement_results/batch_0016_refined.json": "4c4698105d60ba20f743e5d0a36bc2ee0b5d301201e8b7a3a160a2ac7e669dc2",
+    "data/labels/llm_refinement_results/batch_0017_refined.json": "7a63a50cb36a8d87647990347ab1337c4ca3b3117c1fe9486be81bc519e08618",
+    "data/labels/llm_refinement_results/batch_0018_refined.json": "cd30b68da96597022f7bbee93b7250fc76088128643025f4a737dae092225111",
+    "data/labels/llm_refinement_results/batch_0019_refined.json": "b1b40103a05557866477840e5d84448ad5354bfb5f9ec8de3407ecf4874391c8",
+    "data/labels/llm_refinement_results/batch_0020_refined.json": "e0688f1300395d2f3b921ed59a376d98a50e732c18bcb8bf62b0aed707a15626"
+  },
+  "input_hashes_after": {
+    "data/labels/llm_refinement_results/batch_0001_refined.json": "86bbe26892bfdbdb5bcd6c68598885c0ac8f9cab9734c581204df3fa044781a7",
+    "data/labels/llm_refinement_results/batch_0002_refined.json": "d152dcd763e3c2f2d92ceeb186b3604bac06684c46457ca18f3ed574181b146c",
+    "data/labels/llm_refinement_results/batch_0003_refined.json": "d83f083abaca16ec3a7a33bd93c6d3b347a0f0b14b309cbd185676cc8a56a6a9",
+    "data/labels/llm_refinement_results/batch_0004_refined.json": "1c6a7ba000bb7626bce428b8407c9b347d02aee6de2158b19288231d33cf0847",
+    "data/labels/llm_refinement_results/batch_0005_refined.json": "1fed95d43fe47341a30ce9ce6a21d7f11b5b34c99bf0d093a9cc44a3fc9eeeb5",
+    "data/labels/llm_refinement_results/batch_0006_refined.json": "65f65ff1a887cf3d5efefe016a5149f15f8409b8bdc1050413b7be9d6e23c869",
+    "data/labels/llm_refinement_results/batch_0007_refined.json": "9d764b344783aa6dae7a4b6afbd0963413fa2a714b89a33611a76bf76c39f1f1",
+    "data/labels/llm_refinement_results/batch_0008_refined.json": "1d6bb045486d51b2c7fe152b65079ab664a42c48d093bfb9b3124bca85980aa5",
+    "data/labels/llm_refinement_results/batch_0009_refined.json": "9a0f4fe4dfd9c669b768f64e97f4f89e5a6547b61fa0097804e2f0a0fbcb7715",
+    "data/labels/llm_refinement_results/batch_0010_refined.json": "218c73b95023f3bf8a8d8edacc3f7608b851ea2681eb412a4ac14f65f1fbd3c1",
+    "data/labels/llm_refinement_results/batch_0011_refined.json": "d1fd21b6727cc7461975f3c51ee9c17c493ffe6afdeb2df2739a09bffd351d0c",
+    "data/labels/llm_refinement_results/batch_0012_refined.json": "85f718511a82313b7c185ff7a4bccaffd914de4c86a83952224c22e35b9e92e5",
+    "data/labels/llm_refinement_results/batch_0013_refined.json": "edafae672bd90a29095565b816fc406c5a1effd5582fa6e8cc7ba41ba27e0ac1",
+    "data/labels/llm_refinement_results/batch_0014_refined.json": "ce9817d221fb22f7192003eac084fe246876c3093760e9b239ce06388265d739",
+    "data/labels/llm_refinement_results/batch_0015_refined.json": "7aadcc48d8abb5608ccd01229cdfbc067a945ab3c22c5b4c000847d13b44cd94",
+    "data/labels/llm_refinement_results/batch_0016_refined.json": "4c4698105d60ba20f743e5d0a36bc2ee0b5d301201e8b7a3a160a2ac7e669dc2",
+    "data/labels/llm_refinement_results/batch_0017_refined.json": "7a63a50cb36a8d87647990347ab1337c4ca3b3117c1fe9486be81bc519e08618",
+    "data/labels/llm_refinement_results/batch_0018_refined.json": "cd30b68da96597022f7bbee93b7250fc76088128643025f4a737dae092225111",
+    "data/labels/llm_refinement_results/batch_0019_refined.json": "b1b40103a05557866477840e5d84448ad5354bfb5f9ec8de3407ecf4874391c8",
+    "data/labels/llm_refinement_results/batch_0020_refined.json": "e0688f1300395d2f3b921ed59a376d98a50e732c18bcb8bf62b0aed707a15626"
+  },
+  "output_file": "data/labels/movielens_label_pool_v1.json"
+}

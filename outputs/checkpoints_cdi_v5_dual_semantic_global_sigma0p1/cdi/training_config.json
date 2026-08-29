@@ -1,0 +1,53 @@
+{
+  "batch_size": 128,
+  "epochs": 3,
+  "margin": 0.2,
+  "encoder_lr": 2e-06,
+  "reshape_lr": 2e-05,
+  "lambda_sem384": 1.0,
+  "lambda_sem64": 1.0,
+  "semantic_temperature_384": 0.5,
+  "semantic_temperature_64": 0.5,
+  "embedding_dim": 64,
+  "precision": "int8",
+  "device_name": "FeFET2",
+  "device_variation_sigma": 0.1,
+  "max_grad_norm": 1.0,
+  "seed": 42,
+  "device": "cuda:0",
+  "data_path": "/home/lnx/RoCR_Reproduction_train/data/triplets/cdi_dblp_abstract_only_triplets_train.json",
+  "output_root": "/home/lnx/RoCR_Reproduction_train/outputs/checkpoints_cdi_v5_dual_semantic_global_sigma0p1",
+  "allow_overwrite": false,
+  "mode": "cdi",
+  "training_variant": "joint_cdi_dual_semantic_v5",
+  "sentence_encoder_frozen": false,
+  "teacher_sentence_encoder_frozen": true,
+  "anchor_dropout": 0.0,
+  "positive_dropout": 0.1,
+  "negative_dropout": 0.9,
+  "global_sigma": 0.1,
+  "retrieval_score": "raw_inner_product",
+  "retrieval_normalization": false,
+  "semantic384_distillation": true,
+  "semantic64_distillation": true,
+  "semantic_teacher": "frozen_pretrained_sentence_encoder_384d",
+  "semantic384_student": "trainable_sentence_encoder_384d",
+  "semantic64_student": "trainable_mlp_reshape_clean_64d_raw_inner_product",
+  "teacher_in_optimizer": false,
+  "optimizer_parameter_groups": {
+    "sentence_encoder": 2e-06,
+    "reshape_module": 2e-05
+  },
+  "gradient_clipping": {
+    "enabled": true,
+    "max_norm": 1.0,
+    "norm_type": 2.0
+  },
+  "dataset_path": "/home/lnx/RoCR_Reproduction_train/data/triplets/cdi_dblp_abstract_only_triplets_train.json",
+  "data_path_project_relative": "data/triplets/cdi_dblp_abstract_only_triplets_train.json",
+  "triplet_data_audit": {
+    "records": 36051,
+    "anchor_equals_positive_equals_negative_count": 36051,
+    "anchor_equals_positive_equals_negative_ratio": 1.0
+  }
+}

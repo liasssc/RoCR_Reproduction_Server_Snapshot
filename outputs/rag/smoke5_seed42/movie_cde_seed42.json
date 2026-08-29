@@ -1,0 +1,74 @@
+{
+  "mode": "cde",
+  "seed": 42,
+  "device_noise_seed": 42,
+  "retrieval_query_format": "movie_description_only",
+  "profile_embedding_type": "noisy",
+  "test_inputs": "data/lamp2/user_based/test_inputs.json",
+  "test_outputs": "data/lamp2/user_based/test_outputs.json",
+  "checkpoint": "outputs/checkpoints/cde/epoch_10.pt",
+  "metrics": {
+    "queries": 5,
+    "valid_predictions": 4,
+    "invalid_predictions": 1,
+    "accuracy": 0.0,
+    "macro_f1": 0.0
+  },
+  "results": [
+    {
+      "query_id": "120",
+      "gold_label": "twist ending",
+      "retrieved_profile_id": "1201",
+      "retrieved_tag": "action",
+      "retrieved_description": "At the height of the frontier era, a train races through the Rocky Mountains on a classified mission to a remote army post. But one by one the passengers are being murdered, and their only hope is the mysterious John Deakin, who's being transported to face trial for murder.",
+      "raw_output": "action",
+      "prediction": "action",
+      "valid_prediction": true,
+      "correct": false
+    },
+    {
+      "query_id": "121",
+      "gold_label": "twist ending",
+      "retrieved_profile_id": "1210",
+      "retrieved_tag": "thought-provoking",
+      "retrieved_description": "Set in the 22nd century, The Matrix tells the story of a computer hacker who joins a group of underground insurgents fighting the vast and powerful computers who now rule the earth.",
+      "raw_output": "The tag that this movie relates to is **thought-provoking**.\n\nThe movie",
+      "prediction": "thought-provoking",
+      "valid_prediction": true,
+      "correct": false
+    },
+    {
+      "query_id": "122",
+      "gold_label": "romance",
+      "retrieved_profile_id": "12212",
+      "retrieved_tag": "comedy",
+      "retrieved_description": "A true story about Frank Abagnale Jr. who, before his 19th birthday, successfully conned millions of dollars worth of checks as a Pan Am pilot, doctor, and legal prosecutor. An FBI agent makes it his mission to put him behind bars. But Frank not only eludes capture, he revels in the pursuit.",
+      "raw_output": "The tag for this movie is **romance**.\n\nThe movie is about a man",
+      "prediction": null,
+      "valid_prediction": false,
+      "correct": false
+    },
+    {
+      "query_id": "123",
+      "gold_label": "action",
+      "retrieved_profile_id": "12312",
+      "retrieved_tag": "comedy",
+      "retrieved_description": "A true story about Frank Abagnale Jr. who, before his 19th birthday, successfully conned millions of dollars worth of checks as a Pan Am pilot, doctor, and legal prosecutor. An FBI agent makes it his mission to put him behind bars. But Frank not only eludes capture, he revels in the pursuit.",
+      "raw_output": "fantasy",
+      "prediction": "fantasy",
+      "valid_prediction": true,
+      "correct": false
+    },
+    {
+      "query_id": "124",
+      "gold_label": "comedy",
+      "retrieved_profile_id": "12416",
+      "retrieved_tag": "action",
+      "retrieved_description": "Peter Parker is going through a major identity crisis. Burned out from being Spider-Man, he decides to shelve his superhero alter ego, which leaves the city suffering in the wake of carnage left by the evil Doc Ock. In the meantime, Parker still can't act on his feelings for Mary Jane Watson, a girl he's loved since childhood. A certain anger begins to brew in his best friend Harry Osborn as well...",
+      "raw_output": "True story\n\nThis movie is a true story about Frank Abagnale Jr.",
+      "prediction": "true story",
+      "valid_prediction": true,
+      "correct": false
+    }
+  ]
+}

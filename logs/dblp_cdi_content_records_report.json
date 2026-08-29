@@ -1,0 +1,12 @@
+{
+  "total_records": 5259858,
+  "valid_records": 4417015,
+  "skipped_empty_title": 0,
+  "skipped_empty_abstract": 842843,
+  "skipped_invalid_title": 0,
+  "skipped_invalid_abstract": 0,
+  "input_file_size_bytes": 20122850530,
+  "output_file_size_bytes": 4799800772,
+  "input_file": "data/raw/dblp/dblp_v14.json",
+  "output_file": "data/profile_candidate/dblp_cdi_content_records.json"
+}

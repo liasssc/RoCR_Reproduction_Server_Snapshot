@@ -1,0 +1,34 @@
+{
+  "source_counts": {
+    "amazon": 79982,
+    "movielens": 62423,
+    "dblp": 40000
+  },
+  "total_count": 182405,
+  "source_distribution": {
+    "amazon": 79982,
+    "movielens": 62423,
+    "dblp": 40000
+  },
+  "empty_content_count": 0,
+  "duplicate_profile_id": 0,
+  "json_validity_check": true,
+  "profile_id_continuity_check": true,
+  "validation": {
+    "json_valid": true,
+    "profile_id_continuous": true,
+    "duplicate_profile_id": 0,
+    "empty_content_count": 0,
+    "source_order_valid": true,
+    "source_distribution": {
+      "amazon": 79982,
+      "movielens": 62423,
+      "dblp": 40000
+    },
+    "schema_valid": true
+  },
+  "input_files_modified": false,
+  "cde_cdi_split_performed": false,
+  "label_extraction_performed": false,
+  "triplet_generated": false
+}

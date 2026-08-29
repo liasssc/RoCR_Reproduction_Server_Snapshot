@@ -1,0 +1,33 @@
+{
+  "movielens_count": 62423,
+  "dblp_count": 40000,
+  "total_count": 102423,
+  "random_seed": 20260805,
+  "merge_order": "concatenate MovieLens then DBLP, shuffle full combined list, then assign profile_id",
+  "profile_id_range": {
+    "first": "profile_000001",
+    "last": "profile_102423"
+  },
+  "source_distribution": {
+    "dblp": 40000,
+    "movielens": 62423
+  },
+  "empty_content_count": 0,
+  "duplicate_profile_id_count": 0,
+  "profile_id_continuous": true,
+  "json_valid": true,
+  "input_hashes_before": {
+    "data/profile_candidate/movielens_profile_candidate.json": "1a62522c29511eb150e7fbfb967f6bcae15de2ec723bb3e919aa9acbdb3fe6cd",
+    "data/profile_candidate/dblp_profile_candidate.json": "f9e5fed960f255bf30518cc50a1cef82c879df55a0c05d0411a97677aa3a7675"
+  },
+  "input_hashes_after": {
+    "data/profile_candidate/movielens_profile_candidate.json": "1a62522c29511eb150e7fbfb967f6bcae15de2ec723bb3e919aa9acbdb3fe6cd",
+    "data/profile_candidate/dblp_profile_candidate.json": "f9e5fed960f255bf30518cc50a1cef82c879df55a0c05d0411a97677aa3a7675"
+  },
+  "input_hashes_unchanged": true,
+  "original_source_id_preserved_in_metadata": true,
+  "label_generated": false,
+  "label_pool_generated": false,
+  "cde_cdi_generated": false,
+  "triplet_generated": false
+}

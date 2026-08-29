@@ -1,0 +1,132 @@
+{
+  "seed": 42,
+  "baseline_initialization_seed": 42,
+  "train_path": "data/profile_candidate/dblp_cdi_sampled_train.json",
+  "test_path": "data/profile_candidate/dblp_cdi_sampled_test.json",
+  "train_profiles": 100,
+  "test_queries": 5,
+  "train_test_overlap_count": 0,
+  "retrieval_score": "raw_inner_product",
+  "device_name": "FeFET2",
+  "device_variation_sigma_override": 0.1,
+  "checkpoint_root": "outputs/checkpoints_global_sigma0p1",
+  "cdi_checkpoint": "outputs/checkpoints_global_sigma0p1/cdi/epoch_10.pt",
+  "noise_configuration_by_model": {
+    "original": {
+      "device_name": "FeFET2",
+      "device_variation_sigma_override": 0.1,
+      "effective_device_variation_sigma": 0.1,
+      "noise_model": "global_uniform_sigma"
+    },
+    "cdi": {
+      "device_name": "FeFET2",
+      "device_variation_sigma_override": 0.1,
+      "effective_device_variation_sigma": 0.1,
+      "noise_model": "global_uniform_sigma"
+    }
+  },
+  "results": {
+    "original": {
+      "model": "Original",
+      "queries": 5,
+      "profiles": 100,
+      "matched": 1,
+      "mips_accuracy": 0.2,
+      "mean_clean_top1_top2_margin": 0.0003223389387130737,
+      "mean_reference_score_abs_change": 0.006973621249198913,
+      "query_results": [
+        {
+          "query_id": "0",
+          "reference_profile_id": "90",
+          "noisy_profile_id": "37",
+          "matched": false,
+          "reference_score_clean": 0.21487806737422943,
+          "reference_score_noisy": 0.20649483799934387
+        },
+        {
+          "query_id": "1",
+          "reference_profile_id": "37",
+          "noisy_profile_id": "37",
+          "matched": true,
+          "reference_score_clean": 0.21571524441242218,
+          "reference_score_noisy": 0.21498261392116547
+        },
+        {
+          "query_id": "2",
+          "reference_profile_id": "90",
+          "noisy_profile_id": "37",
+          "matched": false,
+          "reference_score_clean": 0.21789291501045227,
+          "reference_score_noisy": 0.20941363275051117
+        },
+        {
+          "query_id": "3",
+          "reference_profile_id": "90",
+          "noisy_profile_id": "37",
+          "matched": false,
+          "reference_score_clean": 0.21508708596229553,
+          "reference_score_noisy": 0.2064872831106186
+        },
+        {
+          "query_id": "4",
+          "reference_profile_id": "90",
+          "noisy_profile_id": "37",
+          "matched": false,
+          "reference_score_clean": 0.21346208453178406,
+          "reference_score_noisy": 0.2047889232635498
+        }
+      ]
+    },
+    "cdi": {
+      "model": "RoCR-CDI",
+      "queries": 5,
+      "profiles": 100,
+      "matched": 0,
+      "mips_accuracy": 0.0,
+      "mean_clean_top1_top2_margin": 1.7055869102478026e-05,
+      "mean_reference_score_abs_change": 0.0059092074632644655,
+      "query_results": [
+        {
+          "query_id": "0",
+          "reference_profile_id": "26",
+          "noisy_profile_id": "49",
+          "matched": false,
+          "reference_score_clean": 0.22669225931167603,
+          "reference_score_noisy": 0.2207280695438385
+        },
+        {
+          "query_id": "1",
+          "reference_profile_id": "26",
+          "noisy_profile_id": "49",
+          "matched": false,
+          "reference_score_clean": 0.22541075944900513,
+          "reference_score_noisy": 0.21950845420360565
+        },
+        {
+          "query_id": "2",
+          "reference_profile_id": "26",
+          "noisy_profile_id": "49",
+          "matched": false,
+          "reference_score_clean": 0.22528767585754395,
+          "reference_score_noisy": 0.21939629316329956
+        },
+        {
+          "query_id": "3",
+          "reference_profile_id": "26",
+          "noisy_profile_id": "49",
+          "matched": false,
+          "reference_score_clean": 0.2256360948085785,
+          "reference_score_noisy": 0.21971909701824188
+        },
+        {
+          "query_id": "4",
+          "reference_profile_id": "26",
+          "noisy_profile_id": "49",
+          "matched": false,
+          "reference_score_clean": 0.22491542994976044,
+          "reference_score_noisy": 0.2190442681312561
+        }
+      ]
+    }
+  }
+}

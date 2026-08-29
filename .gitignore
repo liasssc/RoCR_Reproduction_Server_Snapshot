@@ -1,0 +1,51 @@
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# IDE and macOS
+/.idea/
+/.vscode/
+.DS_Store
+._*
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Root-level virtual environments
+/.venv/
+/venv/
+/rocr_env/
+
+# Root-level datasets and pretrained weights
+/data/
+/models/
+/pretrained_models/
+
+# Checkpoints and binary artifacts
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+*.gguf
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.faiss
+
+# Archives
+*.tar
+*.tar.gz
+*.zip
+
+# Runtime caches
+.cache/
+huggingface/
+wandb/

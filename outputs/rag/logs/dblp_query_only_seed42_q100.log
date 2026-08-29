@@ -1,0 +1,16 @@
+Loading weights:   0%|          | 0/164 [00:00<?, ?it/s]Loading weights: 100%|██████████| 164/164 [00:00<00:00, 7911.51it/s]
+Gemma generation:   0%|          | 0/20 [00:00<?, ?it/s]Gemma generation:   5%|▌         | 1/20 [00:00<00:18,  1.03it/s]Gemma generation:  10%|█         | 2/20 [00:01<00:10,  1.66it/s]Gemma generation:  15%|█▌        | 3/20 [00:01<00:07,  2.35it/s]Gemma generation:  20%|██        | 4/20 [00:01<00:06,  2.57it/s]Gemma generation:  25%|██▌       | 5/20 [00:02<00:04,  3.05it/s]Gemma generation:  30%|███       | 6/20 [00:02<00:04,  3.45it/s]Gemma generation:  35%|███▌      | 7/20 [00:02<00:03,  3.37it/s]Gemma generation:  40%|████      | 8/20 [00:02<00:03,  3.42it/s]Gemma generation:  45%|████▌     | 9/20 [00:03<00:03,  3.35it/s]Gemma generation:  50%|█████     | 10/20 [00:03<00:02,  3.38it/s]Gemma generation:  55%|█████▌    | 11/20 [00:03<00:02,  3.47it/s]Gemma generation:  60%|██████    | 12/20 [00:04<00:02,  3.34it/s]Gemma generation:  65%|██████▌   | 13/20 [00:04<00:02,  3.10it/s]Gemma generation:  70%|███████   | 14/20 [00:04<00:01,  3.08it/s]Gemma generation:  75%|███████▌  | 15/20 [00:05<00:01,  3.13it/s]Gemma generation:  80%|████████  | 16/20 [00:05<00:01,  2.97it/s]Gemma generation:  85%|████████▌ | 17/20 [00:05<00:01,  2.99it/s]Gemma generation:  90%|█████████ | 18/20 [00:06<00:00,  3.15it/s]Gemma generation:  95%|█████████▌| 19/20 [00:06<00:00,  3.11it/s]Gemma generation: 100%|██████████| 20/20 [00:06<00:00,  3.17it/s]Gemma generation: 100%|██████████| 20/20 [00:06<00:00,  2.98it/s]
+{
+  "mode": "query_only",
+  "queries": 100,
+  "rouge1_fmeasure": 0.42532865946979315,
+  "rougeL_fmeasure": 0.35732562843375265,
+  "output": "/home/lnx/RoCR_Reproduction_train/outputs/rag/dblp_query_only_seed42_q100.json"
+}
+
+ALL MODES:
+ideal               ROUGE-1=0.142732  ROUGE-L=0.119907
+original            ROUGE-1=0.153684  ROUGE-L=0.137225
+frozen_cdi_clean    ROUGE-1=0.118705  ROUGE-L=0.100658
+frozen_cdi_noisy    ROUGE-1=0.121448  ROUGE-L=0.098007
+query_only          ROUGE-1=0.425329  ROUGE-L=0.357326

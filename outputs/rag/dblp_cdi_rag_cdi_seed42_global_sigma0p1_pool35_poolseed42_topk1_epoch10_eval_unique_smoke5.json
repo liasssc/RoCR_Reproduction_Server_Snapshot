@@ -1,0 +1,146 @@
+{
+  "mode": "cdi",
+  "seed": 42,
+  "baseline_initialization_seed": 42,
+  "train_path": "data/profile_candidate/dblp_cdi_abstract_only_train_eval_unique.json",
+  "test_path": "data/profile_candidate/dblp_cdi_abstract_only_test_eval_unique.json",
+  "train_profiles": 100,
+  "test_queries": 5,
+  "train_test_abstract_overlap_count": 0,
+  "checkpoint_root": "outputs/checkpoints_cdi_dblp_abstract_only_global_sigma0p1",
+  "checkpoint_epoch": 10,
+  "checkpoint": "outputs/checkpoints_cdi_dblp_abstract_only_global_sigma0p1/cdi/epoch_10.pt",
+  "checkpoint_config": {
+    "mode": "cdi",
+    "batch_size": 128,
+    "lr": 2e-05,
+    "epochs": 10,
+    "margin": 0.2,
+    "embedding_dim": 64,
+    "precision": "int8",
+    "device_name": "FeFET2",
+    "device_variation_sigma": 0.1,
+    "device": "cuda",
+    "seed": 42,
+    "data_path": "/home/lnx/RoCR_Reproduction_train/data/triplets/cdi_dblp_abstract_only_triplets_train.json",
+    "output_root": "/home/lnx/RoCR_Reproduction_train/outputs/checkpoints_cdi_dblp_abstract_only_global_sigma0p1",
+    "allow_overwrite": false,
+    "anchor_dropout": 0.0,
+    "positive_dropout": 0.1,
+    "negative_dropout": 0.9,
+    "dataset_path": "/home/lnx/RoCR_Reproduction_train/data/triplets/cdi_dblp_abstract_only_triplets_train.json"
+  },
+  "device_name": "FeFET2",
+  "device_variation_sigma_override": 0.1,
+  "effective_device_variation_sigma": 0.1,
+  "noise_model": "global_uniform_sigma",
+  "retrieval_score": "raw_inner_product",
+  "profile_embedding_type": "noisy",
+  "candidate_pool_size": 35,
+  "candidate_pool_seed": 42,
+  "candidate_pool_strategy": "per_query_deterministic_uniform_without_replacement",
+  "candidates_per_query": 35,
+  "top_k": 1,
+  "queries": 5,
+  "rouge1_fmeasure": 0.4016577207394363,
+  "rougeL_fmeasure": 0.4016577207394363,
+  "generation_config": {
+    "llm_path": "models/gemma-2b-it",
+    "batch_size": 5,
+    "max_new_tokens": 32,
+    "do_sample": false,
+    "chat_template": true
+  },
+  "results": [
+    {
+      "query_id": "0",
+      "gold_title": "Language Modelling as a Multi-Task Problem",
+      "retrieved_profile_id": "57",
+      "retrieved_title": "Combining Energy Saving Techniques in Data Centres using Model-Based Analysis.",
+      "retrieved_abstract": "Advanced power management and cooling techniques for data centres often co-exist as separate entities in current-day operation of data centres. This paper proposes to combine these techniques to achieve greater power savings. To this end, an existing theoretical thermal-aware model is integrated in an extensive simulation framework for data centres using power and performance models, which allows for a detailed study in power, performance and thermal metrics. The paper compares four distinct cases for studying the effect on these metrics: a data centre with (i) basic functionality; (ii) advanced cooling; (iii) advanced power management; and (iv) a combination thereof. The combined case shows a significant reduction in the energy consumption compared to the other cases while performance and thermal demands are kept intact. The combination of these techniques shows improvements in energy savings and shows it is meaningful to investigate further into smart combined energy saving techniques.",
+      "retrieved_profiles": [
+        {
+          "profile_id": "57",
+          "title": "Combining Energy Saving Techniques in Data Centres using Model-Based Analysis.",
+          "abstract": "Advanced power management and cooling techniques for data centres often co-exist as separate entities in current-day operation of data centres. This paper proposes to combine these techniques to achieve greater power savings. To this end, an existing theoretical thermal-aware model is integrated in an extensive simulation framework for data centres using power and performance models, which allows for a detailed study in power, performance and thermal metrics. The paper compares four distinct cases for studying the effect on these metrics: a data centre with (i) basic functionality; (ii) advanced cooling; (iii) advanced power management; and (iv) a combination thereof. The combined case shows a significant reduction in the energy consumption compared to the other cases while performance and thermal demands are kept intact. The combination of these techniques shows improvements in energy savings and shows it is meaningful to investigate further into smart combined energy saving techniques."
+        }
+      ],
+      "raw_output": "Title: Language Modelling as a Multi-Task Problem",
+      "prediction": "Language Modelling as a Multi-Task Problem",
+      "rouge1_fmeasure": 1.0,
+      "rougeL_fmeasure": 1.0
+    },
+    {
+      "query_id": "1",
+      "gold_title": "A Non-blocking Self-Organizing Linked List Algorithm",
+      "retrieved_profile_id": "13",
+      "retrieved_title": "A service engineering approach to inter-domain TMN system development",
+      "retrieved_abstract": "The deployment of service management systems in a multi-service environment opens a whole area of issues. Requirements for openness and reusability can be satisfied by following a service engineering approach where the service management functionality is decomposed to reusable service components. Such an approach that was based on TMN technology is presented in this paper and conclusions are drawn about the potential of other available technologies with regard to service management.",
+      "retrieved_profiles": [
+        {
+          "profile_id": "13",
+          "title": "A service engineering approach to inter-domain TMN system development",
+          "abstract": "The deployment of service management systems in a multi-service environment opens a whole area of issues. Requirements for openness and reusability can be satisfied by following a service engineering approach where the service management functionality is decomposed to reusable service components. Such an approach that was based on TMN technology is presented in this paper and conclusions are drawn about the potential of other available technologies with regard to service management."
+        }
+      ],
+      "raw_output": "Title: A non-blocking self-organizing linked list algorithm for linearizable search, insert and remove operations",
+      "prediction": "A non-blocking self-organizing linked list algorithm for linearizable search, insert and remove operations",
+      "rouge1_fmeasure": 0.6956521739130436,
+      "rougeL_fmeasure": 0.6956521739130436
+    },
+    {
+      "query_id": "2",
+      "gold_title": "A Graphical Model-Level Debugger For Heterogenous Reconfigurable Architectures",
+      "retrieved_profile_id": "13",
+      "retrieved_title": "A service engineering approach to inter-domain TMN system development",
+      "retrieved_abstract": "The deployment of service management systems in a multi-service environment opens a whole area of issues. Requirements for openness and reusability can be satisfied by following a service engineering approach where the service management functionality is decomposed to reusable service components. Such an approach that was based on TMN technology is presented in this paper and conclusions are drawn about the potential of other available technologies with regard to service management.",
+      "retrieved_profiles": [
+        {
+          "profile_id": "13",
+          "title": "A service engineering approach to inter-domain TMN system development",
+          "abstract": "The deployment of service management systems in a multi-service environment opens a whole area of issues. Requirements for openness and reusability can be satisfied by following a service engineering approach where the service management functionality is decomposed to reusable service components. Such an approach that was based on TMN technology is presented in this paper and conclusions are drawn about the potential of other available technologies with regard to service management."
+        }
+      ],
+      "raw_output": "Title: A service engineering approach to inter-domain TMN system development",
+      "prediction": "A service engineering approach to inter-domain TMN system development",
+      "rouge1_fmeasure": 0.10526315789473685,
+      "rougeL_fmeasure": 0.10526315789473685
+    },
+    {
+      "query_id": "3",
+      "gold_title": "Autonomous component carrier selection: interference management in local area environments for LTE-advanced",
+      "retrieved_profile_id": "32",
+      "retrieved_title": "Extracting Information from Gene Coexpression Networks of Rhizobium leguminosarum .",
+      "retrieved_abstract": "Nitrogen uptake in legumes is facilitated by bacteria such as . For this bacterium, gene expression data are available, but functional gene annotation is less well developed than for other model organisms. More annotations could lead to a better understanding of the pathways for growth, plant colonization, and nitrogen fixation in . In this study, we present a pipeline that combines novel scores from gene coexpression network analysis in a principled way to identify the genes that are associated with certain growth conditions or highly coexpressed with a predefined set of genes of interest. This association may lead to putative functional annotation or to a prioritized list of genes for further study.",
+      "retrieved_profiles": [
+        {
+          "profile_id": "32",
+          "title": "Extracting Information from Gene Coexpression Networks of Rhizobium leguminosarum .",
+          "abstract": "Nitrogen uptake in legumes is facilitated by bacteria such as . For this bacterium, gene expression data are available, but functional gene annotation is less well developed than for other model organisms. More annotations could lead to a better understanding of the pathways for growth, plant colonization, and nitrogen fixation in . In this study, we present a pipeline that combines novel scores from gene coexpression network analysis in a principled way to identify the genes that are associated with certain growth conditions or highly coexpressed with a predefined set of genes of interest. This association may lead to putative functional annotation or to a prioritized list of genes for further study."
+        }
+      ],
+      "raw_output": "Sure, here is the predicted title:\n\n**Extracting Information from Gene Coexpression Networks of LTE-Advanced**",
+      "prediction": "Sure, here is the predicted title:\n\n**Extracting Information from Gene Coexpression Networks of LTE-Advanced**",
+      "rouge1_fmeasure": 0.14285714285714288,
+      "rougeL_fmeasure": 0.14285714285714288
+    },
+    {
+      "query_id": "4",
+      "gold_title": "A two-level method of production planning and scheduling for bi-objective reentrant hybrid flow shops.",
+      "retrieved_profile_id": "81",
+      "retrieved_title": "Improving the agility of employees through enterprise social media: The mediating role of psychological conditions.",
+      "retrieved_abstract": "•This study provides a comprehensive understanding of whether and how ESM usage is positively associated with agility performance.•This study applies Kahn’s framework to investigate the mediating effects of psychological conditions.•This study contributes to the ESM literature by incorporating Kahn’s framework to address psychological conditions to realize the value of ESM.",
+      "retrieved_profiles": [
+        {
+          "profile_id": "81",
+          "title": "Improving the agility of employees through enterprise social media: The mediating role of psychological conditions.",
+          "abstract": "•This study provides a comprehensive understanding of whether and how ESM usage is positively associated with agility performance.•This study applies Kahn’s framework to investigate the mediating effects of psychological conditions.•This study contributes to the ESM literature by incorporating Kahn’s framework to address psychological conditions to realize the value of ESM."
+        }
+      ],
+      "raw_output": "Improving the agility of employees through enterprise social media: The mediating role of psychological conditions.",
+      "prediction": "Improving the agility of employees through enterprise social media: The mediating role of psychological conditions.",
+      "rouge1_fmeasure": 0.06451612903225808,
+      "rougeL_fmeasure": 0.06451612903225808
+    }
+  ]
+}

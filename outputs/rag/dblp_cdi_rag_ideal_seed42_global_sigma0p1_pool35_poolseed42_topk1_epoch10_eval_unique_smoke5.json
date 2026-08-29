@@ -1,0 +1,127 @@
+{
+  "mode": "ideal",
+  "seed": 42,
+  "baseline_initialization_seed": 42,
+  "train_path": "data/profile_candidate/dblp_cdi_abstract_only_train_eval_unique.json",
+  "test_path": "data/profile_candidate/dblp_cdi_abstract_only_test_eval_unique.json",
+  "train_profiles": 100,
+  "test_queries": 5,
+  "train_test_abstract_overlap_count": 0,
+  "checkpoint_root": "outputs/checkpoints_global_sigma0p1",
+  "checkpoint_epoch": 10,
+  "checkpoint": null,
+  "checkpoint_config": null,
+  "device_name": "FeFET2",
+  "device_variation_sigma_override": 0.1,
+  "effective_device_variation_sigma": 0.1,
+  "noise_model": "global_uniform_sigma",
+  "retrieval_score": "raw_inner_product",
+  "profile_embedding_type": "clean",
+  "candidate_pool_size": 35,
+  "candidate_pool_seed": 42,
+  "candidate_pool_strategy": "per_query_deterministic_uniform_without_replacement",
+  "candidates_per_query": 35,
+  "top_k": 1,
+  "queries": 5,
+  "rouge1_fmeasure": 0.10925693970580448,
+  "rougeL_fmeasure": 0.0954638362575286,
+  "generation_config": {
+    "llm_path": "models/gemma-2b-it",
+    "batch_size": 5,
+    "max_new_tokens": 32,
+    "do_sample": false,
+    "chat_template": true
+  },
+  "results": [
+    {
+      "query_id": "0",
+      "gold_title": "Language Modelling as a Multi-Task Problem",
+      "retrieved_profile_id": "90",
+      "retrieved_title": "A 2.5GHz 2.2mW/25µW on/off-state power 2psrms-long-term-jitter digital clock multiplier with 3-reference-cycles power-on time",
+      "retrieved_abstract": "Modern mobile platforms utilize power cycling to lower power dissipation and increase battery life. By turning off the circuits that are not in use, power cycling provides a viable means to make power dissipation proportional to workload, hence achieving energy proportional operation. The effectiveness of this approach is governed by the turn on/off times, off-state power dissipation, and energy overhead due to power-cycling. Ideally, the circuits must turn on/off in zero time, consume no off-state power, and incur minimal energy overhead during on-to-off and off-to-on transitions. Conventional clock multipliers implemented using phase-locked loops (PLLs) present the biggest bottleneck in achieving these performance goals due to their long locking times. Even if the PLL is frequency locked, the slow phase acquisition process limits the power-on time [1-2]. Techniques such as dynamic phase-error compensation [3], edge-missing compensation [4], and hybrid PLLs [5] improve the phase acquisition time to at best few hundred reference cycles. However, such improvements are inadequate to make best use of power-cycling. Multiplying injection-locked oscillators (MILO) are shown to lock faster than PLLs, but suffer from conflicting requirements on injection strength to simultaneously achieve low jitter and fast locking. Increasing the injection strength extends lock range and reduces locking time, but severely degrades the deterministic jitter performance [6]. In view of these drawbacks, we propose a highly digital clock multiplier that seeks to achieve low jitter, fast locking, and near-zero off-state power. By using a highly scalable digital architecture with accurate frequency presetting and instantaneous phase acquisition, the prototype 8×/16× clock multiplier achieves 10ns (3 reference cycles) power-on time, 2psrms long-term absolute jitter, less than 25μW off-state power, 12pJ energy overhead for on/off transition, and 2.2mW on-state - ower at 2.5GHz output frequency.",
+      "retrieved_profiles": [
+        {
+          "profile_id": "90",
+          "title": "A 2.5GHz 2.2mW/25µW on/off-state power 2psrms-long-term-jitter digital clock multiplier with 3-reference-cycles power-on time",
+          "abstract": "Modern mobile platforms utilize power cycling to lower power dissipation and increase battery life. By turning off the circuits that are not in use, power cycling provides a viable means to make power dissipation proportional to workload, hence achieving energy proportional operation. The effectiveness of this approach is governed by the turn on/off times, off-state power dissipation, and energy overhead due to power-cycling. Ideally, the circuits must turn on/off in zero time, consume no off-state power, and incur minimal energy overhead during on-to-off and off-to-on transitions. Conventional clock multipliers implemented using phase-locked loops (PLLs) present the biggest bottleneck in achieving these performance goals due to their long locking times. Even if the PLL is frequency locked, the slow phase acquisition process limits the power-on time [1-2]. Techniques such as dynamic phase-error compensation [3], edge-missing compensation [4], and hybrid PLLs [5] improve the phase acquisition time to at best few hundred reference cycles. However, such improvements are inadequate to make best use of power-cycling. Multiplying injection-locked oscillators (MILO) are shown to lock faster than PLLs, but suffer from conflicting requirements on injection strength to simultaneously achieve low jitter and fast locking. Increasing the injection strength extends lock range and reduces locking time, but severely degrades the deterministic jitter performance [6]. In view of these drawbacks, we propose a highly digital clock multiplier that seeks to achieve low jitter, fast locking, and near-zero off-state power. By using a highly scalable digital architecture with accurate frequency presetting and instantaneous phase acquisition, the prototype 8×/16× clock multiplier achieves 10ns (3 reference cycles) power-on time, 2psrms long-term absolute jitter, less than 25μW off-state power, 12pJ energy overhead for on/off transition, and 2.2mW on-state - ower at 2.5GHz output frequency."
+        }
+      ],
+      "raw_output": "Sure, here is the predicted title:\n\nA 2.5GHz 2.2mW/25µW on/off-state power ",
+      "prediction": "Sure, here is the predicted title:\n\nA 2.5GHz 2.2mW/25µW on/off-state power",
+      "rouge1_fmeasure": 0.08333333333333333,
+      "rougeL_fmeasure": 0.08333333333333333
+    },
+    {
+      "query_id": "1",
+      "gold_title": "A Non-blocking Self-Organizing Linked List Algorithm",
+      "retrieved_profile_id": "19",
+      "retrieved_title": "The moderating effects of psychological reactance and product involvement on online shopping recommendation mechanisms based on a causal map",
+      "retrieved_abstract": "The use of the Internet in the daily activities of individuals and firms has become entrenched, and online shopping has become commonplace. However, debates about how online shopping recommendation mechanisms (OREMs) should be designed have not been completely resolved. The challenge with traditional online shopping recommendation mechanisms (TR-OREMs) is that they focus too much on quantitative factors. Thus, they ignore causal interrelationships with qualitative factors that are believed to significantly impact quantitative factors. Considering only quantitative factors and ignoring qualitative ones likely distorts the final recommendation results. Another problem with TR-OREMs is that they ignore the perceived psychological reactance of consumers against the recommended products. Such consumer reactance may be reduced when the causal interrelationships among all the quantitative and qualitative factors are analyzed and incorporated properly into the OREM. To overcome these problems, we propose a causal map - online shopping recommendation mechanisms (CM-OREMs) based on a causal map. We analyzed possible causal relationships among quantitative and qualitative factors and incorporated them in the recommendation process to reduce consumer reactance against the recommendation results. Furthermore, an elaboration likelihood model (ELM) was used to build hypotheses about how the online shopping behavior of consumers is affected by OREMs based on the proposed causal map. Specifically, the performance of the proposed OREM was empirically analyzed by gathering experiment data from qualified respondents who were asked to refer to the proposed OREM before making purchasing decisions via mobile phones. Statistical results showed that the proposed OREMs could enhance consumer decision satisfaction, decision confidence, and attitude toward the recommended products. It could also positively affect consumer purchasing intentions. The OREM had a greater effect on the high-reactance group of participants than on the low-reactance group as well as on a high-involvement product versus a low-involvement product.",
+      "retrieved_profiles": [
+        {
+          "profile_id": "19",
+          "title": "The moderating effects of psychological reactance and product involvement on online shopping recommendation mechanisms based on a causal map",
+          "abstract": "The use of the Internet in the daily activities of individuals and firms has become entrenched, and online shopping has become commonplace. However, debates about how online shopping recommendation mechanisms (OREMs) should be designed have not been completely resolved. The challenge with traditional online shopping recommendation mechanisms (TR-OREMs) is that they focus too much on quantitative factors. Thus, they ignore causal interrelationships with qualitative factors that are believed to significantly impact quantitative factors. Considering only quantitative factors and ignoring qualitative ones likely distorts the final recommendation results. Another problem with TR-OREMs is that they ignore the perceived psychological reactance of consumers against the recommended products. Such consumer reactance may be reduced when the causal interrelationships among all the quantitative and qualitative factors are analyzed and incorporated properly into the OREM. To overcome these problems, we propose a causal map - online shopping recommendation mechanisms (CM-OREMs) based on a causal map. We analyzed possible causal relationships among quantitative and qualitative factors and incorporated them in the recommendation process to reduce consumer reactance against the recommendation results. Furthermore, an elaboration likelihood model (ELM) was used to build hypotheses about how the online shopping behavior of consumers is affected by OREMs based on the proposed causal map. Specifically, the performance of the proposed OREM was empirically analyzed by gathering experiment data from qualified respondents who were asked to refer to the proposed OREM before making purchasing decisions via mobile phones. Statistical results showed that the proposed OREMs could enhance consumer decision satisfaction, decision confidence, and attitude toward the recommended products. It could also positively affect consumer purchasing intentions. The OREM had a greater effect on the high-reactance group of participants than on the low-reactance group as well as on a high-involvement product versus a low-involvement product."
+        }
+      ],
+      "raw_output": "The predicted title is: The moderating effects of psychological reactance and product involvement on online shopping recommendation mechanisms based on a causal map",
+      "prediction": "The predicted title is: The moderating effects of psychological reactance and product involvement on online shopping recommendation mechanisms based on a causal map",
+      "rouge1_fmeasure": 0.06451612903225806,
+      "rougeL_fmeasure": 0.06451612903225806
+    },
+    {
+      "query_id": "2",
+      "gold_title": "A Graphical Model-Level Debugger For Heterogenous Reconfigurable Architectures",
+      "retrieved_profile_id": "37",
+      "retrieved_title": "Stabilization of a Boussinesq system with generalized damping.",
+      "retrieved_abstract": "A family of Boussinesq systems was proposed by J. L. Bona, M. Chen and J.-C. Saut to describe the two-way propagation of small amplitude gravity waves on the surface of water in a canal. Our work considers a class of these Boussinesq systems which couples two Benjamin–Bona–Mahony with periodic boundary conditions. We study the stability properties of the resulting system when generalized damping operators are introduced in each equation. By means of spectral analysis and Fourier expansion, we prove that the solutions of the linearized system decay uniformly or not to zero, depending on the parameters of the damping operators. In the uniform decay case, we show that the same property holds for the nonlinear system.",
+      "retrieved_profiles": [
+        {
+          "profile_id": "37",
+          "title": "Stabilization of a Boussinesq system with generalized damping.",
+          "abstract": "A family of Boussinesq systems was proposed by J. L. Bona, M. Chen and J.-C. Saut to describe the two-way propagation of small amplitude gravity waves on the surface of water in a canal. Our work considers a class of these Boussinesq systems which couples two Benjamin–Bona–Mahony with periodic boundary conditions. We study the stability properties of the resulting system when generalized damping operators are introduced in each equation. By means of spectral analysis and Fourier expansion, we prove that the solutions of the linearized system decay uniformly or not to zero, depending on the parameters of the damping operators. In the uniform decay case, we show that the same property holds for the nonlinear system."
+        }
+      ],
+      "raw_output": "Title: Stabilization of a Boussinesq system with generalized damping.",
+      "prediction": "Stabilization of a Boussinesq system with generalized damping.",
+      "rouge1_fmeasure": 0.11764705882352941,
+      "rougeL_fmeasure": 0.11764705882352941
+    },
+    {
+      "query_id": "3",
+      "gold_title": "Autonomous component carrier selection: interference management in local area environments for LTE-advanced",
+      "retrieved_profile_id": "32",
+      "retrieved_title": "Extracting Information from Gene Coexpression Networks of Rhizobium leguminosarum .",
+      "retrieved_abstract": "Nitrogen uptake in legumes is facilitated by bacteria such as . For this bacterium, gene expression data are available, but functional gene annotation is less well developed than for other model organisms. More annotations could lead to a better understanding of the pathways for growth, plant colonization, and nitrogen fixation in . In this study, we present a pipeline that combines novel scores from gene coexpression network analysis in a principled way to identify the genes that are associated with certain growth conditions or highly coexpressed with a predefined set of genes of interest. This association may lead to putative functional annotation or to a prioritized list of genes for further study.",
+      "retrieved_profiles": [
+        {
+          "profile_id": "32",
+          "title": "Extracting Information from Gene Coexpression Networks of Rhizobium leguminosarum .",
+          "abstract": "Nitrogen uptake in legumes is facilitated by bacteria such as . For this bacterium, gene expression data are available, but functional gene annotation is less well developed than for other model organisms. More annotations could lead to a better understanding of the pathways for growth, plant colonization, and nitrogen fixation in . In this study, we present a pipeline that combines novel scores from gene coexpression network analysis in a principled way to identify the genes that are associated with certain growth conditions or highly coexpressed with a predefined set of genes of interest. This association may lead to putative functional annotation or to a prioritized list of genes for further study."
+        }
+      ],
+      "raw_output": "Sure, here is the predicted title:\n\nExtracting Information from Gene Coexpression Networks of LTE-Advanced",
+      "prediction": "Sure, here is the predicted title:\n\nExtracting Information from Gene Coexpression Networks of LTE-Advanced",
+      "rouge1_fmeasure": 0.14285714285714288,
+      "rougeL_fmeasure": 0.14285714285714288
+    },
+    {
+      "query_id": "4",
+      "gold_title": "A two-level method of production planning and scheduling for bi-objective reentrant hybrid flow shops.",
+      "retrieved_profile_id": "37",
+      "retrieved_title": "Stabilization of a Boussinesq system with generalized damping.",
+      "retrieved_abstract": "A family of Boussinesq systems was proposed by J. L. Bona, M. Chen and J.-C. Saut to describe the two-way propagation of small amplitude gravity waves on the surface of water in a canal. Our work considers a class of these Boussinesq systems which couples two Benjamin–Bona–Mahony with periodic boundary conditions. We study the stability properties of the resulting system when generalized damping operators are introduced in each equation. By means of spectral analysis and Fourier expansion, we prove that the solutions of the linearized system decay uniformly or not to zero, depending on the parameters of the damping operators. In the uniform decay case, we show that the same property holds for the nonlinear system.",
+      "retrieved_profiles": [
+        {
+          "profile_id": "37",
+          "title": "Stabilization of a Boussinesq system with generalized damping.",
+          "abstract": "A family of Boussinesq systems was proposed by J. L. Bona, M. Chen and J.-C. Saut to describe the two-way propagation of small amplitude gravity waves on the surface of water in a canal. Our work considers a class of these Boussinesq systems which couples two Benjamin–Bona–Mahony with periodic boundary conditions. We study the stability properties of the resulting system when generalized damping operators are introduced in each equation. By means of spectral analysis and Fourier expansion, we prove that the solutions of the linearized system decay uniformly or not to zero, depending on the parameters of the damping operators. In the uniform decay case, we show that the same property holds for the nonlinear system."
+        }
+      ],
+      "raw_output": "Sure, the predicted title is:\n\n**Stabilization of a Boussinesq system with generalized damping**",
+      "prediction": "Sure, the predicted title is:\n\n**Stabilization of a Boussinesq system with generalized damping**",
+      "rouge1_fmeasure": 0.13793103448275862,
+      "rougeL_fmeasure": 0.06896551724137931
+    }
+  ]
+}

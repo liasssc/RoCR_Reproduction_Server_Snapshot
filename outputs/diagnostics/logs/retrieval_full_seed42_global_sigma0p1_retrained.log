@@ -1,0 +1,205 @@
+This model was created with Sentence Transformers version 5.7.0, but you're using version 5.6.0. Consider updating to the latest version to avoid potential issues.
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 9344.26it/s]
+/home/lnx/RoCR_Reproduction_train/src/models/rocr_model.py:47: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  input_dim = self.sentence_encoder.get_sentence_embedding_dimension()
+The `tokenize` method is deprecated, please use `preprocess` instead.
+This model was created with Sentence Transformers version 5.7.0, but you're using version 5.6.0. Consider updating to the latest version to avoid potential issues.
+[baseline_clean] 50/870 queries
+[baseline_clean] 100/870 queries
+[baseline_clean] 150/870 queries
+[baseline_clean] 200/870 queries
+[baseline_clean] 250/870 queries
+[baseline_clean] 300/870 queries
+[baseline_clean] 350/870 queries
+[baseline_clean] 400/870 queries
+[baseline_clean] 450/870 queries
+[baseline_clean] 500/870 queries
+[baseline_clean] 550/870 queries
+[baseline_clean] 600/870 queries
+[baseline_clean] 650/870 queries
+[baseline_clean] 700/870 queries
+[baseline_clean] 750/870 queries
+[baseline_clean] 800/870 queries
+[baseline_clean] 850/870 queries
+[baseline_clean] 870/870 queries
+[baseline_noisy] 50/870 queries
+[baseline_noisy] 100/870 queries
+[baseline_noisy] 150/870 queries
+[baseline_noisy] 200/870 queries
+[baseline_noisy] 250/870 queries
+[baseline_noisy] 300/870 queries
+[baseline_noisy] 350/870 queries
+[baseline_noisy] 400/870 queries
+[baseline_noisy] 450/870 queries
+[baseline_noisy] 500/870 queries
+[baseline_noisy] 550/870 queries
+[baseline_noisy] 600/870 queries
+[baseline_noisy] 650/870 queries
+[baseline_noisy] 700/870 queries
+[baseline_noisy] 750/870 queries
+[baseline_noisy] 800/870 queries
+[baseline_noisy] 850/870 queries
+[baseline_noisy] 870/870 queries
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 8786.12it/s]
+/home/lnx/RoCR_Reproduction_train/src/models/rocr_model.py:47: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  input_dim = self.sentence_encoder.get_sentence_embedding_dimension()
+This model was created with Sentence Transformers version 5.7.0, but you're using version 5.6.0. Consider updating to the latest version to avoid potential issues.
+[cde_clean] 50/870 queries
+[cde_clean] 100/870 queries
+[cde_clean] 150/870 queries
+[cde_clean] 200/870 queries
+[cde_clean] 250/870 queries
+[cde_clean] 300/870 queries
+[cde_clean] 350/870 queries
+[cde_clean] 400/870 queries
+[cde_clean] 450/870 queries
+[cde_clean] 500/870 queries
+[cde_clean] 550/870 queries
+[cde_clean] 600/870 queries
+[cde_clean] 650/870 queries
+[cde_clean] 700/870 queries
+[cde_clean] 750/870 queries
+[cde_clean] 800/870 queries
+[cde_clean] 850/870 queries
+[cde_clean] 870/870 queries
+[cde_noisy] 50/870 queries
+[cde_noisy] 100/870 queries
+[cde_noisy] 150/870 queries
+[cde_noisy] 200/870 queries
+[cde_noisy] 250/870 queries
+[cde_noisy] 300/870 queries
+[cde_noisy] 350/870 queries
+[cde_noisy] 400/870 queries
+[cde_noisy] 450/870 queries
+[cde_noisy] 500/870 queries
+[cde_noisy] 550/870 queries
+[cde_noisy] 600/870 queries
+[cde_noisy] 650/870 queries
+[cde_noisy] 700/870 queries
+[cde_noisy] 750/870 queries
+[cde_noisy] 800/870 queries
+[cde_noisy] 850/870 queries
+[cde_noisy] 870/870 queries
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 8587.54it/s]
+/home/lnx/RoCR_Reproduction_train/src/models/rocr_model.py:47: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  input_dim = self.sentence_encoder.get_sentence_embedding_dimension()
+[cdi_clean] 50/870 queries
+[cdi_clean] 100/870 queries
+[cdi_clean] 150/870 queries
+[cdi_clean] 200/870 queries
+[cdi_clean] 250/870 queries
+[cdi_clean] 300/870 queries
+[cdi_clean] 350/870 queries
+[cdi_clean] 400/870 queries
+[cdi_clean] 450/870 queries
+[cdi_clean] 500/870 queries
+[cdi_clean] 550/870 queries
+[cdi_clean] 600/870 queries
+[cdi_clean] 650/870 queries
+[cdi_clean] 700/870 queries
+[cdi_clean] 750/870 queries
+[cdi_clean] 800/870 queries
+[cdi_clean] 850/870 queries
+[cdi_clean] 870/870 queries
+[cdi_noisy] 50/870 queries
+[cdi_noisy] 100/870 queries
+[cdi_noisy] 150/870 queries
+[cdi_noisy] 200/870 queries
+[cdi_noisy] 250/870 queries
+[cdi_noisy] 300/870 queries
+[cdi_noisy] 350/870 queries
+[cdi_noisy] 400/870 queries
+[cdi_noisy] 450/870 queries
+[cdi_noisy] 500/870 queries
+[cdi_noisy] 550/870 queries
+[cdi_noisy] 600/870 queries
+[cdi_noisy] 650/870 queries
+[cdi_noisy] 700/870 queries
+[cdi_noisy] 750/870 queries
+[cdi_noisy] 800/870 queries
+[cdi_noisy] 850/870 queries
+[cdi_noisy] 870/870 queries
+{
+  "conditions": {
+    "baseline_clean": {
+      "queries": 870,
+      "retrieved_tag_equals_gold_count": 212,
+      "retrieved_tag_equals_gold_rate": 0.24367816091954023
+    },
+    "baseline_noisy": {
+      "queries": 870,
+      "retrieved_tag_equals_gold_count": 206,
+      "retrieved_tag_equals_gold_rate": 0.2367816091954023
+    },
+    "cde_clean": {
+      "queries": 870,
+      "retrieved_tag_equals_gold_count": 253,
+      "retrieved_tag_equals_gold_rate": 0.2908045977011494
+    },
+    "cde_noisy": {
+      "queries": 870,
+      "retrieved_tag_equals_gold_count": 258,
+      "retrieved_tag_equals_gold_rate": 0.296551724137931
+    },
+    "cdi_clean": {
+      "queries": 870,
+      "retrieved_tag_equals_gold_count": 204,
+      "retrieved_tag_equals_gold_rate": 0.23448275862068965
+    },
+    "cdi_noisy": {
+      "queries": 870,
+      "retrieved_tag_equals_gold_count": 197,
+      "retrieved_tag_equals_gold_rate": 0.2264367816091954
+    }
+  },
+  "noise_comparisons": {
+    "baseline_noisy_vs_clean": {
+      "queries": 870,
+      "same_retrieved_profile_count": 223,
+      "same_retrieved_profile_rate": 0.25632183908045975,
+      "same_retrieved_tag_count": 394,
+      "same_retrieved_tag_rate": 0.4528735632183908,
+      "noisy_improved_count": 80,
+      "noisy_harmed_count": 86
+    },
+    "cde_noisy_vs_clean": {
+      "queries": 870,
+      "same_retrieved_profile_count": 792,
+      "same_retrieved_profile_rate": 0.9103448275862069,
+      "same_retrieved_tag_count": 812,
+      "same_retrieved_tag_rate": 0.9333333333333333,
+      "noisy_improved_count": 19,
+      "noisy_harmed_count": 14
+    },
+    "cdi_noisy_vs_clean": {
+      "queries": 870,
+      "same_retrieved_profile_count": 237,
+      "same_retrieved_profile_rate": 0.27241379310344827,
+      "same_retrieved_tag_count": 369,
+      "same_retrieved_tag_rate": 0.4241379310344828,
+      "noisy_improved_count": 83,
+      "noisy_harmed_count": 90
+    }
+  },
+  "trained_clean_comparisons": {
+    "cde_clean_vs_baseline_clean": {
+      "queries": 870,
+      "same_retrieved_profile_count": 59,
+      "same_retrieved_profile_rate": 0.067816091954023,
+      "same_retrieved_tag_count": 256,
+      "same_retrieved_tag_rate": 0.2942528735632184,
+      "trained_model_improved_count": 144,
+      "trained_model_harmed_count": 103
+    },
+    "cdi_clean_vs_baseline_clean": {
+      "queries": 870,
+      "same_retrieved_profile_count": 74,
+      "same_retrieved_profile_rate": 0.08505747126436781,
+      "same_retrieved_tag_count": 224,
+      "same_retrieved_tag_rate": 0.2574712643678161,
+      "trained_model_improved_count": 116,
+      "trained_model_harmed_count": 124
+    }
+  },
+  "output": "/home/lnx/RoCR_Reproduction_train/outputs/diagnostics/rocr_retrieval_seed42_global_sigma0p1_retrained_global_sigma0p1.json"
+}

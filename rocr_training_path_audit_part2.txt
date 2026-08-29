@@ -1,0 +1,603 @@
+===== STRICT TRAINING CONSTANTS =====
+50:ANCHOR_DROPOUT = 0.0
+51:POSITIVE_DROPOUT = 0.1
+52:NEGATIVE_DROPOUT = 0.0
+71:ALPHA_CLEAN = 0.2
+72:LAMBDA_RECON = 0.1
+74:MARGIN = 1.0
+190:                "anchor_dropout": ANCHOR_DROPOUT,
+191:                "positive_dropout": POSITIVE_DROPOUT,
+192:                "negative_dropout": NEGATIVE_DROPOUT,
+198:                "alpha_clean": ALPHA_CLEAN,
+199:                "lambda_recon": LAMBDA_RECON,
+200:                "margin": MARGIN
+275:        margin=MARGIN,
+317:                dropout_rate=ANCHOR_DROPOUT,
+325:                dropout_rate=POSITIVE_DROPOUT,
+333:                dropout_rate=NEGATIVE_DROPOUT,
+359:                clean_margin_value = clean_ap - clean_an + MARGIN
+360:                noisy_margin_value = noisy_ap - noisy_an + MARGIN
+386:                ALPHA_CLEAN * clean_triplet_loss
+388:                LAMBDA_RECON * recon_loss
+===== STRICT BRANCH FORWARD CALLS =====
+        precision=CIM_CONFIG["precision"]
+    )
+
+    model.to(DEVICE)
+    model.train()
+
+    print(f"Device: {DEVICE}")
+    print(f"CiM config: {CIM_CONFIG}")
+
+    optimizer = torch.optim.AdamW(
+        model.parameters(),
+        lr=LEARNING_RATE
+    )
+
+    triplet_loss_fn = TripletMarginLoss(
+        margin=MARGIN,
+        p=2
+    )
+
+    history = []
+
+    print("Start end-to-end noise-aware training...")
+
+    for epoch in range(EPOCHS):
+
+        total_loss = 0.0
+        total_noisy_triplet = 0.0
+        total_clean_triplet = 0.0
+        total_recon = 0.0
+
+        for step, batch in enumerate(dataloader):
+
+            anchor_inputs = tokenize_texts(
+                tokenizer,
+                batch["anchor"],
+                DEVICE
+            )
+
+            positive_inputs = tokenize_texts(
+                tokenizer,
+                batch["positive"],
+                DEVICE
+            )
+
+            negative_inputs = tokenize_texts(
+                tokenizer,
+                batch["negative"],
+                DEVICE
+            )
+
+            optimizer.zero_grad(
+                set_to_none=True
+            )
+
+            anchor_out = model.forward_branch(
+                input_ids=anchor_inputs["input_ids"],
+                attention_mask=anchor_inputs["attention_mask"],
+                dropout_rate=ANCHOR_DROPOUT,
+                sigma=CIM_CONFIG["sigma"],
+                add_noise=True
+            )
+
+            positive_out = model.forward_branch(
+                input_ids=positive_inputs["input_ids"],
+                attention_mask=positive_inputs["attention_mask"],
+                dropout_rate=POSITIVE_DROPOUT,
+                sigma=CIM_CONFIG["sigma"],
+                add_noise=True
+            )
+
+            negative_out = model.forward_branch(
+                input_ids=negative_inputs["input_ids"],
+                attention_mask=negative_inputs["attention_mask"],
+                dropout_rate=NEGATIVE_DROPOUT,
+                sigma=CIM_CONFIG["sigma"],
+                add_noise=True
+            )
+
+            noisy_triplet_loss = triplet_loss_fn(
+                anchor_out["noisy_z"],
+                positive_out["noisy_z"],
+                negative_out["noisy_z"]
+            )
+
+            clean_triplet_loss = triplet_loss_fn(
+                anchor_out["clean_z"],
+                positive_out["clean_z"],
+                negative_out["clean_z"]
+            )
+
+            # ========== 新增：距离统计 ==========
+            with torch.no_grad():
+                # 干净分支距离
+                clean_ap = torch.norm(anchor_out["clean_z"] - positive_out["clean_z"], dim=1)
+                clean_an = torch.norm(anchor_out["clean_z"] - negative_out["clean_z"], dim=1)
+                # 噪声分支距离
+                noisy_ap = torch.norm(anchor_out["noisy_z"] - positive_out["noisy_z"], dim=1)
+                noisy_an = torch.norm(anchor_out["noisy_z"] - negative_out["noisy_z"], dim=1)
+
+                clean_margin_value = clean_ap - clean_an + MARGIN
+                noisy_margin_value = noisy_ap - noisy_an + MARGIN
+
+                clean_active_ratio = (clean_margin_value > 0).float().mean().item()
+                noisy_active_ratio = (noisy_margin_value > 0).float().mean().item()
+            # ========== 新增结束 ==========
+
+            recon_loss = (
+                F.mse_loss(
+                    anchor_out["reconstructed"],
+                    anchor_out["embedding_384"].detach()
+                )
+                +
+                F.mse_loss(
+                    positive_out["reconstructed"],
+                    positive_out["embedding_384"].detach()
+                )
+                +
+                F.mse_loss(
+                    negative_out["reconstructed"],
+                    negative_out["embedding_384"].detach()
+                )
+            ) / 3.0
+
+            loss = (
+                noisy_triplet_loss
+                +
+                ALPHA_CLEAN * clean_triplet_loss
+                +
+                LAMBDA_RECON * recon_loss
+            )
+
+===== STRICT DEVICE VARIATION =====
+     1	import torch
+     2	
+     3	
+     4	# ============================================================
+     5	# Device Variation Config
+     6	# ============================================================
+     7	
+     8	DEVICE_CONFIGS = {
+     9	    # First strict reproduction setting.
+    10	    # The sigma here is interpreted as relative NVM-level variation,
+    11	    # not direct embedding-space Gaussian noise.
+    12	    "default_cim": {
+    13	        "precision": "int8",
+    14	        "sigma": 0.1
+    15	    }
+    16	}
+    17	
+    18	
+    19	# ============================================================
+    20	# Fake Quantization with STE
+    21	# ============================================================
+    22	
+    23	def fake_quantize_int8_ste(x: torch.Tensor) -> torch.Tensor:
+    24	    """
+    25	    Fake int8 quantization with STE.
+    26	
+    27	    Forward:
+    28	        float x -> int8-like rounded value -> float
+    29	
+    30	    Backward:
+    31	        straight-through estimator
+    32	    """
+    33	
+    34	    scale = x.detach().abs().amax(
+    35	        dim=1,
+    36	        keepdim=True
+    37	    ).clamp(min=1e-6)
+    38	
+    39	    x_norm = x / scale
+    40	
+    41	    x_norm = torch.clamp(
+    42	        x_norm,
+    43	        min=-1.0,
+    44	        max=1.0
+    45	    )
+    46	
+    47	    q = torch.round(
+    48	        x_norm * 127.0
+    49	    )
+    50	
+    51	    x_quant = q / 127.0 * scale
+    52	
+    53	    return x + (x_quant - x).detach()
+    54	
+    55	
+    56	# ============================================================
+    57	# NVM-level Device Variation
+    58	# ============================================================
+    59	
+    60	def inject_nvm_level_variation_int8(
+    61	    x: torch.Tensor,
+    62	    sigma: float
+    63	) -> torch.Tensor:
+    64	    """
+    65	    Simulate device variation on quantized NVM levels.
+    66	
+    67	    Important:
+    68	    This does NOT add sigma directly to embedding values.
+    69	
+    70	    Instead:
+    71	        1. Normalize each embedding vector to [-1, 1]
+    72	        2. Map to int8 levels [-127, 127]
+    73	        3. Add relative level variation
+    74	        4. Dequantize back to float
+    75	
+    76	    sigma represents relative variation of stored conductance / level.
+    77	    """
+    78	
+    79	    scale = x.detach().abs().amax(
+    80	        dim=1,
+    81	        keepdim=True
+    82	    ).clamp(min=1e-6)
+    83	
+    84	    x_norm = x / scale
+    85	
+    86	    x_norm = torch.clamp(
+    87	        x_norm,
+    88	        min=-1.0,
+    89	        max=1.0
+    90	    )
+    91	
+    92	    q = torch.round(
+    93	        x_norm * 127.0
+    94	    )
+    95	
+    96	    # Relative variation on the stored level.
+    97	    # Larger magnitude levels have larger absolute variation.
+    98	    level_noise = torch.randn_like(q) * sigma * q.abs()
+    99	
+   100	    q_noisy = q + level_noise
+   101	
+   102	    q_noisy = torch.clamp(
+   103	        q_noisy,
+   104	        min=-127.0,
+   105	        max=127.0
+   106	    )
+   107	
+   108	    x_noisy = q_noisy / 127.0 * scale
+   109	
+   110	    return x + (x_noisy - x).detach()
+   111	
+   112	
+   113	# ============================================================
+   114	# Unified CiM Constraint
+   115	# ============================================================
+   116	
+   117	def apply_cim_constraint(
+   118	    x: torch.Tensor,
+   119	    precision: str,
+   120	    sigma: float,
+   121	    add_noise: bool = True
+   122	) -> torch.Tensor:
+   123	    """
+   124	    Apply CiM precision and device variation.
+   125	
+   126	    Training:
+   127	        uses STE so gradients can pass.
+   128	
+   129	    Evaluation:
+   130	        same function can be used under torch.no_grad().
+   131	    """
+   132	
+   133	    if precision != "int8":
+   134	        raise ValueError(
+   135	            f"Unsupported precision: {precision}"
+   136	        )
+   137	
+   138	    if add_noise:
+   139	        return inject_nvm_level_variation_int8(
+   140	            x,
+   141	            sigma=sigma
+   142	        )
+   143	
+   144	    return fake_quantize_int8_ste(x)
+   145	
+   146	
+   147	# ============================================================
+   148	# Backward-compatible alias
+   149	# ============================================================
+   150	
+   151	def inject_gaussian_noise(
+   152	    x: torch.Tensor,
+   153	    sigma: float
+   154	) -> torch.Tensor:
+   155	    """
+   156	    Deprecated compatibility wrapper.
+   157	
+   158	    Kept only so old scripts do not crash.
+   159	    Now this calls NVM-level variation instead of direct embedding noise.
+   160	    """
+   161	
+   162	    return inject_nvm_level_variation_int8(
+   163	        x,
+   164	        sigma=sigma
+   165	    )
+===== LEGACY CONSTANTS =====
+55:POSITIVE_DROPOUT = 0.1
+56:CDI_NEGATIVE_DROPOUT = 0.9
+57:CDE_NEGATIVE_DROPOUT = 0.0
+64:RECON_LOSS_WEIGHT = 0.1
+80:DEVICE_VARIATION = {
+95:def set_dropout_rate(model, dropout_rate):
+98:            module.p = dropout_rate
+227:            DEVICE_VARIATION["variance"]
+251:def encode_with_dropout(
+255:    dropout_rate,
+258:    set_dropout_rate(
+260:        dropout_rate
+326:        cdi_embeddings = encode_with_dropout(
+330:            dropout_rate=CDI_NEGATIVE_DROPOUT,
+338:        cde_embeddings = encode_with_dropout(
+342:            dropout_rate=CDE_NEGATIVE_DROPOUT,
+469:print(f"Using device variation: {DEVICE_VARIATION['name']}")
+513:        anchor_embeddings = encode_with_dropout(
+517:            dropout_rate=0.0,
+521:        positive_embeddings = encode_with_dropout(
+525:            dropout_rate=POSITIVE_DROPOUT,
+538:        negative_embeddings = encode_with_dropout(
+542:            dropout_rate=0.0,
+579:        loss = triplet_loss + RECON_LOSS_WEIGHT * recon_loss
+644:    "device_variation": DEVICE_VARIATION,
+645:    "positive_dropout": POSITIVE_DROPOUT,
+646:    "cdi_negative_dropout": CDI_NEGATIVE_DROPOUT,
+647:    "cde_negative_dropout": CDE_NEGATIVE_DROPOUT,
+648:    "recon_loss_weight": RECON_LOSS_WEIGHT
+===== LEGACY DROPOUT ENCODING =====
+            p=2,
+            dim=1
+        )
+
+        return z_noisy, reconstructed
+
+
+# =====================================
+# Encode Texts
+# =====================================
+
+def encode_with_dropout(
+    model,
+    tokenizer,
+    texts,
+    dropout_rate,
+    device
+):
+    set_dropout_rate(
+        model,
+        dropout_rate
+    )
+
+    model.train()
+
+    encoded = tokenizer(
+        texts,
+        padding=True,
+        truncation=True,
+        max_length=MAX_LENGTH,
+        return_tensors="pt"
+    )
+
+    encoded = {
+        key: value.to(device)
+        for key, value in encoded.items()
+    }
+
+    outputs = model(**encoded)
+
+    embeddings = mean_pooling(
+        outputs,
+        encoded["attention_mask"]
+    )
+
+    embeddings = F.normalize(
+        embeddings,
+        p=2,
+        dim=1
+    )
+
+    return embeddings
+
+
+# =====================================
+# Encode Negative by Source
+# =====================================
+
+def encode_negative_batch(
+    model,
+    tokenizer,
+    negative_texts,
+    sources,
+    device
+):
+    batch_size = len(negative_texts)
+
+    negative_embeddings = [None] * batch_size
+
+    cdi_indices = []
+    cdi_texts = []
+
+    cde_indices = []
+    cde_texts = []
+
+    for idx, (text, source) in enumerate(
+        zip(negative_texts, sources)
+    ):
+        if source == "CDI":
+            cdi_indices.append(idx)
+            cdi_texts.append(text)
+        else:
+            cde_indices.append(idx)
+            cde_texts.append(text)
+
+    if len(cdi_texts) > 0:
+        cdi_embeddings = encode_with_dropout(
+            model=model,
+            tokenizer=tokenizer,
+            texts=cdi_texts,
+            dropout_rate=CDI_NEGATIVE_DROPOUT,
+            device=device
+        )
+
+        for local_idx, original_idx in enumerate(cdi_indices):
+            negative_embeddings[original_idx] = cdi_embeddings[local_idx]
+
+    if len(cde_texts) > 0:
+        cde_embeddings = encode_with_dropout(
+            model=model,
+            tokenizer=tokenizer,
+            texts=cde_texts,
+            dropout_rate=CDE_NEGATIVE_DROPOUT,
+            device=device
+        )
+
+        for local_idx, original_idx in enumerate(cde_indices):
+            negative_embeddings[original_idx] = cde_embeddings[local_idx]
+
+    negative_embeddings = torch.stack(
+        negative_embeddings,
+        dim=0
+    )
+
+    return negative_embeddings
+
+
+# =====================================
+# Load Triplets
+# =====================================
+
+===== LEGACY DEVICE VARIATION =====
+DEVICE_VARIATION = {
+    "name": "FeFET2",
+    "variance": [
+        0.0067,
+        0.0135,
+        0.0135,
+        0.0067
+    ]
+}
+
+
+# =====================================
+# Helper: Set Dropout
+# =====================================
+
+def set_dropout_rate(model, dropout_rate):
+    for module in model.modules():
+        if isinstance(module, nn.Dropout):
+            module.p = dropout_rate
+
+
+# =====================================
+# Mean Pooling
+# =====================================
+
+def mean_pooling(model_output, attention_mask):
+    token_embeddings = model_output.last_hidden_state
+
+    input_mask_expanded = (
+        attention_mask
+        .unsqueeze(-1)
+        .expand(token_embeddings.size())
+        .float()
+    )
+
+    summed = torch.sum(
+        token_embeddings * input_mask_expanded,
+        dim=1
+    )
+
+    counts = torch.clamp(
+        input_mask_expanded.sum(dim=1),
+        min=1e-9
+    )
+
+    return summed / counts
+
+
+# =====================================
+# Quantization with STE
+# =====================================
+# Forward: int8-like quantization
+# Backward: gradient passes through directly
+
+def quantize_int8_ste(x):
+    max_abs = x.detach().abs().amax(
+        dim=1,
+        keepdim=True
+    ).clamp(min=1e-6)
+
+    x_scaled = x / max_abs
+
+    x_quant = torch.round(
+        x_scaled * 127
+    ) / 127
+
+    x_quant = x_quant * max_abs
+
+    return x + (x_quant - x).detach()
+
+
+# =====================================
+# Device Variation Injection
+# =====================================
+
+def inject_device_variation(x, variance_list):
+    """
+    Simulate 4-level NVM device variation.
+
+    x: [batch, dim]
+    variance_list: [var_l0, var_l1, var_l2, var_l3]
+    """
+
+    with torch.no_grad():
+
+        x_min = x.min(dim=1, keepdim=True).values
+        x_max = x.max(dim=1, keepdim=True).values
+
+        x_norm = (x - x_min) / (
+            x_max - x_min + 1e-6
+        )
+
+        level = torch.clamp(
+            (x_norm * 4).long(),
+            min=0,
+            max=3
+        )
+
+        variance_tensor = torch.tensor(
+            variance_list,
+            device=x.device,
+            dtype=x.dtype
+        )
+
+        selected_variance = variance_tensor[level]
+
+        std = torch.sqrt(
+            selected_variance
+        )
+
+    noise = torch.randn_like(x) * std
+
+    return x + noise
+
+
+# =====================================
+# Reshape Module
+# =====================================
+
+class ReshapeAutoEncoder(nn.Module):
+
+    def __init__(self, input_dim=384, cim_dim=64):
+        super().__init__()
+
+        self.encoder = nn.Linear(
+            input_dim,
+            cim_dim
+        )
+
+        self.decoder = nn.Linear(
+            cim_dim,

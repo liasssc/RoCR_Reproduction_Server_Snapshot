@@ -1,0 +1,52 @@
+This model was created with Sentence Transformers version 5.7.0, but you're using version 5.6.0. Consider updating to the latest version to avoid potential issues.
+Auditing original...
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 9917.89it/s]
+/home/lnx/RoCR_Reproduction_train/src/models/rocr_model.py:47: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  input_dim = self.sentence_encoder.get_sentence_embedding_dimension()
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (292 > 256). Running this sequence through the model will result in indexing errors
+Encode clean layers:   0%|          | 0/1 [00:00<?, ?it/s]The `tokenize` method is deprecated, please use `preprocess` instead.
+Encode clean layers: 100%|██████████| 1/1 [00:00<00:00,  2.86it/s]Encode clean layers: 100%|██████████| 1/1 [00:00<00:00,  2.85it/s]
+Encode clean layers:   0%|          | 0/1 [00:00<?, ?it/s]Encode clean layers: 100%|██████████| 1/1 [00:00<00:00, 24.95it/s]
+This model was created with Sentence Transformers version 5.7.0, but you're using version 5.6.0. Consider updating to the latest version to avoid potential issues.
+Auditing cosine_cdi_epoch_1...
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 9464.22it/s]
+/home/lnx/RoCR_Reproduction_train/src/models/rocr_model.py:47: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  input_dim = self.sentence_encoder.get_sentence_embedding_dimension()
+Encode clean layers:   0%|          | 0/1 [00:00<?, ?it/s]Encode clean layers: 100%|██████████| 1/1 [00:00<00:00, 35.48it/s]
+Encode clean layers:   0%|          | 0/1 [00:00<?, ?it/s]Encode clean layers: 100%|██████████| 1/1 [00:00<00:00, 24.07it/s]
+This model was created with Sentence Transformers version 5.7.0, but you're using version 5.6.0. Consider updating to the latest version to avoid potential issues.
+Auditing cosine_cdi_epoch_3...
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 9249.24it/s]
+/home/lnx/RoCR_Reproduction_train/src/models/rocr_model.py:47: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  input_dim = self.sentence_encoder.get_sentence_embedding_dimension()
+Encode clean layers:   0%|          | 0/1 [00:00<?, ?it/s]Encode clean layers: 100%|██████████| 1/1 [00:00<00:00, 58.77it/s]
+Encode clean layers:   0%|          | 0/1 [00:00<?, ?it/s]Encode clean layers: 100%|██████████| 1/1 [00:00<00:00, 25.71it/s]
+This model was created with Sentence Transformers version 5.7.0, but you're using version 5.6.0. Consider updating to the latest version to avoid potential issues.
+Auditing cosine_cdi_epoch_10...
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 9069.81it/s]
+/home/lnx/RoCR_Reproduction_train/src/models/rocr_model.py:47: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  input_dim = self.sentence_encoder.get_sentence_embedding_dimension()
+Encode clean layers:   0%|          | 0/1 [00:00<?, ?it/s]Encode clean layers: 100%|██████████| 1/1 [00:00<00:00, 58.70it/s]
+Encode clean layers:   0%|          | 0/1 [00:00<?, ?it/s]Encode clean layers: 100%|██████████| 1/1 [00:00<00:00, 32.36it/s]
+This model was created with Sentence Transformers version 5.7.0, but you're using version 5.6.0. Consider updating to the latest version to avoid potential issues.
+Auditing euclidean_cdi_epoch_1...
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 9159.03it/s]
+/home/lnx/RoCR_Reproduction_train/src/models/rocr_model.py:47: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  input_dim = self.sentence_encoder.get_sentence_embedding_dimension()
+Encode clean layers:   0%|          | 0/1 [00:00<?, ?it/s]Encode clean layers: 100%|██████████| 1/1 [00:00<00:00, 54.07it/s]
+Encode clean layers:   0%|          | 0/1 [00:00<?, ?it/s]Encode clean layers: 100%|██████████| 1/1 [00:00<00:00, 29.32it/s]
+This model was created with Sentence Transformers version 5.7.0, but you're using version 5.6.0. Consider updating to the latest version to avoid potential issues.
+Auditing euclidean_cdi_epoch_2...
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 9194.90it/s]
+/home/lnx/RoCR_Reproduction_train/src/models/rocr_model.py:47: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  input_dim = self.sentence_encoder.get_sentence_embedding_dimension()
+Encode clean layers:   0%|          | 0/1 [00:00<?, ?it/s]Encode clean layers: 100%|██████████| 1/1 [00:00<00:00, 57.25it/s]
+Encode clean layers:   0%|          | 0/1 [00:00<?, ?it/s]Encode clean layers: 100%|██████████| 1/1 [00:00<00:00, 33.04it/s]
+This model was created with Sentence Transformers version 5.7.0, but you're using version 5.6.0. Consider updating to the latest version to avoid potential issues.
+Auditing euclidean_cdi_epoch_3...
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 8722.61it/s]
+/home/lnx/RoCR_Reproduction_train/src/models/rocr_model.py:47: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  input_dim = self.sentence_encoder.get_sentence_embedding_dimension()
+Encode clean layers:   0%|          | 0/1 [00:00<?, ?it/s]Encode clean layers: 100%|██████████| 1/1 [00:00<00:00, 37.30it/s]
+Encode clean layers:   0%|          | 0/1 [00:00<?, ?it/s]Encode clean layers: 100%|██████████| 1/1 [00:00<00:00, 32.87it/s]
+Audit saved to: /home/lnx/RoCR_Reproduction_train/outputs/audits/cdi_embedding_pipeline_audit_global_sigma0p1_p50_q20_pool35_smoke.json

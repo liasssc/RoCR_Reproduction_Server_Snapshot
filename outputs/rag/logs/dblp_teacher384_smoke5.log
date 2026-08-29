@@ -1,0 +1,20 @@
+This model was created with Sentence Transformers version 5.7.0, but you're using version 5.6.0. Consider updating to the latest version to avoid potential issues.
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 9875.72it/s]
+/home/lnx/RoCR_Reproduction_train/src/models/rocr_model.py:47: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  input_dim = self.sentence_encoder.get_sentence_embedding_dimension()
+Encode teacher queries:   0%|          | 0/1 [00:00<?, ?it/s]The `tokenize` method is deprecated, please use `preprocess` instead.
+Encode teacher queries: 100%|██████████| 1/1 [00:00<00:00,  2.81it/s]Encode teacher queries: 100%|██████████| 1/1 [00:00<00:00,  2.80it/s]
+Encode teacher profiles:   0%|          | 0/1 [00:00<?, ?it/s]Encode teacher profiles: 100%|██████████| 1/1 [00:00<00:00, 15.69it/s]
+Loading weights:   0%|          | 0/164 [00:00<?, ?it/s]Loading weights: 100%|██████████| 164/164 [00:00<00:00, 9240.17it/s]
+Gemma generation:   0%|          | 0/1 [00:00<?, ?it/s]Gemma generation: 100%|██████████| 1/1 [00:00<00:00,  1.54it/s]Gemma generation: 100%|██████████| 1/1 [00:00<00:00,  1.54it/s]
+Gemma generation:   0%|          | 0/1 [00:00<?, ?it/s]Gemma generation: 100%|██████████| 1/1 [00:00<00:00,  3.29it/s]Gemma generation: 100%|██████████| 1/1 [00:00<00:00,  3.29it/s]
+Queries: 5
+Profiles: 100
+Raw prediction->gold R1/L: 0.094067/0.075885
+Raw retrieved->gold R1/L: 0.111512/0.086512
+Raw prediction->retrieved R1/L: 0.919697/0.919697
+Cosine prediction->gold R1/L: 0.094067/0.075885
+Cosine retrieved->gold R1/L: 0.111512/0.086512
+Cosine prediction->retrieved R1/L: 0.919697/0.919697
+Raw/cosine same Top-1: 5/5
+Output: /home/lnx/RoCR_Reproduction_train/outputs/rag/dblp_teacher384_rag_seed42_smokeprofiles100_topk1_q5_smoke5.json

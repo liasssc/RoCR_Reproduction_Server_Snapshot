@@ -1,0 +1,13 @@
+{
+  "mode": "cdi",
+  "dataset_path": "/Users/baicaitou/PycharmProjects/RoCR_Reproduction/data/triplets/cdi_content_records.json",
+  "model_path": "/Users/baicaitou/PycharmProjects/RoCR_Reproduction/models/all-MiniLM-L6-v2",
+  "batch_size": 16,
+  "learning_rate": 2e-05,
+  "margin": 1.0,
+  "loss_type": "cosine_contrastive",
+  "epoch": 1,
+  "seed": 20260805,
+  "device": "cpu",
+  "dry_run": true
+}

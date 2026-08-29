@@ -1,0 +1,14 @@
+This model was created with Sentence Transformers version 5.7.0, but you're using version 5.6.0. Consider updating to the latest version to avoid potential issues.
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 9367.77it/s]
+/home/lnx/RoCR_Reproduction_train/src/models/rocr_model.py:47: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  input_dim = self.sentence_encoder.get_sentence_embedding_dimension()
+The `tokenize` method is deprecated, please use `preprocess` instead.
+Loading weights:   0%|          | 0/164 [00:00<?, ?it/s]Loading weights: 100%|██████████| 164/164 [00:00<00:00, 5980.14it/s]
+{
+  "queries": 870,
+  "valid_predictions": 825,
+  "invalid_predictions": 45,
+  "accuracy": 0.22873563218390805,
+  "macro_f1": 0.19179283745871306
+}
+Results: /home/lnx/RoCR_Reproduction_train/outputs/rag/movie_original_seed43_global_sigma0p1.json

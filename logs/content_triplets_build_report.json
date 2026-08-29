@@ -1,0 +1,21 @@
+{
+  "input_profile_count": 3793,
+  "output_triplet_count": 18965,
+  "k": 5,
+  "seed": 20260805,
+  "label_pool_size": 62,
+  "unique_true_label_count": 172,
+  "unique_negative_label_count": 62,
+  "duplicate_movie_id_count": 0,
+  "json_valid": true,
+  "validation": {
+    "json_valid": true,
+    "required_fields_present": true,
+    "all_movie_ids_present": true,
+    "anchor_and_negative_labels_valid": true,
+    "triplet_count_matches_profile_count_times_k": true,
+    "input_movie_id_duplicate_count": 0
+  },
+  "validation_error_count": 0,
+  "validation_error_examples": []
+}

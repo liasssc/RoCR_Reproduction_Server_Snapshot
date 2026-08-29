@@ -1,0 +1,292 @@
+{
+  "batch_count": 20,
+  "batch_record_counts": {
+    "batch_0001_cde_labeled.json": 396,
+    "batch_0002_cde_labeled.json": 260,
+    "batch_0003_cde_labeled.json": 291,
+    "batch_0004_cde_labeled.json": 223,
+    "batch_0005_cde_labeled.json": 217,
+    "batch_0006_cde_labeled.json": 186,
+    "batch_0007_cde_labeled.json": 190,
+    "batch_0008_cde_labeled.json": 205,
+    "batch_0009_cde_labeled.json": 148,
+    "batch_0010_cde_labeled.json": 169,
+    "batch_0011_cde_labeled.json": 153,
+    "batch_0012_cde_labeled.json": 144,
+    "batch_0013_cde_labeled.json": 141,
+    "batch_0014_cde_labeled.json": 177,
+    "batch_0015_cde_labeled.json": 171,
+    "batch_0016_cde_labeled.json": 145,
+    "batch_0017_cde_labeled.json": 149,
+    "batch_0018_cde_labeled.json": 128,
+    "batch_0019_cde_labeled.json": 163,
+    "batch_0020_cde_labeled.json": 137
+  },
+  "input_record_count": 3793,
+  "output_record_count": 3793,
+  "movie_id_count": 3793,
+  "unique_movie_id_count": 3793,
+  "duplicate_movie_id_count": 0,
+  "cross_batch_overlap_movie_ids": [],
+  "unique_label_count": 197,
+  "top_50_label_frequency": [
+    {
+      "label": "comedy",
+      "count": 428
+    },
+    {
+      "label": "musical",
+      "count": 273
+    },
+    {
+      "label": "romance",
+      "count": 230
+    },
+    {
+      "label": "drama",
+      "count": 220
+    },
+    {
+      "label": "action",
+      "count": 199
+    },
+    {
+      "label": "horror",
+      "count": 167
+    },
+    {
+      "label": "crime",
+      "count": 154
+    },
+    {
+      "label": "sci-fi",
+      "count": 138
+    },
+    {
+      "label": "war",
+      "count": 135
+    },
+    {
+      "label": "animation",
+      "count": 117
+    },
+    {
+      "label": "family",
+      "count": 115
+    },
+    {
+      "label": "thriller",
+      "count": 99
+    },
+    {
+      "label": "coming of age",
+      "count": 99
+    },
+    {
+      "label": "documentary",
+      "count": 96
+    },
+    {
+      "label": "film noir",
+      "count": 95
+    },
+    {
+      "label": "surreal",
+      "count": 86
+    },
+    {
+      "label": "adventure",
+      "count": 85
+    },
+    {
+      "label": "history",
+      "count": 82
+    },
+    {
+      "label": "fantasy",
+      "count": 80
+    },
+    {
+      "label": "mystery",
+      "count": 80
+    },
+    {
+      "label": "politics",
+      "count": 76
+    },
+    {
+      "label": "dark comedy",
+      "count": 71
+    },
+    {
+      "label": "western",
+      "count": 63
+    },
+    {
+      "label": "satire",
+      "count": 59
+    },
+    {
+      "label": "neo-noir",
+      "count": 48
+    },
+    {
+      "label": "road movie",
+      "count": 45
+    },
+    {
+      "label": "friendship",
+      "count": 37
+    },
+    {
+      "label": "funny",
+      "count": 24
+    },
+    {
+      "label": "biography",
+      "count": 20
+    },
+    {
+      "label": "atmospheric",
+      "count": 20
+    },
+    {
+      "label": "suspense",
+      "count": 19
+    },
+    {
+      "label": "children",
+      "count": 14
+    },
+    {
+      "label": "Romance",
+      "count": 14
+    },
+    {
+      "label": "touching",
+      "count": 12
+    },
+    {
+      "label": "science fiction",
+      "count": 12
+    },
+    {
+      "label": "based on a book",
+      "count": 11
+    },
+    {
+      "label": "Comedy",
+      "count": 10
+    },
+    {
+      "label": "disturbing",
+      "count": 9
+    },
+    {
+      "label": "Drama",
+      "count": 8
+    },
+    {
+      "label": "based on novel or book",
+      "count": 7
+    },
+    {
+      "label": "humorous",
+      "count": 7
+    },
+    {
+      "label": "Crime",
+      "count": 6
+    },
+    {
+      "label": "social issues",
+      "count": 6
+    },
+    {
+      "label": "murder",
+      "count": 5
+    },
+    {
+      "label": "Action",
+      "count": 5
+    },
+    {
+      "label": "nostalgic",
+      "count": 5
+    },
+    {
+      "label": "Horror",
+      "count": 5
+    },
+    {
+      "label": "Biography",
+      "count": 4
+    },
+    {
+      "label": "world war ii",
+      "count": 4
+    },
+    {
+      "label": "spoof",
+      "count": 3
+    }
+  ],
+  "sha256": {
+    "output_file": "315c845cf66521dd539c62ae600ad9763ac99ad307750fcf3d65df4c93d549d7",
+    "input_files_before": {
+      "batch_0001_cde_labeled.json": "4b31aa462ba88b6daa81fc8633da3891df37f552a2692fcbb20d855d2f2020d8",
+      "batch_0002_cde_labeled.json": "172539325fa7c02b03d7c32a4dcb08c83eacf4487046c7ac84f02fc7aa1c946c",
+      "batch_0003_cde_labeled.json": "3a44214c78ed6c56571ce6bbf81c5824099325130faf34adb17db709ac044ca0",
+      "batch_0004_cde_labeled.json": "650cb998a7f05e2fa92d8af9c33abf5e0118cc74f470daf68500ddeb607b05f2",
+      "batch_0005_cde_labeled.json": "f2f163d60f735154e3cbd0d2b954ab33ea1135f39f6c26cfb1fb6b63d7514206",
+      "batch_0006_cde_labeled.json": "887f982a18f1988b46955bbb5b28ee307c8d523da40a1e69a86caaf59fabc974",
+      "batch_0007_cde_labeled.json": "c9b5d044bffff2b071c7acbff00c4f74472424e4ed6254d6254bbd77130c37f2",
+      "batch_0008_cde_labeled.json": "a7066731e338e3372453e3f51ad40eff59a5138d9048e4352c2a0938751e412f",
+      "batch_0009_cde_labeled.json": "7c6b598bb3e22cb6c2bcc4b7735899d6455c4a1df609880e03762092c46ad010",
+      "batch_0010_cde_labeled.json": "aec136f9ab0ff87eea87c2bb368ab5818627d8f2bf45501c5ea6eac2537bbad2",
+      "batch_0011_cde_labeled.json": "afabd4405958eafd31ed562ba104ecd9b2aacc5eed683ede0127224c1679058f",
+      "batch_0012_cde_labeled.json": "03844dd654496712d1a9c0b3d943954dc973b6b842235dc927a8063290d77dbd",
+      "batch_0013_cde_labeled.json": "21a44574cea21e0b852998a7094d8a1d80233c6d37708d374a6971361cba992d",
+      "batch_0014_cde_labeled.json": "80edd49fa8f35532125dfbae25195c4ba0789da38cf9b7d8b345811c6a33e4ca",
+      "batch_0015_cde_labeled.json": "d51a0f793495eae137daae848d8ada094e66f127f877c1e332c3abeba0aa1976",
+      "batch_0016_cde_labeled.json": "5fa1dbff716261a3f3bd6dbde402a5062469868cfe6e5c68769eb7627e21e5f1",
+      "batch_0017_cde_labeled.json": "8ef0ed70ecd8208f084419f88ac008da190c4ecda8f5dcad2b0a0b873dd68fcf",
+      "batch_0018_cde_labeled.json": "6307fceb19fad298225f5a6579ea21f9d8e3174e1a067f184cbb4ca46f7c352c",
+      "batch_0019_cde_labeled.json": "8d6e23c2c05589504c9332a7146e66bd29557f60c0d6e013ea240f4fa1f21939",
+      "batch_0020_cde_labeled.json": "997d220f19d973f1e47604f9acab7dc3373ad662ec47d07b1558a64e8cc704f8"
+    },
+    "input_files_after": {
+      "batch_0001_cde_labeled.json": "4b31aa462ba88b6daa81fc8633da3891df37f552a2692fcbb20d855d2f2020d8",
+      "batch_0002_cde_labeled.json": "172539325fa7c02b03d7c32a4dcb08c83eacf4487046c7ac84f02fc7aa1c946c",
+      "batch_0003_cde_labeled.json": "3a44214c78ed6c56571ce6bbf81c5824099325130faf34adb17db709ac044ca0",
+      "batch_0004_cde_labeled.json": "650cb998a7f05e2fa92d8af9c33abf5e0118cc74f470daf68500ddeb607b05f2",
+      "batch_0005_cde_labeled.json": "f2f163d60f735154e3cbd0d2b954ab33ea1135f39f6c26cfb1fb6b63d7514206",
+      "batch_0006_cde_labeled.json": "887f982a18f1988b46955bbb5b28ee307c8d523da40a1e69a86caaf59fabc974",
+      "batch_0007_cde_labeled.json": "c9b5d044bffff2b071c7acbff00c4f74472424e4ed6254d6254bbd77130c37f2",
+      "batch_0008_cde_labeled.json": "a7066731e338e3372453e3f51ad40eff59a5138d9048e4352c2a0938751e412f",
+      "batch_0009_cde_labeled.json": "7c6b598bb3e22cb6c2bcc4b7735899d6455c4a1df609880e03762092c46ad010",
+      "batch_0010_cde_labeled.json": "aec136f9ab0ff87eea87c2bb368ab5818627d8f2bf45501c5ea6eac2537bbad2",
+      "batch_0011_cde_labeled.json": "afabd4405958eafd31ed562ba104ecd9b2aacc5eed683ede0127224c1679058f",
+      "batch_0012_cde_labeled.json": "03844dd654496712d1a9c0b3d943954dc973b6b842235dc927a8063290d77dbd",
+      "batch_0013_cde_labeled.json": "21a44574cea21e0b852998a7094d8a1d80233c6d37708d374a6971361cba992d",
+      "batch_0014_cde_labeled.json": "80edd49fa8f35532125dfbae25195c4ba0789da38cf9b7d8b345811c6a33e4ca",
+      "batch_0015_cde_labeled.json": "d51a0f793495eae137daae848d8ada094e66f127f877c1e332c3abeba0aa1976",
+      "batch_0016_cde_labeled.json": "5fa1dbff716261a3f3bd6dbde402a5062469868cfe6e5c68769eb7627e21e5f1",
+      "batch_0017_cde_labeled.json": "8ef0ed70ecd8208f084419f88ac008da190c4ecda8f5dcad2b0a0b873dd68fcf",
+      "batch_0018_cde_labeled.json": "6307fceb19fad298225f5a6579ea21f9d8e3174e1a067f184cbb4ca46f7c352c",
+      "batch_0019_cde_labeled.json": "8d6e23c2c05589504c9332a7146e66bd29557f60c0d6e013ea240f4fa1f21939",
+      "batch_0020_cde_labeled.json": "997d220f19d973f1e47604f9acab7dc3373ad662ec47d07b1558a64e8cc704f8"
+    }
+  },
+  "validation": {
+    "json_valid": true,
+    "record_count_matches_input_sum": true,
+    "movie_id_unique": true,
+    "movie_id_coverage_correct": true,
+    "batch_overlap_count": 0,
+    "batches_non_overlapping": true,
+    "all_labels_present": true,
+    "all_labels_non_empty": true,
+    "input_batches_unchanged": true
+  }
+}

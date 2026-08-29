@@ -1,0 +1,50 @@
+{
+  "source_counts": {
+    "amazon": 79982,
+    "movielens": 62423,
+    "dblp": 40000
+  },
+  "profiles_with_label": 119612,
+  "profiles_without_label": 62793,
+  "profiles_with_label_by_source": {
+    "amazon": 74361,
+    "movielens": 45251,
+    "dblp": 0
+  },
+  "profiles_without_label_by_source": {
+    "amazon": 5621,
+    "movielens": 17172,
+    "dblp": 40000
+  },
+  "label_count_statistics": {
+    "total_label_candidates": 1167721,
+    "by_source": {
+      "amazon": 74361,
+      "movielens": 1093360,
+      "dblp": 0
+    },
+    "amazon_unique_labels": 2,
+    "movielens_unique_labels": 73051
+  },
+  "invalid_amazon_rating_count": 0,
+  "json_validity_check": true,
+  "validation": {
+    "json_valid": true,
+    "record_count": 182405,
+    "source_counts": {
+      "amazon": 79982,
+      "movielens": 62423,
+      "dblp": 40000
+    },
+    "profiles_with_label": 119612,
+    "profiles_without_label": 62793,
+    "label_candidate_count": 1167721,
+    "duplicate_profile_id": 0,
+    "schema_valid": true
+  },
+  "input_modified": false,
+  "cde_cdi_split_performed": false,
+  "triplet_generated": false,
+  "tags_cleaned": false,
+  "labels_deleted": false
+}
